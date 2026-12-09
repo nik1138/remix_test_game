@@ -1,17 +1,22 @@
 [
-  {
-    "slug": "fundamentals",
-    "label": "Fundamentals",
-    "group": "Core"
-  },
-  {
-    "slug": "async",
-    "label": "Async Patterns",
-    "group": "Core"
-  },
-  {
-    "slug": "tooling",
-    "label": "Tooling",
-    "group": "Ecosystem"
-  }
+  {"slug": "routing", "label": "Routing", "group": "Routing", "docUrl": "https://reactrouter.com/start/framework/routing"},
+  {"slug": "nested-routes", "label": "Nested Routes", "group": "Routing", "docUrl": "https://reactrouter.com/start/framework/routing"},
+  {"slug": "route-modules", "label": "Route Modules", "group": "Routing", "docUrl": "https://reactrouter.com/start/framework/route-modules"},
+  {"slug": "navigation", "label": "Navigation & Links", "group": "Routing", "docUrl": "https://reactrouter.com/api/components/Link"},
+  {"slug": "loaders", "label": "Loaders", "group": "Data", "docUrl": "https://reactrouter.com/start/framework/data-loading"},
+  {"slug": "actions", "label": "Actions", "group": "Data", "docUrl": "https://reactrouter.com/start/framework/actions"},
+  {"slug": "data-loading", "label": "Data Loading & Revalidation", "group": "Data", "docUrl": "https://reactrouter.com/start/framework/data-loading"},
+  {"slug": "forms", "label": "Forms", "group": "Interactions", "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads"},
+  {"slug": "fetchers", "label": "Fetchers", "group": "Interactions", "docUrl": "https://reactrouter.com/api/hooks/useFetcher"},
+  {"slug": "optimistic-ui", "label": "Optimistic UI", "group": "Interactions", "docUrl": "https://reactrouter.com/how-to/optimistic-ui"},
+  {"slug": "error-boundaries", "label": "Error Boundaries", "group": "Errors & Metadata", "docUrl": "https://reactrouter.com/start/framework/error-handling"},
+  {"slug": "meta-and-headers", "label": "Meta & Headers", "group": "Errors & Metadata", "docUrl": "https://reactrouter.com/start/framework/meta"},
+  {"slug": "sessions", "label": "Sessions", "group": "Auth & Storage", "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies"},
+  {"slug": "cookies", "label": "Cookies", "group": "Auth & Storage", "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies"},
+  {"slug": "authentication", "label": "Authentication", "group": "Auth & Storage", "docUrl": "https://reactrouter.com/how-to/authentication"},
+  {"slug": "file-uploads", "label": "File Uploads", "group": "Auth & Storage", "docUrl": "https://reactrouter.com/how-to/file-uploads"},
+  {"slug": "caching", "label": "Caching", "group": "Platform", "docUrl": "https://reactrouter.com/start/framework/data-loading"},
+  {"slug": "streaming", "label": "Streaming & Deferred Data", "group": "Platform", "docUrl": "https://reactrouter.com/start/framework/data-loading"},
+  {"slug": "deployment", "label": "Deployment & Adapters", "group": "Platform", "docUrl": "https://reactrouter.com/start/framework/deployment"},
+  {"slug": "typescript", "label": "TypeScript", "group": "Platform", "docUrl": "https://reactrouter.com/start/framework/type-safety"}
 ]
