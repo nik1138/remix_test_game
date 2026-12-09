@@ -1,22 +1,242 @@
 [
-  {"slug": "routing", "label": "Routing", "group": "Routing", "docUrl": "https://reactrouter.com/start/framework/routing"},
-  {"slug": "nested-routes", "label": "Nested Routes", "group": "Routing", "docUrl": "https://reactrouter.com/start/framework/routing"},
-  {"slug": "route-modules", "label": "Route Modules", "group": "Routing", "docUrl": "https://reactrouter.com/start/framework/route-modules"},
-  {"slug": "navigation", "label": "Navigation & Links", "group": "Routing", "docUrl": "https://reactrouter.com/api/components/Link"},
-  {"slug": "loaders", "label": "Loaders", "group": "Data", "docUrl": "https://reactrouter.com/start/framework/data-loading"},
-  {"slug": "actions", "label": "Actions", "group": "Data", "docUrl": "https://reactrouter.com/start/framework/actions"},
-  {"slug": "data-loading", "label": "Data Loading & Revalidation", "group": "Data", "docUrl": "https://reactrouter.com/start/framework/data-loading"},
-  {"slug": "forms", "label": "Forms", "group": "Interactions", "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads"},
-  {"slug": "fetchers", "label": "Fetchers", "group": "Interactions", "docUrl": "https://reactrouter.com/api/hooks/useFetcher"},
-  {"slug": "optimistic-ui", "label": "Optimistic UI", "group": "Interactions", "docUrl": "https://reactrouter.com/how-to/optimistic-ui"},
-  {"slug": "error-boundaries", "label": "Error Boundaries", "group": "Errors & Metadata", "docUrl": "https://reactrouter.com/start/framework/error-handling"},
-  {"slug": "meta-and-headers", "label": "Meta & Headers", "group": "Errors & Metadata", "docUrl": "https://reactrouter.com/start/framework/meta"},
-  {"slug": "sessions", "label": "Sessions", "group": "Auth & Storage", "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies"},
-  {"slug": "cookies", "label": "Cookies", "group": "Auth & Storage", "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies"},
-  {"slug": "authentication", "label": "Authentication", "group": "Auth & Storage", "docUrl": "https://reactrouter.com/how-to/authentication"},
-  {"slug": "file-uploads", "label": "File Uploads", "group": "Auth & Storage", "docUrl": "https://reactrouter.com/how-to/file-uploads"},
-  {"slug": "caching", "label": "Caching", "group": "Platform", "docUrl": "https://reactrouter.com/start/framework/data-loading"},
-  {"slug": "streaming", "label": "Streaming & Deferred Data", "group": "Platform", "docUrl": "https://reactrouter.com/start/framework/data-loading"},
-  {"slug": "deployment", "label": "Deployment & Adapters", "group": "Platform", "docUrl": "https://reactrouter.com/start/framework/deployment"},
-  {"slug": "typescript", "label": "TypeScript", "group": "Platform", "docUrl": "https://reactrouter.com/start/framework/type-safety"}
+  {
+    "slug": "routing",
+    "label": "Routing",
+    "group": "Routing",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "labels": {
+      "en": "Routing",
+      "fr": "Routage",
+      "ru": "Маршрутизация",
+      "zh": "路由"
+    }
+  },
+  {
+    "slug": "nested-routes",
+    "label": "Nested Routes",
+    "group": "Routing",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "labels": {
+      "en": "Nested Routes",
+      "fr": "Routes imbriquées",
+      "ru": "Вложенные маршруты",
+      "zh": "嵌套路由"
+    }
+  },
+  {
+    "slug": "route-modules",
+    "label": "Route Modules",
+    "group": "Routing",
+    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "labels": {
+      "en": "Route Modules",
+      "fr": "Modules de route",
+      "ru": "Модули маршрутов",
+      "zh": "路由模块"
+    }
+  },
+  {
+    "slug": "navigation",
+    "label": "Navigation & Links",
+    "group": "Routing",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "labels": {
+      "en": "Navigation & Links",
+      "fr": "Navigation et liens",
+      "ru": "Навигация и ссылки",
+      "zh": "导航与链接"
+    }
+  },
+  {
+    "slug": "loaders",
+    "label": "Loaders",
+    "group": "Data",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "labels": {
+      "en": "Loaders",
+      "fr": "Chargeurs",
+      "ru": "Загрузчики",
+      "zh": "加载器"
+    }
+  },
+  {
+    "slug": "actions",
+    "label": "Actions",
+    "group": "Data",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "labels": {
+      "en": "Actions",
+      "fr": "Actions",
+      "ru": "Действия",
+      "zh": "操作"
+    }
+  },
+  {
+    "slug": "data-loading",
+    "label": "Data Loading & Revalidation",
+    "group": "Data",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "labels": {
+      "en": "Data Loading & Revalidation",
+      "fr": "Chargement de données et revalidation",
+      "ru": "Загрузка данных и ревалидация",
+      "zh": "数据加载与重新验证"
+    }
+  },
+  {
+    "slug": "forms",
+    "label": "Forms",
+    "group": "Interactions",
+    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "labels": {
+      "en": "Forms",
+      "fr": "Formulaires",
+      "ru": "Формы",
+      "zh": "表单"
+    }
+  },
+  {
+    "slug": "fetchers",
+    "label": "Fetchers",
+    "group": "Interactions",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "labels": {
+      "en": "Fetchers",
+      "fr": "Fetchers",
+      "ru": "Фетчеры",
+      "zh": "数据获取器"
+    }
+  },
+  {
+    "slug": "optimistic-ui",
+    "label": "Optimistic UI",
+    "group": "Interactions",
+    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "labels": {
+      "en": "Optimistic UI",
+      "fr": "UI optimiste",
+      "ru": "Оптимистичный UI",
+      "zh": "乐观 UI"
+    }
+  },
+  {
+    "slug": "error-boundaries",
+    "label": "Error Boundaries",
+    "group": "Errors & Metadata",
+    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "labels": {
+      "en": "Error Boundaries",
+      "fr": "Limites d'erreur",
+      "ru": "Границы ошибок",
+      "zh": "错误边界"
+    }
+  },
+  {
+    "slug": "meta-and-headers",
+    "label": "Meta & Headers",
+    "group": "Errors & Metadata",
+    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "labels": {
+      "en": "Meta & Headers",
+      "fr": "Méta et en-têtes",
+      "ru": "Метаданные и заголовки",
+      "zh": "元数据与请求头"
+    }
+  },
+  {
+    "slug": "sessions",
+    "label": "Sessions",
+    "group": "Auth & Storage",
+    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "labels": {
+      "en": "Sessions",
+      "fr": "Sessions",
+      "ru": "Сессии",
+      "zh": "会话"
+    }
+  },
+  {
+    "slug": "cookies",
+    "label": "Cookies",
+    "group": "Auth & Storage",
+    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "labels": {
+      "en": "Cookies",
+      "fr": "Cookies",
+      "ru": "Файлы cookie",
+      "zh": "Cookie"
+    }
+  },
+  {
+    "slug": "authentication",
+    "label": "Authentication",
+    "group": "Auth & Storage",
+    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "labels": {
+      "en": "Authentication",
+      "fr": "Authentification",
+      "ru": "Аутентификация",
+      "zh": "身份验证"
+    }
+  },
+  {
+    "slug": "file-uploads",
+    "label": "File Uploads",
+    "group": "Auth & Storage",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "labels": {
+      "en": "File Uploads",
+      "fr": "Envois de fichiers",
+      "ru": "Загрузка файлов",
+      "zh": "文件上传"
+    }
+  },
+  {
+    "slug": "caching",
+    "label": "Caching",
+    "group": "Platform",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "labels": {
+      "en": "Caching",
+      "fr": "Mise en cache",
+      "ru": "Кэширование",
+      "zh": "缓存"
+    }
+  },
+  {
+    "slug": "streaming",
+    "label": "Streaming & Deferred Data",
+    "group": "Platform",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "labels": {
+      "en": "Streaming & Deferred Data",
+      "fr": "Streaming et données différées",
+      "ru": "Стриминг и отложенные данные",
+      "zh": "流式传输与延迟数据"
+    }
+  },
+  {
+    "slug": "deployment",
+    "label": "Deployment & Adapters",
+    "group": "Platform",
+    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "labels": {
+      "en": "Deployment & Adapters",
+      "fr": "Déploiement et adaptateurs",
+      "ru": "Деплой и адаптеры",
+      "zh": "部署与适配器"
+    }
+  },
+  {
+    "slug": "typescript",
+    "label": "TypeScript",
+    "group": "Platform",
+    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "labels": {
+      "en": "TypeScript",
+      "fr": "TypeScript",
+      "ru": "TypeScript",
+      "zh": "TypeScript"
+    }
+  }
 ]
