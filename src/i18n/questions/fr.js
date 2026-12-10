@@ -312,7 +312,7 @@ export const questions = [
       "Seul le loader de l'enfant le plus profond s'exécute"
     ],
     "correctIndex": 0,
-    "explanation": "Le framework appelle les loaders correspondants en concurrence, ce qui évite les cascades de requêtes imbriquées.",
+    "explanation": "Le framework appelle les loaders correspondants en parallèle (simultanément), ce qui évite les cascades de requêtes imbriquées.",
     "docUrl": "https://reactrouter.com/start/framework/data-loading",
     "topics": [
       "loaders",
@@ -1039,7 +1039,7 @@ export const questions = [
     "type": "practical",
     "question": "Étant donné <NavLink to=\"/invoices\" className={({ isActive }) => isActive ? \"active\" : \"\"}>, lorsque l'emplacement est /invoices, quelle classe s'applique ?",
     "options": [
-      "Appointments",
+      "Rendez-vous",
       "active",
       "La chaîne vide ne s'applique jamais",
       "invoices"

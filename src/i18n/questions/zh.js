@@ -1039,7 +1039,7 @@ export const questions = [
     "type": "practical",
     "question": "给定 <NavLink to=\"/invoices\" className={({ isActive }) => isActive ? \"active\" : \"\"}>，当前位置为 /invoices 时，会应用什么 class？",
     "options": [
-      "Appointments",
+      "预约",
       "active",
       "永远不应用空字符串",
       "invoices"

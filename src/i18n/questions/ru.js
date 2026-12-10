@@ -1039,7 +1039,7 @@ export const questions = [
     "type": "practical",
     "question": "Дано <NavLink to=\"/invoices\" className={({ isActive }) => isActive ? \"active\" : \"\"}>, когда местоположение — /invoices, какой класс применяется?",
     "options": [
-      "Appointments",
+      "Встречи",
       "active",
       "Пустая строка никогда не применяется",
       "invoices"
@@ -3990,7 +3990,7 @@ export const questions = [
       "Хешировать медленным адаптивным хешем, таким как bcrypt или argon2, никогда не открытым текстом или обратимым шифрованием"
     ],
     "correctIndex": 3,
-    "explanation": "Хранилище учётных данных использует специализированное хеширование паролей с посоли пользователей, встроенными в алгоритмы.",
+    "explanation": "Хранилище учётных данных использует специализированное хеширование паролей, а соли для каждого пользователя встроены в сами алгоритмы.",
     "docUrl": "https://reactrouter.com/how-to/authentication",
     "topics": [
       "authentication",
@@ -4090,7 +4090,7 @@ export const questions = [
   {
     "id": 230,
     "type": "theoretical",
-    "question": "Для публичных страниц полезен stale-while-revalidate чем?",
+    "question": "Чем полезен stale-while-revalidate для публичных страниц?",
     "options": [
       "Заставляет каждого посетителя ждать",
       "Мгновенно отдаёт кэшированное содержимое, пока обновляет его в фоне для следующего посетителя",
