@@ -27,7 +27,7 @@
     "slug": "route-modules",
     "label": "Route Modules",
     "group": "Routing",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "labels": {
       "en": "Route Modules",
       "fr": "Modules de route",
@@ -87,7 +87,7 @@
     "slug": "forms",
     "label": "Forms",
     "group": "Interactions",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "labels": {
       "en": "Forms",
       "fr": "Formulaires",
@@ -111,7 +111,7 @@
     "slug": "optimistic-ui",
     "label": "Optimistic UI",
     "group": "Interactions",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "labels": {
       "en": "Optimistic UI",
       "fr": "UI optimiste",
@@ -123,7 +123,7 @@
     "slug": "error-boundaries",
     "label": "Error Boundaries",
     "group": "Errors & Metadata",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "labels": {
       "en": "Error Boundaries",
       "fr": "Limites d'erreur",
@@ -135,7 +135,7 @@
     "slug": "meta-and-headers",
     "label": "Meta & Headers",
     "group": "Errors & Metadata",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "labels": {
       "en": "Meta & Headers",
       "fr": "Méta et en-têtes",
@@ -147,7 +147,7 @@
     "slug": "sessions",
     "label": "Sessions",
     "group": "Auth & Storage",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "labels": {
       "en": "Sessions",
       "fr": "Sessions",
@@ -159,7 +159,7 @@
     "slug": "cookies",
     "label": "Cookies",
     "group": "Auth & Storage",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "labels": {
       "en": "Cookies",
       "fr": "Cookies",
@@ -171,7 +171,7 @@
     "slug": "authentication",
     "label": "Authentication",
     "group": "Auth & Storage",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "labels": {
       "en": "Authentication",
       "fr": "Authentification",
@@ -219,7 +219,7 @@
     "slug": "deployment",
     "label": "Deployment & Adapters",
     "group": "Platform",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "labels": {
       "en": "Deployment & Adapters",
       "fr": "Déploiement et adaptateurs",
@@ -231,7 +231,7 @@
     "slug": "typescript",
     "label": "TypeScript",
     "group": "Platform",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "labels": {
       "en": "TypeScript",
       "fr": "TypeScript",

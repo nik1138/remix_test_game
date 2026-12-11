@@ -1,4 +1,6 @@
-// Remix questions (zh), from the standalone question bank.
+// Translated from i18n/en.js (standalone question bank).
+// type, topics and correctIndex are identical across locales; docUrl is
+// localized only for MDN pages (en-US -> zh-CN), identical otherwise.
 export const questions = [
   {
     "id": 1,
@@ -241,7 +243,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "带类型的组件 props 从路由模块的导出生成，因此 loaderData 与 loader 的返回类型一致。",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -439,7 +441,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "资源路由通过直接返回 Response，为 sitemap.xml 或下载等端点提供服务。",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules",
       "routing"
@@ -457,7 +459,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "路由模块是约定俗成的单位：服务器导出、UI 导出和客户端导出可以在同一个文件中共存。",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules"
     ]
@@ -474,7 +476,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "当数据来自 clientLoader 时，在数据准备就绪之前，HydrationFallback 会代替组件渲染。",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules",
       "loaders"
@@ -671,7 +673,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "headers 导出接收 loaders 和 actions 的响应头，并决定最终的文档响应头。",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "route-modules"
@@ -689,7 +691,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "meta() 返回由 Meta 组件渲染的描述符；子路由可以覆盖标题。",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "route-modules"
@@ -707,7 +709,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Meta 组件根据匹配路由的 meta 导出生成 link 和 meta 标签。",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "route-modules"
@@ -725,7 +727,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "根布局渲染包含 Meta、Links、Outlet、ScrollRestoration 和 Scripts 的 html 外壳。",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules",
       "navigation"
@@ -814,7 +816,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "未处理的 loader 抛出会沿路由分支向上冒泡到最近的 ErrorBoundary。",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "loaders"
@@ -1117,7 +1119,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "资源路由返回原始 Response，不渲染 UI，适合订阅源和下载。",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules",
       "loaders"
@@ -1171,7 +1173,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "HydrationFallback 在仅客户端数据于水合期间加载时充当占位，随后组件才渲染。",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules",
       "loaders"
@@ -1278,7 +1280,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Meta 组件会把匹配路由的 meta 描述符渲染为 head 标签。",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers"
     ]
@@ -1330,7 +1332,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "生成的 Route 类型把组件 props 与该路由的 loader 返回形状绑定在一起。",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -1348,7 +1350,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "GET 表单会把字段序列化到查询字符串中，并像链接一样导航。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "navigation"
@@ -1419,7 +1421,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "错误会冒泡到匹配分支中最近的边界，这里是子级边界。",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "nested-routes"
@@ -1473,7 +1475,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "没有默认组件，就没有可为匹配导航渲染的 UI。",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules"
     ]
@@ -1667,7 +1669,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "没有子级边界时，错误冒泡到父级边界。",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "nested-routes"
@@ -1757,7 +1759,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "headers 导出控制 loader 响应和文档响应上的真实 HTTP 头。",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "caching"
@@ -1987,7 +1989,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Navigation formData 在 submitting 期间存在、之后清除，可用于基于导航的乐观 UI。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "optimistic-ui",
@@ -2096,7 +2098,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "未选中的复选框不提交任何内容，因此存在性检查是常见模式。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -2114,7 +2116,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "所有客户端提交的值都不可信，必须在服务器上重新校验。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "authentication"
@@ -2132,7 +2134,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "框架会拒绝 Origin 不匹配的跨站表单提交，为应用表单增加 CSRF 防护。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "authentication"
@@ -2150,7 +2152,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "导航或 fetcher 的待处理状态使 UI 能在提交期间禁用按钮。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "fetchers"
@@ -2221,7 +2223,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "完成后的重新校验会把乐观 UI 与服务器真实情况对齐，包括错误情形。",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "data-loading"
@@ -2239,7 +2241,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "待处理的表单数据在 action 运行期间提供即时反馈。",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "fetchers"
@@ -2257,7 +2259,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "乐观行通常使用临时 key，重新校验后会被真实记录取代。",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "forms"
@@ -2311,7 +2313,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "变更应使用类似 POST 的方法，使缓存和预取永远不会触发副作用。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -2329,7 +2331,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "getAll 保留多值字段，例如多选框和重复输入。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -2347,7 +2349,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "框架表单是真实的 HTML 表单，因此在水合之前和没有 JS 时也能工作。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "deployment"
@@ -2365,7 +2367,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "preventDefault 取消了框架控制的原生提交路径。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms"
     ]
@@ -2508,7 +2510,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "服务器端 actions 按输入的 name 解析字段。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -2526,7 +2528,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "useSubmit 通过路由器以编程方式提交，与 fetcher 类似但基于导航。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "fetchers"
@@ -2544,7 +2546,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "重定向会提交一次新导航，丢弃先前的乐观视图。",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "navigation"
@@ -2775,7 +2777,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "把待处理 formData 与行 id 匹配，即可实现逐项乐观界面。",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "fetchers"
@@ -2793,7 +2795,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "未勾选的复选框不会出现在 FormData 中，因此 get 返回 null。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -2811,7 +2813,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "getAll 会收集同名字段的每一个值。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms"
     ]
@@ -2828,7 +2830,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "GET 表单会把字段编码进查询字符串。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "navigation"
@@ -2846,7 +2848,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "表单提交表现为 submitting 导航状态，且 formData 可访问。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "navigation",
@@ -2935,7 +2937,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "preventDefault 会取消框架提交，除非代码手动提交。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms"
     ]
@@ -2987,7 +2989,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "重新验证会用服务器真相替换乐观占位符。",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "data-loading"
@@ -3023,7 +3025,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "隐藏字段可以被篡改；定价和权限由服务器决定。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "authentication"
@@ -3041,7 +3043,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Origin 与 Host 的校验能阻止跨站表单提交。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "authentication"
@@ -3059,7 +3061,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "待处理导航状态可驱动控件禁用。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "navigation"
@@ -3095,7 +3097,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "带 GET 的 useSubmit 导航行为如同搜索表单提交。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "navigation"
@@ -3167,7 +3169,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "是否存在于 FormData 中是可靠的勾选信号。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -3185,7 +3187,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "导航 formData 在提交后清除；由重新验证的 loader 数据接管。",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "navigation"
@@ -3238,7 +3240,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "FormData 键是扁平字符串；嵌套命名是应用层需手动解析的约定。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -3274,7 +3276,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "待处理表单数据与 id 匹配会驱动乐观删除样式。",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "forms"
@@ -3310,7 +3312,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "搜索导航由 loader 驱动；新的查询值会生成新的 loader 数据。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "loaders"
@@ -3381,7 +3383,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "默认表单提交指向渲染路由的 action URL。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "routing"
@@ -3417,7 +3419,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "重新验证后要把临时乐观键与服务器记录对齐。",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "data-loading"
@@ -3435,7 +3437,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "FormData 条目会枚举所有已提交字段。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -3471,7 +3473,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "乐观渲染是覆盖在权威 loader 数据之上的待处理状态层。",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "fetchers"
@@ -3507,7 +3509,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "输入名称在 action 中直接映射为 FormData 键。",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "authentication"
@@ -3579,7 +3581,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "ErrorBoundary 导出会捕获抛出的错误，并带状态处理渲染备用界面。",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries"
     ]
@@ -3596,7 +3598,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "isRouteErrorResponse 可缩小抛出的 Response 类型，使边界按状态和数据分支。",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "typescript"
@@ -3614,7 +3616,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "根边界会替代根布局，因此位于根时必须输出完整文档。",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "route-modules"
@@ -3632,7 +3634,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "isRouteErrorResponse 让边界能呈现相应信息并隐藏实现细节。",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries"
     ]
@@ -3649,7 +3651,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "headers() 接收 loaderHeaders 和 actionHeaders，并返回要发送的文档请求头。",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers"
     ]
@@ -3666,7 +3668,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "框架沿分支组合 meta 描述符；重复项如 title 由最深者胜出。",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "nested-routes"
@@ -3684,7 +3686,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Links 输出从路由模块收集的 link 标签，例如样式表。",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "route-modules"
@@ -3810,7 +3812,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "createCookieSessionStorage 及相关适配器持久化受服务器信任的 session 数据。",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "cookies"
@@ -3828,7 +3830,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "修改后再提交 session 会发出更新的 Cookie 响应头。",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "cookies"
@@ -3846,7 +3848,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "销毁 session 会结束当前浏览器 session 状态。",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "authentication"
@@ -3864,7 +3866,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Cookie session 适合放 id 和标志；密钥应放在服务器存储中。",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "cookies",
@@ -3883,7 +3885,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "HttpOnly 阻断 JS 窃取，Secure 要求 HTTPS，SameSite 限制跨站发送。",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "cookies",
       "sessions"
@@ -3901,7 +3903,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "服务器代码在 loader 和 action 中从请求 Cookie 头读取 session。",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "loaders"
@@ -3919,7 +3921,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "认证状态必须在服务器上建立并检查。",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "actions"
@@ -3937,7 +3939,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "隐藏界面不是授权；服务器 loader/action 强制所有权。",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "loaders"
@@ -3955,7 +3957,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "服务器上下文和 session 辅助工具可可靠地向数据函数分发认证信息。",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "sessions"
@@ -3973,7 +3975,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "服务器 action 必须重新授权 id，绝不能继承客户端的信任。",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "actions"
@@ -3991,7 +3993,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "凭据存储使用带每用户盐的专用密码哈希，盐已内置于算法中。",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "sessions"
@@ -4009,7 +4011,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "登录后重新生成 session 状态可降低固定风险。",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "sessions"
@@ -4117,7 +4119,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Node、Cloudflare 或 Deno 预设之类的适配器在各平台上运行框架处理器。",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment"
     ]
@@ -4134,7 +4136,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "适配器的构建对象会喂给渲染文档和数据请求的处理器。",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment",
       "route-modules"
@@ -4152,7 +4154,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "相对或与仓库匹配的 Vite 基础路径可让构建资源在所服务的子路径下加载。",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment",
       "routing"
@@ -4170,7 +4172,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "入口文件为客户端包接线水合和根文档。",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment",
       "route-modules"
@@ -4188,7 +4190,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "类型生成静态关联生产者与消费者的形状，而非运行时保证。",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -4206,7 +4208,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "用生成的类型约束导出可早期捕获签名漂移。",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "actions"
@@ -4224,7 +4226,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "静态类型不保证不可信的运行时载荷。",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -4242,7 +4244,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "泛型形式把钩子结果类型与 loader 返回类型绑定。",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -4260,7 +4262,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "钩子泛型会为组件代码推断 action 返回类型。",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "actions"
@@ -4278,7 +4280,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "待处理界面是暂定的，直到重新验证确认服务器状态。",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "authentication"
@@ -4314,7 +4316,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "登出是一项变更，应经 action 销毁服务器 session 状态。",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "sessions",
@@ -4333,7 +4335,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "SameSite 等级在可用性与跨站请求暴露之间调节。",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "cookies",
       "sessions"
@@ -4405,7 +4407,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "带 property 的 meta 描述符渲染与 HTTP 头不同的社交 meta 标签。",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers"
     ]
@@ -4422,7 +4424,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "每路由的 headers 导出组合其分段的最终响应头。",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "caching"
@@ -4476,7 +4478,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "isRouteErrorResponse 缩小了抛出的 Response 类型，使状态界面得以渲染。",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "typescript"
@@ -4494,7 +4496,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "headers 导出中的回退值提供了公开缓存指令。",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "caching"
@@ -4512,7 +4514,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "更深路由的 meta 覆盖重复项如 title。",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "nested-routes"
@@ -4548,7 +4550,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "提交已变更的 session 会发出 Set-Cookie，使后续请求携带它。",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "cookies"
@@ -4602,7 +4604,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "守卫 loader 重定向未认证用户，同时保留意图。",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "loaders"
@@ -4620,7 +4622,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "action 中的所有权授权阻止跨用户变更。",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "actions"
@@ -4638,7 +4640,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "这些选项序列化了加固的 Cookie 属性。",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "cookies",
       "sessions"
@@ -4674,7 +4676,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "生成的类型反映 loader 返回值；字符串按文本渲染。",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -4692,7 +4694,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "泛型推断出确切的 loader 返回形状。",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -4710,7 +4712,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "失败时重新验证会把乐观界面与权威数据对齐。",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "actions"
@@ -4728,7 +4730,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "销毁并提交 session 会结束后续请求的认证。",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "sessions"
@@ -4746,7 +4748,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "根边界必须自己渲染完整文档外壳。",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "route-modules"
@@ -4764,7 +4766,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "适配器把框架构建接入平台服务器。",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment"
     ]
@@ -4817,7 +4819,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "meta 描述符经 Meta 组件成为 head 标签。",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers"
     ]
@@ -4834,7 +4836,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Cookie session 值客户端可见；切勿在其中存密钥。",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "cookies",
@@ -4871,7 +4873,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "loader 重定向在 fetcher 数据协议中也会被跟随。",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "fetchers"
@@ -4889,7 +4891,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "headers 导出组合最终响应头。",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers"
     ]
@@ -4942,7 +4944,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "fetcher 与 action 载荷有独立于 loader 数据的类型和生命周期。",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "fetchers"
@@ -4960,7 +4962,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "已提交的 Cookie 会随后续请求一起传递，供 session 读取。",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "authentication",
@@ -4979,7 +4981,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "相对基础路径让项目站点资源从嵌套路径加载。",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment",
       "routing"
@@ -4997,7 +4999,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "凭据校验失败返回统一的行内错误，不泄露账户细节。",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "actions"
@@ -5033,7 +5035,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "已匹配路由的 headers 导出参与最终响应。",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "nested-routes"
@@ -5051,7 +5053,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "有类型 fetcher 会从目标 action 或 loader 泛型推断载荷。",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "fetchers"
@@ -5105,7 +5107,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Strict SameSite 在跨站请求时保留不发送 Cookie。",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "cookies",
       "sessions"
@@ -5140,7 +5142,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "处理器把运行时连接到框架渲染和数据处理。",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment",
       "route-modules"
@@ -5176,7 +5178,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "重定向加重新验证会用服务器数据替换乐观占位符。",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "actions"
@@ -5194,7 +5196,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "未设置的描述符会从已匹配分支的祖先继承。",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "nested-routes"
@@ -5212,7 +5214,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "loader 响应可设置浏览器后续发送的 Cookie。",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "loaders"
@@ -5248,7 +5250,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "生成的类型会暴露可空字段，组件必须守卫它们。",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -5302,7 +5304,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "权威重新验证会把记录从渲染数据中移除。",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "fetchers"
@@ -5320,7 +5322,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "服务器 action 从当前请求 URL 的 searchParams 解析返回目标。",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "actions"
@@ -5338,7 +5340,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "适配器面向各运行时，核心处理保持符合 Web 标准。",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment"
     ]
@@ -5355,10 +5357,3610 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "生产边界隐藏内部信息，同时在服务器端记录。",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "deployment"
+    ]
+  },
+  {
+    "id": 301,
+    "type": "theoretical",
+    "question": "在 React Router v7 中，框架模式与旧的独立 Remix 框架相比有何区别？",
+    "options": [
+      "与 React Router 整合在一起的继任框架，将路由、SSR、loaders、actions 和路由模块整合在一个工具中",
+      "单独的路由器库，没有服务端渲染",
+      "构建时静态站点生成器，没有运行时路由",
+      "仅用于服务端组件的 CSS 框架"
+    ],
+    "correctIndex": 0,
+    "explanation": "框架模式将 Remix 式的数据与渲染模型重新与 React Router 结合，使路由模块能在服务器上运行 loaders 和 actions。",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 302,
+    "type": "theoretical",
+    "question": "框架模式中，根路由模块必须提供什么文档外壳？",
+    "options": [
+      "只有片段内的一个 Outlet，其余由浏览器补全",
+      "包含 Meta、Links、Outlet 和 Scripts 的完整 <html>、<head> 和 <body> 结构",
+      "只有失败页面组件和一次重定向",
+      "描述路由树的 JSON 对象"
+    ],
+    "correctIndex": 1,
+    "explanation": "根路由替代整个文档，因此必须渲染 HTML 外壳以及框架组件，由它们输出 head 标签、嵌套内容和脚本。",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 303,
+    "type": "theoretical",
+    "question": "路由模块中的 clientLoader.hydrate 用于做什么？",
+    "options": [
+      "强制服务器 loader 在每次请求时运行两次",
+      "将 Cookie 转存到 localStorage",
+      "将 loader 标记为服务端 action",
+      "在水合后于客户端运行，在组件渲染前可选地（重新）加载 clientLoader 数据，而不是使用 SSR loader 数据"
+    ],
+    "correctIndex": 3,
+    "explanation": "clientLoader.hydrate 让仅客户端的 loader 在水合期间完成或替换其数据，而 HydrationFallback 覆盖初始客户端渲染。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 304,
+    "type": "theoretical",
+    "question": "框架模式中 clientAction 用于做什么？",
+    "options": [
+      "在服务器上运行数据库事务",
+      "在浏览器中完全处理一条路由的 POST，例如仅客户端或 SPA 模式下的变更",
+      "将文件直接上传到服务器磁盘",
+      "从 loader 创建重定向响应"
+    ],
+    "correctIndex": 1,
+    "explanation": "clientAction 是 action 在客户端的对应物，用于无需调用服务端 action 就进行变更的路由。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 305,
+    "type": "theoretical",
+    "question": "single fetch 解决了框架模式数据请求的什么问题？",
+    "options": [
+      "用内存组件状态替换 HTTP 缓存",
+      "使任何 loader 都无需校验 params",
+      "强制每个页面在构建时预渲染",
+      "通过合并导航所需的已匹配 loader/action 数据，减少额外的 .data 往返"
+    ],
+    "correctIndex": 3,
+    "explanation": "Single fetch 将一次导航的数据请求批量处理，嵌套的已匹配路由不必各自往返一次。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "loaders"
+    ]
+  },
+  {
+    "id": 306,
+    "type": "theoretical",
+    "question": "useBlocker 在 React Router 框架模式中让组件能做什么？",
+    "options": [
+      "阻止所有 loaders，直到某个 Promise 解析",
+      "当 blocker 条件为真时阻止导航，例如表单有未保存的更改时",
+      "将受阻路由从路由树中过滤掉",
+      "在没有 JavaScript 时阻止渲染 Form"
+    ],
+    "correctIndex": 1,
+    "explanation": "useBlocker 拦截导航尝试，并在条件成立时提供 proceed/reset 选择。",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "forms"
+    ]
+  },
+  {
+    "id": 307,
+    "type": "theoretical",
+    "question": "为什么在禁用 JavaScript 时框架 Form 仍能成功提交？",
+    "options": [
+      "因为 loaders 完全在 HTML 解析器中运行",
+      "因为它是真实的 HTML 表单，其提交会到达 action，之后框架在 JS 加载时渐进增强该交互",
+      "因为浏览器无需请求就能合成 action 数据",
+      "因为 Forms 会回退到 localStorage 存储"
+    ],
+    "correctIndex": 1,
+    "explanation": "渐进增强意味着原生表单 POST 无需 JS 即可工作；有 JS 时路由器会拦截它以进行客户端过渡。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 308,
+    "type": "theoretical",
+    "question": "POST fetcher 的 submitting、loading 和 idle 状态分别意味着什么？",
+    "options": [
+      "submitting 发送变更，loading 表示其返回后的重新验证/进行中的数据加载，idle 表示 fetcher 已完成",
+      "idle 表示必须渲染错误边界",
+      "三者都表示 fetcher 仍在渲染路由组件",
+      "submitting 只加载 GET 数据，loading 只发送 POST"
+    ],
+    "correctIndex": 0,
+    "explanation": "fetcher POST 之后的中间 loading 阶段表示在返回 idle 前重新验证受影响的 loaders。",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 309,
+    "type": "theoretical",
+    "question": "与 loader 相比，框架如何处理组件渲染时抛出的错误？",
+    "options": [
+      "两类错误都无法被路由的 ErrorBoundary 导出捕获",
+      "Loader 错误会被记录，但渲染错误会变成重定向",
+      "二者都会冒泡到已匹配分支中最近的 ErrorBoundary，渲染错误也会被该边界捕获",
+      "渲染错误总会使文档崩溃并绕过边界"
+    ],
+    "correctIndex": 2,
+    "explanation": "ErrorBoundary 导出构成了其路由子树内 loaders、actions 和渲染的错误处理。",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 310,
+    "type": "theoretical",
+    "question": "多条已匹配路由都导出 headers() 时，文档响应头集合如何形成？",
+    "options": [
+      "响应头仅由没有 loaders 的路由合并",
+      "结果沿分支合并，更深的路由可为文档响应设置或覆盖响应头",
+      "每个 headers() 结果都作为单独的 HTTP 响应发送",
+      "只有根路由的 headers() 结果会被发送"
+    ],
+    "correctIndex": 1,
+    "explanation": "headers 导出接收祖先 loader/action 的响应头，并构成一个合并后的文档响应头集合。",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 311,
+    "type": "theoretical",
+    "question": "cookie session 存储与服务端 session 存储的主要区别是什么？",
+    "options": [
+      "Cookie 存储会对数据加密，因此可存放无限的 MB 级载荷",
+      "Cookie 存储将已签名的 session 数据保存在 Cookie 本身中，而服务端存储仅在 Cookie 中保存 id，数据存放在服务器上",
+      "服务端存储根本不使用 Cookie",
+      "Cookie 存储会将 session 密码发送给每个 API"
+    ],
+    "correctIndex": 1,
+    "explanation": "createCookieSessionStorage 将序列化数据签名后放入 Cookie，因此它可被客户端读取且大小受限，不同于服务端存储。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 312,
+    "type": "theoretical",
+    "question": "为什么不应随意跨不相关的 Cookie 签名用途复用同一密钥？",
+    "options": [
+      "浏览器会拒绝密钥唯一的 Cookie",
+      "Cookie 标记为 httpOnly 后密钥即被忽略",
+      "某一用途泄露或伪造的值可能被重放到另一用途，因此密钥应按用途限定范围并可轮换",
+      "共享密钥可使 Cookie 更小"
+    ],
+    "correctIndex": 2,
+    "explanation": "签名密钥保证该 Cookie 的完整性；限定范围并轮换可在某个密钥被攻破时缩小影响范围。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 313,
+    "type": "theoretical",
+    "question": "框架应用中身份认证与授权的区别是什么？",
+    "options": [
+      "二者是校验密码的可互换名称",
+      "授权只是客户端隐藏按钮",
+      "身份认证证明用户是谁，而授权决定该用户是否可以对资源执行所请求的 action",
+      "身份认证决定缓存响应头"
+    ],
+    "correctIndex": 2,
+    "explanation": "Loaders 和 actions 先确立身份，再对特定资源执行所有权或角色检查。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "actions"
+    ]
+  },
+  {
+    "id": 314,
+    "type": "theoretical",
+    "question": "parseMultipartFormData 在 action 中处理文件上传时做什么？",
+    "options": [
+      "在浏览器中渲染文件预览",
+      "解析 multipart 请求体，并对每个文件部分调用上传处理器，收集条目供 action 使用",
+      "在文件到达 Form 前对其压缩",
+      "将 JSON 请求体转换为 session Cookie"
+    ],
+    "correctIndex": 1,
+    "explanation": "框架上传助手消费 multipart 表单数据，并将 File 部分交给处理器，例如内存或磁盘处理器。",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "actions"
+    ]
+  },
+  {
+    "id": 315,
+    "type": "theoretical",
+    "question": "为什么已认证的 loader 响应通常应避免 public 等共享缓存指令，即使 HTML 外壳看起来很通用？",
+    "options": [
+      "CDN 会拒绝任何包含 Cookie 响应头的响应",
+      "若响应头或键不正确，共享缓存可能存储并向另一用户重放个性化数据",
+      "已认证页面根本无法使用 HTTP",
+      "公开缓存会完全禁用 loaders"
+    ],
+    "correctIndex": 1,
+    "explanation": "个性化 HTML 和数据应使用 private 或 no-store 指令，以防共享缓存把一个用户的响应泄露给另一用户。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "authentication"
+    ]
+  },
+  {
+    "id": 316,
+    "type": "theoretical",
+    "question": "流式 SSR 相比等待每个 loader Promise，对用户有什么可见的好处？",
+    "options": [
+      "快速内容可先刷新，慢速区段则显示回退内容，缩短首次有意义绘制的时间",
+      "它迫使浏览器缓存整个文档",
+      "它保证所有数据打包在单个块中到达",
+      "它消除了对 ErrorBoundary 回退的需要"
+    ],
+    "correctIndex": 0,
+    "explanation": "延迟的 Promise 让服务器先刷新外壳和快速数据，再将慢速区段流式送入 Suspense 边界。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "loaders"
+    ]
+  },
+  {
+    "id": 317,
+    "type": "theoretical",
+    "question": "react-router build 和 typegen 命令在框架模式中提供什么？",
+    "options": [
+      "typegen 用来代替运行时校验 params",
+      "build 会将最终用户密码写入包中",
+      "build 只编译 CSS，从不编译服务端代码",
+      "build 生成用于部署的客户端和服务端包，而 typegen 生成 TypeScript 使用的路由类型"
+    ],
+    "correctIndex": 3,
+    "explanation": "CLI build 输出可部署的资源，typegen 步骤使生成的 +types 与路由配置保持同步。",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "typescript"
+    ]
+  },
+  {
+    "id": 318,
+    "type": "theoretical",
+    "question": "与手写路径字符串相比，href() 如何提供帮助？",
+    "options": [
+      "它绕过对未知路径的路由匹配",
+      "根据已注册的路由配置条目及其参数构建路径，并按已配置路由进行类型检查",
+      "在导航前加密 URL",
+      "获取路由 HTML 并以字符串返回"
+    ],
+    "correctIndex": 1,
+    "explanation": "有类型的 href 辅助函数根据路由定义构建链接，使路径和参数与配置保持一致。",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "routing"
+    ]
+  },
+  {
+    "id": 319,
+    "type": "theoretical",
+    "question": "路由组件在客户端渲染时，loader 或 action 中使用的仅服务端导入会怎样？",
+    "options": [
+      "它们被复制到可见的客户端 script 标签中",
+      "它们在浏览器中再次执行并访问 window",
+      "它们被作为 meta 标签发送以供调试",
+      "框架会将仅服务端的 loader/action 代码从客户端包中剥离，因此其中的密钥不会发送到浏览器"
+    ],
+    "correctIndex": 3,
+    "explanation": "Loaders 和 actions 在服务器运行；客户端包包含其数据契约，而非其服务端实现。",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "loaders"
+    ]
+  },
+  {
+    "id": 320,
+    "type": "theoretical",
+    "question": "SPA 模式（禁用 SSR）下，loaders 通常在哪里运行？",
+    "options": [
+      "只在 service worker 缓存中运行",
+      "在客户端通过 clientLoader 或已获取的数据运行，因为没有服务端渲染请求为外壳运行服务端 loaders",
+      "只在构建时静态生成器中运行",
+      "在每个 Link 组件悬停时运行"
+    ],
+    "correctIndex": 1,
+    "explanation": "没有 SSR 就没有服务器文档请求，因此数据加载转向框架的客户端一侧。",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 321,
+    "type": "theoretical",
+    "question": "服务器入口在框架部署中负责什么？",
+    "options": [
+      "在 JSX 中声明每个 Link 目标",
+      "渲染 HydrationFallback 组件",
+      "将 session 数据存入 Cookie",
+      "根据已构建的框架应用创建请求处理器，并向 loaders 和 actions 提供环境值等平台上下文"
+    ],
+    "correctIndex": 3,
+    "explanation": "entry.server 将已构建应用连接到平台服务器，并把上下文传入框架请求处理。",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 322,
+    "type": "theoretical",
+    "question": "loader 如何将请求的 AbortSignal 与外部 fetch 一起使用？",
+    "options": [
+      "忽略它，因为 fetch 永远无法取消",
+      "将 request.signal 传给 fetch，以便离开导航或取消时能中止下游请求，而不是浪费服务器工作",
+      "将其用作响应状态码",
+      "将 document.cookie 作为 signal 传入"
+    ],
+    "correctIndex": 1,
+    "explanation": "转发 signal 可将浏览器导航的取消传播到 loader 启动的上游 fetch 请求。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 323,
+    "type": "theoretical",
+    "question": "成功 POST action 后为何重定向，而不是内联返回已创建的数据？",
+    "options": [
+      "浏览器后退按钮无法处理内联 action 数据",
+      "返回 data() 的唯一方式是重定向",
+      "POST-redirect-GET 模式使刷新安全，并显示新的规范 URL，而不是重新提交变更",
+      "返回数据会泄露新资源 id"
+    ],
+    "correctIndex": 2,
+    "explanation": "创建后重定向可避免刷新时重复 POST，并让用户落到资源页面。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "navigation"
+    ]
+  },
+  {
+    "id": 324,
+    "type": "theoretical",
+    "question": "shouldRevalidate 如何区分 POST 与普通导航？",
+    "options": [
+      "它会收到包括 formMethod 和 formAction 在内的信息（用于 action 驱动的重新验证），以及 currentUrl 和 nextUrl",
+      "它只收到新的路由 id",
+      "它必须直接检查 window.location",
+      "它收到页面的组件 props"
+    ],
+    "correctIndex": 0,
+    "explanation": "shouldRevalidate 参数描述了可能重运行的触发原因，因此 loader 只在相关变更后重新验证。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "actions"
+    ]
+  },
+  {
+    "id": 325,
+    "type": "theoretical",
+    "question": "action 如何可靠地区分 FormData 中的文本字段与上传的文件？",
+    "options": [
+      "对 multipart 边界进行 URL 解码",
+      "读取 document.querySelector 的值",
+      "只检查字段名后缀",
+      "检查值类型：文本输入产生字符串，而文件输入产生 File（或 Blob）条目"
+    ],
+    "correctIndex": 3,
+    "explanation": "FormData.get 对普通字段返回字符串，对文件输入返回 File，actions 会显式校验它们。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "file-uploads"
+    ]
+  },
+  {
+    "id": 326,
+    "type": "theoretical",
+    "question": "两个 useFetcher 实例何时共享状态，何时各自独立？",
+    "options": [
+      "只有 Form 提交后 fetchers 才共享状态",
+      "fetcher key 会将两个不同的 actions 合并为一个",
+      "默认各调用相互独立，而以相同 key 创建的 fetcher 实例共享同一个 fetcher 状态",
+      "页面上所有 fetchers 总是共享一个状态"
+    ],
+    "correctIndex": 2,
+    "explanation": "useFetcher({ key }) 让多个组件围绕同一个 fetcher 协作，而不同 key 则使提交相互独立。",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "optimistic-ui"
+    ]
+  },
+  {
+    "id": 327,
+    "type": "theoretical",
+    "question": "服务器 action 最终拒绝待处理更改时，乐观 UI 必须做什么？",
+    "options": [
+      "自动重定向到登录页",
+      "在重新验证或错误处理后回滚到服务器确认的数据，替换临时乐观值",
+      "因为用户先看到了被拒值就一直显示它",
+      "将乐观值存入 Cookie"
+    ],
+    "correctIndex": 1,
+    "explanation": "乐观渲染是暂时的；当 action 结果和重新验证的 loader 数据确定后，它们才是事实来源。",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "actions"
+    ]
+  },
+  {
+    "id": 328,
+    "type": "theoretical",
+    "question": "路由模块中 HydrationFallback 与 ErrorBoundary 的区别是什么？",
+    "options": [
+      "ErrorBoundary 只在水合完成前显示",
+      "HydrationFallback 捕获服务器的 loader 错误",
+      "HydrationFallback 在仅客户端加载水合期间渲染，而 ErrorBoundary 在路由抛错时渲染",
+      "二者是同一组件的两个名称"
+    ],
+    "correctIndex": 2,
+    "explanation": "前者覆盖待处理的客户端初始化，后者覆盖故障，因此出现条件不同。",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 329,
+    "type": "theoretical",
+    "question": "除 title 外，路由 meta 导出还能贡献哪些描述符？",
+    "options": [
+      "只有 Cookie 值",
+      "只有 JavaScript 包文件名",
+      "为文档 head 收集的 meta 标签、Open Graph 属性、links 和 scripts",
+      "只有 HTTP 响应状态码"
+    ],
+    "correctIndex": 2,
+    "explanation": "meta() 返回由根 Meta 组件渲染为 head 元素（例如 title 和 og 标签）的描述符。",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 330,
+    "type": "theoretical",
+    "question": "session Cookie 为什么通常带有过期时间（maxAge 或 expires）？",
+    "options": [
+      "过期时间会对 session 数据加密",
+      "Cookie 签名需要过期时间",
+      "过期时间使 Cookie 对 JavaScript 可见",
+      "使浏览器超过预定生命周期后停止发送该 session，陈旧 session 不会无限存在"
+    ],
+    "correctIndex": 3,
+    "explanation": "Session 生命周期属性限定凭据 Cookie 的呈现时长，与退出时的服务端失效互补。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 331,
+    "type": "theoretical",
+    "question": "为什么登录或权限变更后要轮换或重新生成 session？",
+    "options": [
+      "防止登录前（可能已被固定）session id 继续对已认证用户有效",
+      "使 Cookie 存储变大",
+      "改变用户密码哈希",
+      "强制每个 loader 重新验证"
+    ],
+    "correctIndex": 0,
+    "explanation": "在认证时签发新的 session id 可消除与匿名 session 绑定的会话固定风险。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "sessions"
+    ]
+  },
+  {
+    "id": 332,
+    "type": "theoretical",
+    "question": "为什么仅校验上传扩展名在服务器上不足？",
+    "options": [
+      "浏览器总会重写不可信的扩展名",
+      "框架会自动将每个上传重写为 PNG",
+      "文件名和声明的内容类型由客户端提供；服务器还应强制大小限制，并在存储或提供服务前安全地检查/接受内容",
+      "扩展名决定 HTTP 缓存响应头"
+    ],
+    "correctIndex": 2,
+    "explanation": "accept 属性和扩展名只是提示，因此服务器校验不能信任它们来做安全决策。",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "authentication"
+    ]
+  },
+  {
+    "id": 333,
+    "type": "theoretical",
+    "question": "可缓存响应上的 Vary: Cookie 头表示什么？",
+    "options": [
+      "表示该响应绝不能缓存",
+      "表示该响应设置了新的 Cookie 值",
+      "表示 loaders 应忽略 Cookie",
+      "表示存储的响应可能因 Cookie 请求头的不同而不同，因此缓存必须按变体设键，而不是盲目重放某个变体"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vary 告诉共享缓存，Cookie 是此类响应缓存键的一个维度。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "cookies"
+    ]
+  },
+  {
+    "id": 334,
+    "type": "theoretical",
+    "question": "框架模式下流式传输文档响应有何权衡？",
+    "options": [
+      "用户更早看到外壳和快速区段，但慢速区段的回退内容可能显示更久，迟发的错误会在边界中暴露",
+      "流式传输使响应无法被公开缓存",
+      "流式传输会禁用整页的 SSR",
+      "流式传输迫使所有 loaders 在客户端运行"
+    ],
+    "correctIndex": 0,
+    "explanation": "渐进刷新提高了感知速度，同时延迟慢速数据，代价是占位 UI。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "deployment"
+    ]
+  },
+  {
+    "id": 335,
+    "type": "theoretical",
+    "question": "Node 服务器适配器与 edge/fetch 平台适配器的区别是什么？",
+    "options": [
+      "Fetch 适配器永远收不到环境上下文",
+      "Node 适配器将 Node 请求适配到框架处理器，而基于 fetch 的适配器为平台运行时提供符合 Web 标准的 fetch 处理器",
+      "Node 适配器会渲染 React 组件而不是框架",
+      "二者都将 sessions 存入同一个 Cookie"
+    ],
+    "correctIndex": 1,
+    "explanation": "已构建的框架处理器通过与目标运行时请求模型相适应的适配器托管。",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "routing"
+    ]
+  },
+  {
+    "id": 336,
+    "type": "theoretical",
+    "question": "路由变更时为什么需要重新生成 typegen 输出？",
+    "options": [
+      "重新生成会对 loader 数据加密",
+      "生成的类型描述当前路由树、params 以及 loader/action 契约；陈旧类型将不再与配置匹配",
+      "Typegen 会创建 session 存储",
+      "生成的类型会作为运行时校验器发送到浏览器"
+    ],
+    "correctIndex": 1,
+    "explanation": "运行 dev/build 的 typegen 步骤可使 +types 在路由变更后与 routes.ts 保持一致。",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 337,
+    "type": "theoretical",
+    "question": "ScrollRestoration 的 getKey 如何自定义滚动位置？",
+    "options": [
+      "它为某个 location 选择存储键，通常按 pathname，以便不同页面独立于历史条目恢复",
+      "它完全禁用滚动",
+      "它生成随机的滚动偏移",
+      "它设置 Cache-Control 响应头"
+    ],
+    "correctIndex": 0,
+    "explanation": "当基于 pathname 的键不足时，自定义 getKey 函数将 locations 映射到恢复键。",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "routing"
+    ]
+  },
+  {
+    "id": 338,
+    "type": "theoretical",
+    "question": "什么使 splat 路由在匹配排名上低于静态和动态段？",
+    "options": [
+      "splat 匹配路径最宽泛的剩余部分，因此当多条路由可能匹配时，会优先更具体的段",
+      "splat 从不匹配剩余段",
+      "有 splat 时静态路由会被排除",
+      "splat 只在固定超时后匹配"
+    ],
+    "correctIndex": 0,
+    "explanation": "排名优先最具体的匹配；兜底的 splat 是最不具体的后备。",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 339,
+    "type": "theoretical",
+    "question": "向深层嵌套的子组件传递父级数据时，何时 Outlet context 优于 useRouteLoaderData？",
+    "options": [
+      "Outlet context 会替代子路由自身的 loader",
+      "Outlet context 用于布局已渲染的值，而 useRouteLoaderData 可在任意位置按路由 id 读取特定祖先的 loader",
+      "Outlet context 会将服务器密钥传到客户端",
+      "useRouteLoaderData 只在根组件中可用"
+    ],
+    "correctIndex": 1,
+    "explanation": "二者都向下传数据，但一个是来自布局的渲染时上下文，另一个是按路由 id 寻址的有类型 loader 数据。",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "nested-routes",
+      "loaders"
+    ]
+  },
+  {
+    "id": 340,
+    "type": "theoretical",
+    "question": "根路由中的 Scripts 组件输出什么？",
+    "options": [
+      "Session 的 Set-Cookie 响应头",
+      "当前页面的 Meta title 标签",
+      "每条路由的导航链接元素",
+      "水合框架应用和加载其客户端包所需的 script 标签"
+    ],
+    "correctIndex": 3,
+    "explanation": "Scripts 渲染框架的客户端入口脚本，使服务端渲染的文档得以水合。",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "meta-and-headers"
+    ]
+  },
+  {
+    "id": 341,
+    "type": "theoretical",
+    "question": "适配器托管的应用中，框架 context 通常将什么服务器值带入 loaders？",
+    "options": [
+      "浏览器的 localStorage 内容",
+      "根路由的组件 props",
+      "生成的 TypeScript 类型对象",
+      "来自 entry.server 的平台特定值，例如宿主提供的环境绑定或请求上下文"
+    ],
+    "correctIndex": 3,
+    "explanation": "Context 是服务端定义的通道，用于传递 Cloudflare env 或 Node 服务器选项等宿主值。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "deployment"
+    ]
+  },
+  {
+    "id": 342,
+    "type": "theoretical",
+    "question": "从 action 返回 data(payload, { status: 400 }) 与抛出 400 Response 有何不同？",
+    "options": [
+      "二者总会以相同方式填充 useActionData",
+      "抛出会将载荷发送到 action 的组件",
+      "返回 data 总会触发 ErrorBoundary",
+      "返回的载荷会作为 action 数据到达 useActionData/fetchers，而抛出的响应则进入错误处理"
+    ],
+    "correctIndex": 3,
+    "explanation": "校验失败通常以 data 返回，使表单无需进入边界即可渲染字段错误。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "error-boundaries"
+    ]
+  },
+  {
+    "id": 343,
+    "type": "theoretical",
+    "question": "导航时已匹配的嵌套 loaders 如何避免串行瀑布？",
+    "options": [
+      "框架并行启动已匹配的 loaders，并合并其结果以完成过渡",
+      "Loaders 只在上一条路由卸载后运行",
+      "有子路由时跳过父 loader",
+      "每个子 loader 等待其父组件挂载"
+    ],
+    "correctIndex": 0,
+    "explanation": "并行执行 loader 可避免嵌套深度串行化每一次数据请求。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 344,
+    "type": "theoretical",
+    "question": "变更为什么绝不能使用 GET 框架 Form？",
+    "options": [
+      "浏览器会阻止一切 GET 提交",
+      "GET actions 无法读取 search params",
+      "GET 请求应为安全且可缓存的读取；变更应放在 POST actions 中，以免被链接、预取或爬虫触发",
+      "GET 表单不能包含输入字段"
+    ],
+    "correctIndex": 2,
+    "explanation": "使用 POST 进行变更可保持语义安全，防止读取请求意外改变状态。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 345,
+    "type": "theoretical",
+    "question": "fetcher.submit 如何序列化普通对象提交？",
+    "options": [
+      "仅将对象编码到 URL 查询字符串中",
+      "从对象构建 FormData 式条目（处理字符串和文件等值），并像表单 POST 一样发送到目标 action",
+      "将对象存入 session Cookie",
+      "将对象作为 JSON 请求体发送，action 必须按 JSON 解析"
+    ],
+    "correctIndex": 1,
+    "explanation": "以对象调用 fetcher.submit 会模拟表单字段，因此 actions 可一致地通过 formData 读取条目。",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "forms"
+    ]
+  },
+  {
+    "id": 346,
+    "type": "theoretical",
+    "question": "React 的 useOptimistic 如何配合框架乐观 UI 模式？",
+    "options": [
+      "它使 fetcher.formData 在所有情况下都不再必要",
+      "它可以在过渡/action 待处理期间保存临时值，并在确认值确定后自动回滚",
+      "它永久以本地状态替代 loaders",
+      "它在发送前对乐观值加密"
+    ],
+    "correctIndex": 1,
+    "explanation": "fetcher.formData 或 navigation.formData 等框架待处理来源可与临时客户端值对齐。",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "loaders"
+    ]
+  },
+  {
+    "id": 347,
+    "type": "theoretical",
+    "question": "路由 ErrorBoundary 能捕获 clientLoader 或 clientAction 的哪些故障？",
+    "options": [
+      "客户端加载或客户端 actions 期间抛出的错误会像其他路由错误一样冒泡到最近的边界",
+      "只能捕获服务器 loader 错误，不能捕获客户端错误",
+      "客户端故障会自动变成重定向",
+      "客户端错误会绕过所有边界进入浏览器控制台"
+    ],
+    "correctIndex": 0,
+    "explanation": "无论数据来自服务端还是客户端导出，抛出的错误都会传播到分支中最近的边界。",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 348,
+    "type": "theoretical",
+    "question": "headers() 参数 actionHeaders 和 loaderHeaders 代表什么？",
+    "options": [
+      "仅浏览器发送的请求头",
+      "生成的 TypeScript 声明",
+      "已匹配 actions 和 loaders 返回的响应头，路由可在文档响应中转发或覆盖它们",
+      "传给根组件的 props"
+    ],
+    "correctIndex": 2,
+    "explanation": "headers 导出合并 loaders 和 actions 设置的内容，使文档响应能保留缓存或 Cookie 响应头。",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "actions"
+    ]
+  },
+  {
+    "id": 349,
+    "type": "theoretical",
+    "question": "Cookie session 为什么不适合大型或敏感载荷？",
+    "options": [
+      "Cookie 大小受限，且仅签名时可被客户端读取，因此大型或机密数据应存入按 id 键控的服务端存储",
+      "Cookie 无法存储任何字符串值",
+      "已签名 Cookie 会用服务器密钥加密",
+      "浏览器只向同源 fetch 发送 Cookie"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cookie 存储以签名 Cookie 承载数据来替代服务端状态，具有容量和保密性限制。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 350,
+    "type": "theoretical",
+    "question": "生成的 Route.ActionArgs 类型除 request 外还为 action 提供什么？",
+    "options": [
+      "客户端 session 存储",
+      "表单字段的自动 HTML 转义",
+      "已提交密码的运行时校验",
+      "该 action 路由的有类型 params，使访问 action params 时可对照路由定义检查"
+    ],
+    "correctIndex": 3,
+    "explanation": "ActionArgs 将 params 和 request 类型绑定到已配置的路由，与推断出的返回值类型互补。",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "actions"
+    ]
+  },
+  {
+    "id": 351,
+    "type": "practical",
+    "question": "给定 route(\"teams/:teamId\", \"team.tsx\", [index(\"team-home.tsx\")]) 并访问 /teams/9，渲染什么，且 index loader 中的 params.teamId 是什么？",
+    "options": [
+      "params.teamId 是未经转换的数字 9",
+      "URL 返回 404，因为 index 路由没有段",
+      "只有父级渲染，因为 index 路由没有 loader",
+      "index 子路由渲染在 team 布局内，params.teamId 是 \"9\""
+    ],
+    "correctIndex": 3,
+    "explanation": "index 子路由精确匹配父级路径，动态 params 以字符串形式从 URL 暴露。",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 352,
+    "type": "practical",
+    "question": "给定 loader：export function loader({ params }) { return { slug: params.slug }; } 访问 /blog/hello-world 时，组件收到什么？",
+    "options": [
+      "loaderData.slug 是 undefined，因为 loaders 无法读取 slug",
+      "loaderData.slug 是 \"hello-world\"",
+      "loaderData.slug 是 /blog/hello-world",
+      "loaderData.slug 是从 slug 解析出的数字"
+    ],
+    "correctIndex": 1,
+    "explanation": "动态段的值以字符串形式原样通过 params 传入。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "routing"
+    ]
+  },
+  {
+    "id": 353,
+    "type": "practical",
+    "question": "给定 NavLink 的 className={({isActive,isPending})=>isPending?\"pending\":isActive?\"active\":\"\"} 指向 /settings，在导航到 /settings 时过渡期间显示什么类？",
+    "options": [
+      "没有类，因为 NavLink 禁用 pending 样式",
+      "只显示 active 类，因为从不报告 pending",
+      "来自 loader 的服务器生成类",
+      "导航进行期间显示 pending 类"
+    ],
+    "correctIndex": 3,
+    "explanation": "NavLink 的 render-prop 状态能区分进行中的目标（pending）与当前位置（active）。",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "routing"
+    ]
+  },
+  {
+    "id": 354,
+    "type": "practical",
+    "question": "给定 <Form method=\"get\" action=\"/search\"><input name=\"q\" value=\"rain boots\"/></Form> 被提交，会生成什么 URL？",
+    "options": [
+      "/search?q=rain+boots（URL 编码的查询字符串）",
+      "/search#rain+boots（仅片段）",
+      " /search/rain boots（路径段）",
+      "向 /search 发送带 JSON 请求体的 POST"
+    ],
+    "correctIndex": 0,
+    "explanation": "GET 表单提交会将具名字段序列化到 action URL 的查询字符串中。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "navigation"
+    ]
+  },
+  {
+    "id": 355,
+    "type": "practical",
+    "question": "给定：export function shouldRevalidate({ formAction }) { return formAction === \"/posts\"; }，某 action 向 /comments 发送 POST 后，该 loader 会怎样？",
+    "options": [
+      "它只在服务器上重运行",
+      "它在组件中被 action 结果替换",
+      "它不会为该 /comments action 重新验证",
+      "只要运行了 action，它总会重新验证"
+    ],
+    "correctIndex": 2,
+    "explanation": "formAction 让 shouldRevalidate 将重新验证限定到来自特定路由的变更。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "actions"
+    ]
+  },
+  {
+    "id": 356,
+    "type": "practical",
+    "question": "给定 ErrorBoundary 代码：if (isRouteErrorResponse(error)) return <p>{error.status}: {error.data?.title}</p>; 且抛出 data({title:\"No entry\"},{status:404}) 时，渲染什么？",
+    "options": [
+      "通用堆栈跟踪页面",
+      "带部分数据的 loader 组件",
+      "404: undefined，因为 error.data 永不可用",
+      "404: No entry"
+    ],
+    "correctIndex": 3,
+    "explanation": "抛出的 data() 响应将其载荷放在 error.data 上，供边界显示。",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "loaders"
+    ]
+  },
+  {
+    "id": 357,
+    "type": "practical",
+    "question": "给定使用 createCookieSessionStorage 签名的 session Cookie，且未发送 Cookie 时调用 session.get(\"theme\")，get 返回什么？",
+    "options": [
+      "getSession 抛出 null Cookie 响应头错误",
+      "undefined，因为新的空 session 没有 theme 值",
+      "Cookie 序列化字符串本身",
+      "框架默认的 \"dark\""
+    ],
+    "correctIndex": 1,
+    "explanation": "缺失 Cookie 会产生新 session；缺失的键读为 undefined。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 358,
+    "type": "practical",
+    "question": "给定 loader 为所有者草稿返回 data(post, { status: 200, headers: { \"Cache-Control\": \"private, no-store\" } }) 时，共享 CDN 应做什么？",
+    "options": [
+      "不为其他用户存储或重放该响应，因为 private/no-store 禁止共享缓存",
+      "将其转发给每个带浏览器 Cookie 的访客",
+      "将状态剥离为 304",
+      "仅按 URL 键控在公开缓存中"
+    ],
+    "correctIndex": 0,
+    "explanation": "private/no-store 缓存头可保护个性化 loader 响应不受共享缓存影响。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "authentication"
+    ]
+  },
+  {
+    "id": 359,
+    "type": "practical",
+    "question": "给定：<Suspense fallback={<p>Loading…</p>}><Await resolve={loaderData.post}>{(post)=><h1>{post.title}</h1>}</Await></Suspense> 在 Promise 解析前显示什么？",
+    "options": [
+      "回退段落，之后流式值到达时显示标题",
+      "title 为 undefined 的 h1",
+      "整个文档完成前一直空白页",
+      "ErrorBoundary，因为 Promise 是错误"
+    ],
+    "correctIndex": 0,
+    "explanation": "Await 只在 Promise 解析后显示子内容；此前 Suspense 显示回退内容。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "loaders"
+    ]
+  },
+  {
+    "id": 360,
+    "type": "practical",
+    "question": "给定 fetcher：const f = useFetcher(); f.submit({title:\"Hi\"},{method:\"post\",action:\"/posts\"}); 当 f.state===\"submitting\" 以及之后变为 idle 且返回数据 {id:7} 时，组件看到什么？",
+    "options": [
+      "idle 后 f.formData 仍为 {id:7}",
+      "submitting 期间 f.data 为 {id:7}，且 formData 只在卸载时清除",
+      "路由的 useActionData 自动收到 {id:7}",
+      "submitting 期间 f.formData 包含 title Hi；idle 后 f.data 为 {id:7}"
+    ],
+    "correctIndex": 3,
+    "explanation": "fetcher.formData 是进行中的提交，而 fetcher.data 保存已确定的 action 结果。",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "actions"
+    ]
+  },
+  {
+    "id": 361,
+    "type": "practical",
+    "question": "给定注册表单中有 <input type=\"hidden\" name=\"role\" value=\"admin\"/> 且普通用户提交时，安全的 action 必须做什么？",
+    "options": [
+      "拒绝所有包含隐藏输入的表单",
+      "将 role 存入 session Cookie 作为证明",
+      "忽略隐藏的 role 进行授权，在服务器端赋予默认用户角色",
+      "因为隐藏字段由服务器设置而信任 role=admin"
+    ],
+    "correctIndex": 2,
+    "explanation": "隐藏字段在提交时仍由客户端控制，因此权限决策必须在服务器端制定。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "authentication"
+    ]
+  },
+  {
+    "id": 362,
+    "type": "practical",
+    "question": "给定元素代码：items.map(item => { const pending = fetcher.formData?.get(\"id\") === item.id && fetcher.state!==\"idle\"; return <li className={pending?\"deleting\":\"\"}>})，删除 POST 针对 item 3 进行时，哪一行被标记？",
+    "options": [
+      "每一行，因为 fetcher 状态是页面全局样式",
+      "只有 id 与提交 formData 的 id 匹配的行",
+      "没有行，因为 submitting 时 formData 不可用",
+      "总是第一行，与 id 无关"
+    ],
+    "correctIndex": 1,
+    "explanation": "将 fetcher.formData 与 item id 匹配，可将乐观样式限定到受影响的行。",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "fetchers"
+    ]
+  },
+  {
+    "id": 363,
+    "type": "practical",
+    "question": "给定布局：<Outlet context={{ section: \"Billing\" }} />，且子组件读取 useOutletContext() 时，子组件收到什么？",
+    "options": [
+      "undefined，因为 context 无法跨路由传递",
+      "父 loader 数据会自动传入",
+      "最近祖先 Outlet context 的 { section: \"Billing\" }",
+      "子组件自身的 loader 数据"
+    ],
+    "correctIndex": 2,
+    "explanation": "Outlet context 将渲染时值从布局传给嵌套子路由。",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "nested-routes",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 364,
+    "type": "practical",
+    "question": "给定一条只有 clientLoader（没有服务器 loader）且有 HydrationFallback 的路由，延迟客户端数据就绪前的首次客户端渲染显示什么？",
+    "options": [
+      "loaderData 为 undefined 的默认组件",
+      "ErrorBoundary，因为不存在 loader",
+      "HydrationFallback UI",
+      "来自 clientLoader 文件的服务端渲染组件"
+    ],
+    "correctIndex": 2,
+    "explanation": "水合期间 clientLoader 数据可用之前，HydrationFallback 覆盖这个空档。",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "loaders"
+    ]
+  },
+  {
+    "id": 365,
+    "type": "practical",
+    "question": "给定：if (isRouteErrorResponse(error) && error.status===400) return <p>{error.data.field} is invalid</p>; 且抛出 data({field:\"email\"},{status:400}) 时，输出是什么？",
+    "options": [
+      "\"email is invalid\"",
+      "以错误载荷作为 loaderData 的路由组件",
+      "500 堆栈跟踪，因为 400 不是错误响应",
+      "重定向到表单 action"
+    ],
+    "correctIndex": 0,
+    "explanation": "边界可同时根据收窄后的状态和抛出的 data 载荷分支处理。",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "typescript"
+    ]
+  },
+  {
+    "id": 366,
+    "type": "practical",
+    "question": "给定 headers({ loaderHeaders }) { const h = new Headers(loaderHeaders); h.set(\"X-Request-Id\", \"abc\"); return h; } 用于已匹配路由时，文档响应获得什么？",
+    "options": [
+      "Loader 响应头加上 X-Request-Id: abc",
+      "只有 X-Request-Id，因为 Headers 构造会丢弃 loader 响应头",
+      "自动的 Set-Cookie 响应头",
+      "请求方法作为响应头"
+    ],
+    "correctIndex": 0,
+    "explanation": "将 loaderHeaders 复制到新的 Headers 对象中可保留它们并添加新条目。",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "caching"
+    ]
+  },
+  {
+    "id": 367,
+    "type": "practical",
+    "question": "给定登录后返回 redirect(\"/dashboard\", { headers: { \"Set-Cookie\": await commitSession(session, { maxAge: 60*60*24 }) } }) 时，浏览器接下来发送什么？",
+    "options": [
+      "登录时使用的密码",
+      "以查询参数形式发送的完整 session 对象",
+      "session Cookie，直到一天后过期（若仍有效）",
+      "不发送 Cookie，因为重定向响应无法设置 Cookie"
+    ],
+    "correctIndex": 2,
+    "explanation": "commitSession 将 session 以所选生命周期序列化到重定向响应的 Set-Cookie 中。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "authentication"
+    ]
+  },
+  {
+    "id": 368,
+    "type": "practical",
+    "question": "给定 createCookie(\"prefs\") 并在 Cookie 响应头包含 prefs=dark 时调用 await prefs.parse(request.headers.get(\"Cookie\"))，返回什么？",
+    "options": [
+      "\"dark\"，解析出的 Cookie 值",
+      "要设置的新 Cookie",
+      "整个 Cookie 响应头字符串",
+      "undefined，因为 parse 只能用于响应"
+    ],
+    "correctIndex": 0,
+    "explanation": "createCookie 将同一具名 Cookie 的 serialize（响应）与 parse（请求）配对使用。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 369,
+    "type": "practical",
+    "question": "给定受保护的 loader：const user = await getUser(request); if (!user) throw redirect(\"/login?next=/admin\"); 访问匿名 /admin 请求时结果是什么？",
+    "options": [
+      "重定向到 /login?next=/admin",
+      "user 为 undefined 的 admin 组件",
+      "状态始终为 401 的 ErrorBoundary 页面",
+      "供下一位访客使用的缓存 admin HTML"
+    ],
+    "correctIndex": 0,
+    "explanation": "在 loader 中返回数据前守卫，可将匿名用户送往登录。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "loaders"
+    ]
+  },
+  {
+    "id": 370,
+    "type": "practical",
+    "question": "给定上传 action：const file = fd.get(\"avatar\"); if (!(file instanceof File)) return data({error:\"Avatar required\"},{status:400}); 未选择文件时，useActionData 收到什么？",
+    "options": [
+      "undefined，因为校验需要抛错",
+      "名为 avatar 的 File 条目",
+      "ErrorBoundary 400 页面，因为返回 data() 会抛错",
+      "状态为 400 的 action 数据 { error: \"Avatar required\" }"
+    ],
+    "correctIndex": 3,
+    "explanation": "返回（而非抛出）data() 可将校验错误交付给表单的 action 数据。",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "actions"
+    ]
+  },
+  {
+    "id": 371,
+    "type": "practical",
+    "question": "给定 loader：const fast = await getFast(); return { fast, slow: getSlow() }; 且 Suspense 中有 <Await resolve={slow}> 时，初始流式 HTML 包含什么？",
+    "options": [
+      "只有慢速内容，因为快速数据被延迟了",
+      "客户端重定向以重新加载页面",
+      "在 getSlow 解析前什么都没有，因为返回 Promise 字段会阻塞",
+      "外壳/快速内容，且慢速区段显示回退内容"
+    ],
+    "correctIndex": 3,
+    "explanation": "只等待快速数据可让响应先行刷新，而返回的慢速 Promise 稍后流式送达。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 372,
+    "type": "practical",
+    "question": "给定：const data = useLoaderData<typeof loader>(); 且 loader 返回 { user: { id: 1, name: \"Ada\" } } 时，data.user.name 的类型是什么？",
+    "options": [
+      "string，由 loader 返回类型推断",
+      "number，因为名称会被强制转换",
+      "在任何情况下都不检查的 any",
+      "unknown，因为 useLoaderData 会擦除类型"
+    ],
+    "correctIndex": 0,
+    "explanation": "typeof loader 泛型将 loader 返回形状带入组件。",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "loaders"
+    ]
+  },
+  {
+    "id": 373,
+    "type": "practical",
+    "question": "给定 action：return data({ errors: { title: \"Required\" } }, { status: 422 }); 由 fetcher 提交时，fetcher.data 保存什么？",
+    "options": [
+      "{ errors: { title: \"Required\" } }，响应状态为 422",
+      "ErrorBoundary 渲染，因为返回的 4xx data 会抛错",
+      "当前页面未变化的 loader 数据作为 fetcher.data",
+      "undefined，因为只有 200 数据能到达 fetchers"
+    ],
+    "correctIndex": 0,
+    "explanation": "返回（而非抛出）的 action 载荷会落到 fetcher.data，与所选状态无关。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "fetchers"
+    ]
+  },
+  {
+    "id": 374,
+    "type": "practical",
+    "question": "给定 const revalidator = useRevalidator(); revalidator.revalidate(); 在 idle 时调用，会发生什么过渡？",
+    "options": [
+      "state 变为 loading，已匹配 loaders 重运行，然后变为 idle 并带新数据",
+      "当前路由卸载并加载新文档",
+      "只有根 loader 重运行，当前路由从不重运行",
+      "state 变为 submitting，因为发送了 POST"
+    ],
+    "correctIndex": 0,
+    "explanation": "手动重新验证可在没有导航或变更的情况下重运行适用的 loaders。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "fetchers"
+    ]
+  },
+  {
+    "id": 375,
+    "type": "practical",
+    "question": "给定两个组件各自调用 useFetcher({ key: \"cart\" }) 且其一提交时，二者看到什么状态？",
+    "options": [
+      "只有提交的组件更新；另一个抛错",
+      "除非某 Form 使用它，否则忽略 key",
+      "相同的共享 fetcher 状态，包括确定后的 fetcher.data",
+      "两个独立状态，因为每次 hook 调用相互隔离"
+    ],
+    "correctIndex": 2,
+    "explanation": "相同的 fetcher key 有意在组件间共享同一个 fetcher。",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 376,
+    "type": "practical",
+    "question": "给定 route(\"docs/*\", \"docs.tsx\") 和 URL /docs 时，loader 中的 splat 参数 \"*\" 是什么？",
+    "options": [
+      "undefined 抛出为路由错误",
+      "未匹配余量部分的空字符串",
+      "\"docs\"，因为前缀被捕获",
+      "null，且该路由返回 404"
+    ],
+    "correctIndex": 1,
+    "explanation": "splat 可匹配零个段，产生空的余量捕获。",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "loaders"
+    ]
+  },
+  {
+    "id": 377,
+    "type": "practical",
+    "question": "给定 export function loader() { return redirect(\"/login\"); }（返回而非抛出）被客户端 Link 导航调用时，会发生什么？",
+    "options": [
+      "路由器将其跟随为导航重定向到 /login",
+      "重定向被忽略，因为返回只适用于文档",
+      "组件将 Response 对象作为 loaderData 渲染",
+      "ErrorBoundary 渲染该重定向"
+    ],
+    "correctIndex": 0,
+    "explanation": "Loader 返回的重定向在文档导航和客户端导航中都会被路由器遵守。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "navigation"
+    ]
+  },
+  {
+    "id": 378,
+    "type": "practical",
+    "question": "给定在 /invoices 处未带 end prop 的 <Link to=\"/\">，该链接是否处于 active？",
+    "options": [
+      "是，因为 \"/\" 前缀匹配每条路径，除非 end 限定它",
+      "只有 loader 重定向后才是",
+      "否，因为根链接在其他位置从不 active",
+      "只有启用 prefetch 时才是"
+    ],
+    "correctIndex": 0,
+    "explanation": "没有 end 时，NavLink 的 active 匹配基于前缀，因此根链接匹配嵌套路径。",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "routing"
+    ]
+  },
+  {
+    "id": 379,
+    "type": "practical",
+    "question": "给定嵌套路由父级 :teamId 与子级 :memberId 且二者参数名冲突都为 :id 时，子级 useParams() 中 id 返回什么？",
+    "options": [
+      "父级 id，因为父级总胜出",
+      "两个 id 用斜杠拼接",
+      "undefined，因为冲突会移除该参数",
+      "子级的（更深）id 值在合并 params 中胜出"
+    ],
+    "correctIndex": 3,
+    "explanation": "Params 沿分支合并，冲突时更深的匹配覆盖更浅的匹配。",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "nested-routes",
+      "routing"
+    ]
+  },
+  {
+    "id": 380,
+    "type": "practical",
+    "question": "给定 const navigate = useNavigate(); navigate(-1); 在有历史记录的浏览器中，会发生什么？",
+    "options": [
+      "从服务器重新加载文档",
+      "提交最近的表单",
+      "后退一个历史条目",
+      "导航到路由索引 -1，它返回 404"
+    ],
+    "correctIndex": 2,
+    "explanation": "负增量像浏览器后退按钮一样在历史记录中移动。",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "forms"
+    ]
+  },
+  {
+    "id": 381,
+    "type": "practical",
+    "question": "给定在深层子路由中调用 useRouteLoaderData(\"root\")，且根 loader 返回 { shop: \"Books\" } 时，返回什么？",
+    "options": [
+      "undefined，因为只能寻址祖先",
+      "{ shop: \"Books\" }，按根路由 id 寻址",
+      "根路由的 action 数据",
+      "子路由自身的 loader 数据"
+    ],
+    "correctIndex": 1,
+    "explanation": "可在任意后代（或路由自身）中按路由 id 读取路由 loader 数据。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 382,
+    "type": "practical",
+    "question": "给定 action：const fd = await request.formData(); return { kind: typeof fd.get(\"note\") }; 文本输入 note=hi 时，kind 是什么？",
+    "options": [
+      "所有 FormData 条目都是 \"object\"",
+      "\"string\"",
+      "\"File\"，因为每个字段都变成 File",
+      "undefined，因为 typeof 字符串被隐藏"
+    ],
+    "correctIndex": 1,
+    "explanation": "FormData 中文本字段是字符串；只有文件输入产生 File 条目。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 383,
+    "type": "practical",
+    "question": "给定组件解构 Route.ComponentProps 中的 actionData，且 action 返回 data({error:\"Bad\"},{status:400}) 时，actionData.error 的类型来自什么？",
+    "options": [
+      "只来自 loader 返回类型",
+      "window.location 的 search params",
+      "该路由 action 推断出的返回形状",
+      "手动声明的全局接口"
+    ],
+    "correctIndex": 2,
+    "explanation": "ComponentProps 将 actionData 绑定到 action 推断出的返回类型。",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "actions"
+    ]
+  },
+  {
+    "id": 384,
+    "type": "practical",
+    "question": "给定 <Form method=\"post\" encType=\"multipart/form-data\"> 含 <input type=\"file\" name=\"photo\"> 且禁用 JS 时，action 如何收到照片？",
+    "options": [
+      "查询字符串中的 JSON 字段",
+      "浏览器自动插入的 base64 字符串",
+      "解析 multipart 请求体后在 action 中可读的 File 条目",
+      "什么都收不到，因为上传需要 JavaScript"
+    ],
+    "correctIndex": 2,
+    "explanation": "原生 multipart 提交携带文件部分，服务器 action 无需 JS 即可解析。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "file-uploads"
+    ]
+  },
+  {
+    "id": 385,
+    "type": "practical",
+    "question": "给定：const f = useFetcher(); f.load(\"/api/stats\"); 在同一 fetcher 上快速连续调用两次时，第一次 load 会怎样？",
+    "options": [
+      "路由将两个响应合并为一个对象",
+      "第二次调用同步抛错",
+      "两次加载竞速，较慢者总覆盖",
+      "后来的 load 取代/取消该 fetcher 早先进行中的 load 状态"
+    ],
+    "correctIndex": 3,
+    "explanation": "单个 fetcher 只跟踪一个进行中的 load/提交，因此新 load 会替换进行中的 load。",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "loaders"
+    ]
+  },
+  {
+    "id": 386,
+    "type": "practical",
+    "question": "给定 blocker：const blocker = useBlocker(dirty); if (blocker.state===\"blocked\") 渲染调用 blocker.proceed() 的确认时，proceed 做什么？",
+    "options": [
+      "允许被阻止的导航继续",
+      "自动提交表单",
+      "将路由重置为其 loader 数据",
+      "抛出 redirect Response"
+    ],
+    "correctIndex": 0,
+    "explanation": "proceed() 释放被拦截的导航；reset() 则取消它。",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "forms"
+    ]
+  },
+  {
+    "id": 387,
+    "type": "practical",
+    "question": "给定按 DOM 顺序提交的字段 name、email、再次 name，request.formData().entries() 按什么顺序产生？",
+    "options": [
+      "按字段名字母顺序",
+      "输入的逆序",
+      "只有唯一名称，去重后",
+      "提交/DOM 顺序的条目：name、email，然后再次 name"
+    ],
+    "correctIndex": 3,
+    "explanation": "FormData 保留字段追加/提交的顺序。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 388,
+    "type": "practical",
+    "question": "给定根路由渲染 <Outlet/> 但省略 <Scripts/> 时，SSR 后什么会坏掉？",
+    "options": [
+      "Loaders 无法读取 sessions",
+      "Meta 标签重复",
+      "页面渲染服务器 HTML，但不水合/不运行客户端框架包",
+      "Loaders 在服务器上停止运行"
+    ],
+    "correctIndex": 2,
+    "explanation": "Scripts 加载客户端入口；没有它，交互和客户端路由永不启动。",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "deployment"
+    ]
+  },
+  {
+    "id": 389,
+    "type": "practical",
+    "question": "给定父级 meta() 返回 [{title:\"Docs\"}]，子级返回 [{title:\"Intro\"}] 时，文档 title 是什么？",
+    "options": [
+      "来自更深已匹配路由的 \"Intro\"",
+      "没有 title，因为重复 title 相互抵消",
+      "默认用竖线拼接两个 title",
+      "\"Docs\"，因为父级总在 meta 合并中胜出"
+    ],
+    "correctIndex": 0,
+    "explanation": "更深的 meta 条目覆盖祖先同一描述符（如 title）的条目。",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 390,
+    "type": "practical",
+    "question": "给定已认证仪表板路由的 headers 导出返回 { \"Cache-Control\": \"no-store\" } 时，浏览器/代理如何处理响应？",
+    "options": [
+      "剥离 Set-Cookie 响应头",
+      "自动转换为 304",
+      "在该 URL 为所有人公开缓存",
+      "遵守 no-store 的缓存不存储它，因此按规则重新获取/重新验证个性化数据"
+    ],
+    "correctIndex": 3,
+    "explanation": "no-store 禁止存储响应，可保护个性化内容。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "authentication"
+    ]
+  },
+  {
+    "id": 391,
+    "type": "practical",
+    "question": "给定两个延迟字段分别由独立 <Suspense> 回退中的独立 <Await> 边界等待时，慢的第二字段延迟什么？",
+    "options": [
+      "整个文档，直到客户端加载 JS",
+      "只有其自身边界的回退；第一区段可更早显示",
+      "两个区段，因为一个 loader Promise 阻塞全部",
+      "headers 导出结果"
+    ],
+    "correctIndex": 1,
+    "explanation": "独立的 Suspense/Await 边界各自独立流式传输。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "loaders"
+    ]
+  },
+  {
+    "id": 392,
+    "type": "practical",
+    "question": "给定为客户端 JS 必须读取的纯 UI 偏好以 serialize(\"dark\", { httpOnly: true }) 创建 Cookie 时，问题是什么？",
+    "options": [
+      "httpOnly Cookie 无法被浏览器发送",
+      "该 Cookie 立即过期",
+      "httpOnly Cookie 对 document.cookie 不可见，因此客户端 JS 无法读取该偏好值",
+      "该值被加密，parse() 无法读取"
+    ],
+    "correctIndex": 2,
+    "explanation": "httpOnly 是针对机密的安全属性；可读偏好不应设置它。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 393,
+    "type": "practical",
+    "question": "给定登录 action 校验密码后设置 userId 并返回 redirect(\"/dashboard\") 时，dashboard loader 从何处识别用户？",
+    "options": [
+      "随 dashboard 请求发送的 session Cookie，通过 getSession 读取",
+      "浏览器缓存的密码字段",
+      "重定向助手添加的查询参数",
+      "action 写入的 localStorage"
+    ],
+    "correctIndex": 0,
+    "explanation": "已提交的 session Cookie 将身份带到后续 loader 请求。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "sessions"
+    ]
+  },
+  {
+    "id": 394,
+    "type": "practical",
+    "question": "给定 <input type=\"file\" accept=\"image/png\">，且用 curl 将改名为 photo.png 的 shell 脚本上传到 action 时，安全的 action 依赖什么？",
+    "options": [
+      "浏览器阻止 curl 上传",
+      "服务器强制执行的 accept 属性",
+      "文件名扩展名作为内容证明",
+      "服务器端大小/类型/内容校验，因为 accept 只是选择器提示"
+    ],
+    "correctIndex": 3,
+    "explanation": "客户端提示可被绕过；上传必须在服务器端安全校验和处理。",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "authentication"
+    ]
+  },
+  {
+    "id": 395,
+    "type": "practical",
+    "question": "给定公开站点地图 loader 返回 new Response(xml, { headers: { \"Content-Type\": \"application/xml\", \"Cache-Control\": \"public, max-age=3600\" } }) 时，CDN 如何处理重复请求？",
+    "options": [
+      "它为访客将 XML 转为 JSON",
+      "它可在至多一小时内提供缓存站点地图而不访问源站",
+      "它必须每次请求都访问源站，因为 XML 无法缓存",
+      "它在响应上设置 session Cookie"
+    ],
+    "correctIndex": 1,
+    "explanation": "资源响应上的公开缓存头允许在声明的生命周期内共享缓存。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 396,
+    "type": "practical",
+    "question": "给定 <Await resolve={data.item} errorElement={<p>Failed</p>}> 式处理，且 Promise 拒绝并存在外层 ErrorBoundary 时，渲染什么？",
+    "options": [
+      "重定向到 loader URL",
+      "字段为 undefined 的 item",
+      "永远回退，因为拒绝被当作进行中",
+      "该区段的边界/错误 UI，而不是 item 内容"
+    ],
+    "correctIndex": 3,
+    "explanation": "被拒的延迟 Promise 会在边界中以错误形式暴露，而非解析后的内容。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "error-boundaries"
+    ]
+  },
+  {
+    "id": 397,
+    "type": "practical",
+    "question": "给定 fetch 平台的入口代码：export default { fetch(request, env) { return handler(request, { env }); } } 由框架构建适配而来，loaders 如何访问 env？",
+    "options": [
+      "通过浏览器中的 window.env",
+      "通过服务器入口传给请求处理器的 context",
+      "通过 session Cookie 值",
+      "通过根渲染的 meta 标签"
+    ],
+    "correctIndex": 1,
+    "explanation": "平台绑定作为服务器上下文传入，而不是装入客户端 HTML。",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "loaders"
+    ]
+  },
+  {
+    "id": 398,
+    "type": "practical",
+    "question": "给定 loaderData 类型为 { user: { name: string } | null }，且访客（user 为 null）时无守卫地访问 loaderData.user.name，运行时结果是什么？",
+    "options": [
+      "TypeScript 自动插入运行时 null 检查",
+      "Loader 重运行直到 user 非 null",
+      "名称安全地渲染为空文本",
+      "渲染时 TypeError，被最近的 ErrorBoundary 捕获"
+    ],
+    "correctIndex": 3,
+    "explanation": "可空推断类型需要收窄/守卫；类型本身不会改变运行时值。",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "error-boundaries"
+    ]
+  },
+  {
+    "id": 399,
+    "type": "practical",
+    "question": "给定 action 代码：const fd = await request.formData(); const tags = fd.getAll(\"tag\"); 提交 tag=a&tag=b 时，tags 是什么？",
+    "options": [
+      "单个字符串 \"a,b\"",
+      "[\"a\", \"b\"]，按提交顺序",
+      "只有 \"b\"，因为后值在 getAll 中覆盖前值",
+      "文本输入的 File 列表"
+    ],
+    "correctIndex": 1,
+    "explanation": "getAll 收集重复字段名的每个条目。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 400,
+    "type": "practical",
+    "question": "给定 shouldRevalidate({ actionResult }) { return actionResult !== undefined; }，fetcher POST 向另一路由返回 data 后，当前页面 loaders 做什么？",
+    "options": [
+      "Fetcher POST 后它们从不重新验证",
+      "它们重定向到 fetcher 的 action URL",
+      "它们重新验证，因为重新验证决策时存在 action 结果",
+      "只有 fetcher 目标路由组件重渲染"
+    ],
+    "correctIndex": 2,
+    "explanation": "Action 结果会为受影响的 loaders 触发 shouldRevalidate 检查。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "fetchers"
+    ]
+  },
+  {
+    "id": 401,
+    "type": "theoretical",
+    "question": "React Router v7 中，声明式、数据和框架模式的区别是什么？",
+    "options": [
+      "框架模式只用于 CSS，数据模式只用于数据库",
+      "声明式模式每条路由都需要服务器入口",
+      "声明式模式只是路由器，数据模式在此基础上用路由器实例加入 loaders/actions，而框架模式再加入 routes 配置、SSR 以及文件/入口约定",
+      "三者是同一 SPA 设置的三个名称"
+    ],
+    "correctIndex": 2,
+    "explanation": "各模式层层叠加能力：路由原语，再到数据 APIs，再到完整框架约定和 SSR 管线。",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 402,
+    "type": "theoretical",
+    "question": "子路由抛错且不存在子级 ErrorBoundary 时，同级页面会怎样？",
+    "options": [
+      "整个应用重定向到根路由",
+      "同级页面不带子路由预渲染",
+      "只有子级文本变空白，同级继续渲染错误",
+      "错误冒泡到最近的祖先 ErrorBoundary，替换该子树的渲染"
+    ],
+    "correctIndex": 3,
+    "explanation": "边界传播会替换最近边界的子树，它可能位于父级布局中。",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 403,
+    "type": "theoretical",
+    "question": "框架模式中客户端入口负责什么？",
+    "options": [
+      "将密码存入 Cookie",
+      "定义每条路由的 loader",
+      "从磁盘提供静态资源",
+      "使用框架客户端运行时，启动服务端渲染应用的水合或启动 SPA"
+    ],
+    "correctIndex": 3,
+    "explanation": "entry.client 在已渲染文档之上创建客户端路由器/水合。",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "deployment"
+    ]
+  },
+  {
+    "id": 404,
+    "type": "theoretical",
+    "question": "Link 的 preventScrollReset 与 ScrollRestoration 如何交互？",
+    "options": [
+      "二者总强制滚动到顶部",
+      "ScrollRestoration 只适用于外部 URL",
+      "preventScrollReset 表示该次导航不重置滚动，而 ScrollRestoration 在其他情况下管理位置的恢复/重置",
+      "preventScrollReset 会禁用 Link 导航"
+    ],
+    "correctIndex": 2,
+    "explanation": "单次导航选项可退出根处管理的默认滚动行为。",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 405,
+    "type": "theoretical",
+    "question": "客户端导航为何可复用某路由的 loader 数据，而不是每次重新获取？",
+    "options": [
+      "浏览器缓存自动存储 loader JSON",
+      "客户端导航对所有路由跳过 loaders",
+      "路由器的 loader 缓存和 shouldRevalidate 决定新鲜度，未变更的已匹配 loaders 无需在每次过渡时重运行",
+      "Loaders 首次加载后永久记忆化"
+    ],
+    "correctIndex": 2,
+    "explanation": "重新验证规则在客户端过渡期间平衡新鲜度与重新获取成本。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 406,
+    "type": "theoretical",
+    "question": "框架依赖什么同源保护来处理增强型 Form POST？",
+    "options": [
+      "它校验路由器处理变更的提交来源/主机特征，与 SameSite Cookie 一起防跨站 POST",
+      "它要求每个表单都用 CAPTCHA",
+      "它只信任看似 CSRF 的隐藏字段",
+      "它禁用来自 fetchers 的 POST"
+    ],
+    "correctIndex": 0,
+    "explanation": "变更请求上的同源检查与 Cookie 属性一起降低跨站伪造风险。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 407,
+    "type": "theoretical",
+    "question": "single fetch 对客户端 loader 数据使用什么请求模式？",
+    "options": [
+      "已匹配路由的数据请求被合并（通常经 .data 端点），而不是每条路由一个请求",
+      "每个 loader 都用 WebSocket 消息",
+      "每条路由段一个文档请求",
+      "按 URL 生成的静态 JSON 文件"
+    ],
+    "correctIndex": 0,
+    "explanation": "批量处理已匹配的 loader 数据可减少客户端导航期间的往返。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "loaders"
+    ]
+  },
+  {
+    "id": 408,
+    "type": "theoretical",
+    "question": "启用 JavaScript 但缺少路由器 action 时，增强型框架 Form 提交会怎样？",
+    "options": [
+      "Loader 改为创建资源",
+      "表单被转换为 GET 搜索",
+      "提交到达路由但没有匹配的 action，并以错误/405 式失败暴露，而非静默创建数据",
+      "浏览器会虚构默认 action"
+    ],
+    "correctIndex": 2,
+    "explanation": "POST 目标必须有 actions；loaders 处理读取，而非变更。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 409,
+    "type": "theoretical",
+    "question": "fetcher.load 与点击预取的同一 GET 路由 Link 有何不同？",
+    "options": [
+      "二者包括导航在内完全相同",
+      "Link 预取从不调用 loaders",
+      "fetcher.load 总运行目标 action",
+      "fetcher.load 不导航地将该路由 loader 数据获取到 fetcher.data，而 Link 过渡会替换页面并运行已匹配的 loaders"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fetchers 将数据加载与导航状态和页面替换解耦。",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "loaders"
+    ]
+  },
+  {
+    "id": 410,
+    "type": "theoretical",
+    "question": "action 以抛出代替返回校验错误数据时，乐观 UI 会怎样？",
+    "options": [
+      "提交以 action 数据确定，乐观待处理值清除，确认的 loader 数据再次驱动 UI",
+      "页面为 400 data 返回进入 ErrorBoundary",
+      "乐观值持续到用户手动清除它",
+      "校验失败时跳过 loaders"
+    ],
+    "correctIndex": 0,
+    "explanation": "返回错误是正常 action 结果，因此待处理乐观状态会基于服务器数据解决。",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "actions"
+    ]
+  },
+  {
+    "id": 411,
+    "type": "theoretical",
+    "question": "根 ErrorBoundary 替换根布局时为何应渲染 Meta/Links/Scripts？",
+    "options": [
+      "向用户隐藏错误状态",
+      "重运行失败的 loader",
+      "在错误页面设置 session Cookie",
+      "使错误文档仍是包含样式、head 标签以及适当时水合脚本的有效 HTML 页面"
+    ],
+    "correctIndex": 3,
+    "explanation": "根边界是其子树错误时的文档外壳，必须输出完整页面。",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 412,
+    "type": "theoretical",
+    "question": "除简单标签外，meta() 还能返回哪些结构化数据描述符条目？",
+    "options": [
+      "HTTP 状态码",
+      "描述 link 和 script 元素以及文档 head 的 meta 标签的条目",
+      "数据库列定义",
+      "只有 og:title 字符串"
+    ],
+    "correctIndex": 1,
+    "explanation": "Meta 描述符映射到框架通过 Meta 组件渲染的 head 元素。",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 413,
+    "type": "theoretical",
+    "question": "为何已签名但未加密的 Cookie session 数据是隐私隐患？",
+    "options": [
+      "持有 Cookie 者可读取其内容，即使没有密钥也无法伪造有效签名数据",
+      "没有密钥任何人都能伪造它",
+      "签名会用公钥加密它",
+      "Cookie 默认发送给每个网站"
+    ],
+    "correctIndex": 0,
+    "explanation": "完整性签名不等于保密性；密钥和个人数据应放在服务器端。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 414,
+    "type": "theoretical",
+    "question": "哪些 Cookie 属性最直接地加固 session Cookie？",
+    "options": [
+      "省略 Cookie 名称",
+      "将 Domain 设置为公共后缀",
+      "较大的 Cookie 值",
+      "HttpOnly、HTTPS 上的 Secure、SameSite 及适当作用域的 Path，并加上过期时间"
+    ],
+    "correctIndex": 3,
+    "explanation": "这些属性限制脚本访问、传输暴露、跨站发送和作用域。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 415,
+    "type": "theoretical",
+    "question": "密码校验为何使用慢速加盐哈希比较，而不是存储/比较明文？",
+    "options": [
+      "加盐自适应哈希在数据库泄露时可抵抗离线猜测，并避免暴露可重用的密码",
+      "明文比较更快，因此更可取",
+      "哈希使登录限流完全不需要",
+      "盐作为 session Cookie 存储"
+    ],
+    "correctIndex": 0,
+    "explanation": "身份认证存储的是校验器而非密码，并用哈希库进行比较。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "sessions"
+    ]
+  },
+  {
+    "id": 416,
+    "type": "theoretical",
+    "question": "将 multipart 上传处理器流式写入对象存储（而非内存缓冲）有何优势？",
+    "options": [
+      "内存上传总会被浏览器拒绝",
+      "对象存储使授权检查不再需要",
+      "流式传输会自动加密文件",
+      "大文件无需完全保存在服务器内存中，可在到达时存储，并在流式期间强制大小限制"
+    ],
+    "correctIndex": 3,
+    "explanation": "上传处理器可在强制限制的同时将部分传到存储，适合更大的文件。",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "deployment"
+    ]
+  },
+  {
+    "id": 417,
+    "type": "theoretical",
+    "question": "HTTP 缓存 loader 数据与路由器的内存 loader 新鲜度有何不同？",
+    "options": [
+      "二者是同一缓存的两个名称",
+      "HTTP Cache-Control 管浏览器/共享缓存存储响应，而路由器新鲜度管客户端导航是否重运行 loaders",
+      "路由器新鲜度会自动设置 CDN 响应头",
+      "HTTP 缓存每次命中都重运行 loaders"
+    ],
+    "correctIndex": 1,
+    "explanation": "两层都会影响陈旧度，但作用于不同的存储和触发条件。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 418,
+    "type": "theoretical",
+    "question": "流式 SSR 对延迟区段产生什么刷新顺序？",
+    "options": [
+      "流式传输按区段发送单独文档",
+      "外壳和已解析区段先刷新，之后各块在 Promise 解析时替换 Suspense 回退",
+      "所有区段只在最后一起刷新",
+      "延迟区段在文档 head 前刷新"
+    ],
+    "correctIndex": 1,
+    "explanation": "React 流式 SSR 先发出回退，再在延迟数据到达时修补它们。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "loaders"
+    ]
+  },
+  {
+    "id": 419,
+    "type": "theoretical",
+    "question": "框架模式下 fetch 平台适配器通常如何接收环境绑定？",
+    "options": [
+      "entry.server 将平台 env/context 传入 createRequestHandler，后者将其作为 context 暴露给 loaders/actions",
+      "Loaders 从 localStorage 读取绑定",
+      "Env 值被渲染进 Meta 标签",
+      ".env 文件被打包进客户端 JS"
+    ],
+    "correctIndex": 0,
+    "explanation": "宿主提供的值通过服务器 context 传递，使密钥不进入客户端。",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "loaders"
+    ]
+  },
+  {
+    "id": 420,
+    "type": "theoretical",
+    "question": "data() 重载推断为 TypeScript 中的 loader 提供了什么？",
+    "options": [
+      "状态与载荷匹配的运行时校验",
+      "返回载荷类型被推断供 loaderData 使用，而 status/headers 选项与载荷相互独立",
+      "载荷类型擦除为 unknown",
+      "载荷自动转换为 Response 正文字类型"
+    ],
+    "correctIndex": 1,
+    "explanation": "data() 保留供消费者使用的载荷推断，同时携带响应选项。",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "loaders"
+    ]
+  },
+  {
+    "id": 421,
+    "type": "theoretical",
+    "question": "useNavigation().state 在过渡期间区分什么？",
+    "options": [
+      "idle 表示已确定，导航的 loaders 运行时为 loading，表单/action 提交进行时为 submitting",
+      "只区分文档是否下载完毕",
+      "区分是否启用了滚动恢复",
+      "区分页面上是否存在任何 fetcher"
+    ],
+    "correctIndex": 0,
+    "explanation": "导航和表单提交阶段以不同方式驱动待处理 UI。",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 422,
+    "type": "theoretical",
+    "question": "布局路由为什么需要稳定的 id，以供子路由使用 useRouteLoaderData？",
+    "options": [
+      "Id 完全替代 URL params",
+      "路由 id 在路由器存储中寻址 loader 数据，因此子路由必须引用布局的实际 id",
+      "Id 在运行时由组件显示名称生成",
+      "稳定 id 让 loaders 可跳过重新验证"
+    ],
+    "correctIndex": 1,
+    "explanation": "按 id 寻址可避免多个祖先都有 loaders 时的歧义。",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "nested-routes",
+      "loaders"
+    ]
+  },
+  {
+    "id": 423,
+    "type": "theoretical",
+    "question": "路由同时存在服务器 loader 和 clientLoader 时，客户端上哪一份 loader 数据胜出？",
+    "options": [
+      "浏览器选择最后结束的那份",
+      "clientLoader 总在 SSR 前替代服务器数据",
+      "框架规则在 SSR/水合时使用服务器 loader 数据，除非 clientLoader.hydrate 选择在客户端加载/替换它",
+      "二者按字段自动合并"
+    ],
+    "correctIndex": 2,
+    "explanation": "clientLoader.hydrate 是水合期间显式选择客户端加载的方式。",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "loaders"
+    ]
+  },
+  {
+    "id": 424,
+    "type": "theoretical",
+    "question": "clientLoader 可以抛出路由器会跟随的重定向吗？",
+    "options": [
+      "可以，客户端 loader 错误和重定向参与与其他导航相同的路由/错误处理",
+      "它们必须在 window.onerror 中捕获",
+      "不可以，重定向只能来自服务器 loaders",
+      "clientLoader 的重定向会被渲染为组件"
+    ],
+    "correctIndex": 0,
+    "explanation": "客户端 loaders 在路由器内部运行，因此抛出的重定向是导航信号。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "navigation"
+    ]
+  },
+  {
+    "id": 425,
+    "type": "theoretical",
+    "question": "action 返回完整 Response（而非 data() 或 redirect()）时，fetcher 收到什么？",
+    "options": [
+      "Fetcher 按框架处理接收该响应的已解析/正文数据，而文档 POST 则遵循该响应语义",
+      "只有 ErrorBoundary 能接收完整 Responses",
+      "Fetchers 忽略一切非 data() 返回",
+      "完整 Responses 变成 session Cookie"
+    ],
+    "correctIndex": 0,
+    "explanation": "Actions 可直接返回 Responses；fetchers 将其数据呈现到 fetcher.data。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "fetchers"
+    ]
+  },
+  {
+    "id": 426,
+    "type": "theoretical",
+    "question": "哪些参数可帮助 shouldRevalidate 避免因无关的 search 变化而重新获取 loader？",
+    "options": [
+      "组件的 props 对象",
+      "Session Cookie 内容",
+      "currentUrl/nextUrl 和表单信息可让它在变化不影响该 loader 输入时返回 false",
+      "浏览器的性能条目"
+    ],
+    "correctIndex": 2,
+    "explanation": "关于 URL 和提交的上下文支持选择性重新验证。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "loaders"
+    ]
+  },
+  {
+    "id": 427,
+    "type": "theoretical",
+    "question": "没有状态库时框架表单应如何优先使用非受控输入？",
+    "options": [
+      "将每次按键同步到 Cookie 中",
+      "从不给输入 name 属性",
+      "所有字段都要求受控输入",
+      "由 DOM 保存值并在 action 中从 FormData 读取，需要时从 loader/action 数据重新渲染默认值"
+    ],
+    "correctIndex": 3,
+    "explanation": "原生表单状态加上服务器 action 解析是渐进增强的基线。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 428,
+    "type": "theoretical",
+    "question": "任何 load 或 submit 完成前，fetcher.data 是什么？",
+    "options": [
+      "框架保证的空对象 {}",
+      "默认当前页面 loader 数据",
+      "undefined，直到 fetcher 成功收到数据",
+      "已提交的 FormData 对象"
+    ],
+    "correctIndex": 2,
+    "explanation": "只有响应确定后 fetches 才填充 fetcher.data。",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 429,
+    "type": "theoretical",
+    "question": "乐观列表如何在成功后显示待处理条目的真实服务器 id？",
+    "options": [
+      "重新验证的 loader 数据替换临时条目，因此确定后渲染键/id 应来自确认数据",
+      "乐观条目永远保留临时 id",
+      "临时 id 在 Cookie 中被重写",
+      "服务器将临时 id 采用为其主键"
+    ],
+    "correctIndex": 0,
+    "explanation": "确认后，loader 数据中持久化的标识符替换临时标识符。",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 430,
+    "type": "theoretical",
+    "question": "SSR 流式期间其 Promise 待处理时，延迟区段渲染什么？",
+    "options": [
+      "ErrorBoundary，因为进行中是错误",
+      "水合前一直空白文档",
+      "父 loader 的整页再次渲染",
+      "其 Suspense 回退出现在流式 HTML 中，Promise 块到达时被替换"
+    ],
+    "correctIndex": 3,
+    "explanation": "回退是待处理流式内容的占位符。",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "streaming"
+    ]
+  },
+  {
+    "id": 431,
+    "type": "theoretical",
+    "question": "叶子路由未返回 title meta 而父级返回时，哪个 title 胜出？",
+    "options": [
+      "根 title 总覆盖其他所有 title",
+      "Title 自动拼接",
+      "父级 title 仍然有效，因为 meta 沿分支合并且叶子未添加覆盖",
+      "不发出 title 元素"
+    ],
+    "correctIndex": 2,
+    "explanation": "合并会从祖先补齐叶子缺失的描述符。",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 432,
+    "type": "theoretical",
+    "question": "为什么必须将 destroySession 的结果发送给浏览器，而不只在服务器调用它？",
+    "options": [
+      "过期/清除的 Set-Cookie 响应头必须到达浏览器，才能移除/替换存储的 session Cookie",
+      "服务器可撤销一个永不再发送的 Cookie",
+      "调用它会远程删除浏览器存储中的 Cookie",
+      "destroySession 会自动重定向"
+    ],
+    "correctIndex": 0,
+    "explanation": "浏览器收到过期的 Set-Cookie 响应头时 Cookie 才会被删除。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 433,
+    "type": "theoretical",
+    "question": "createCookie 中的 cookie parse 与 serialize 如何配对？",
+    "options": [
+      "serialize 为响应生成 Set-Cookie 值，parse 从请求 Cookie 响应头读回值",
+      "二者只在客户端组件中可用",
+      "parse 会自动设置 expires",
+      "serialize 读取请求，parse 写响应"
+    ],
+    "correctIndex": 0,
+    "explanation": "这对组合支持在服务器请求与响应之间往返具名 Cookie。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 434,
+    "type": "theoretical",
+    "question": "登录后为何签发新 session id，而不是复用匿名 id？",
+    "options": [
+      "新 id 使密码更短",
+      "旧 id 无法携带 userId 值",
+      "浏览器要求重定向后有新 Cookie",
+      "新的已认证 id 可防固定，并限制攻击者预植的任何登录前 Cookie 的价值"
+    ],
+    "correctIndex": 3,
+    "explanation": "在权限变更时轮换 session 标识符是标准 session 卫生做法。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "cookies"
+    ]
+  },
+  {
+    "id": 435,
+    "type": "theoretical",
+    "question": "为何除声明的上传内容类型外还要检查魔数或嗅探内容？",
+    "options": [
+      "声明类型和扩展名由攻击者控制，内容检查有助于拒绝不匹配或危险的文件",
+      "扩展名会改变文件内容",
+      "浏览器总对内容类型撒谎",
+      "魔数会自动设置 Cache-Control"
+    ],
+    "correctIndex": 0,
+    "explanation": "服务器校验不应仅信任客户端提供的元数据。",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "authentication"
+    ]
+  },
+  {
+    "id": 436,
+    "type": "theoretical",
+    "question": "ETag/条件请求为可缓存 loader 响应增加什么？",
+    "options": [
+      "它们完全替代 Cache-Control",
+      "它们加密 loader 载荷",
+      "它们强制每次请求重运行 loaders",
+      "客户端或缓存可用 If-None-Match 重新验证，表现未变时收到 304"
+    ],
+    "correctIndex": 3,
+    "explanation": "校验器让缓存能低成本刷新条目，无需完整载荷。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "loaders"
+    ]
+  },
+  {
+    "id": 437,
+    "type": "theoretical",
+    "question": "<Await> 内被拒的延迟 Promise 与 loader 抛出错误相比如何暴露？",
+    "options": [
+      "延迟拒绝被静默吞掉",
+      "只有 loader 抛出能到达边界",
+      "拒绝确定后，二者都由该子树最近的 ErrorBoundary 渲染",
+      "拒绝会变成到同一路由的重定向"
+    ],
+    "correctIndex": 2,
+    "explanation": "流式错误仍参与边界处理。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "error-boundaries"
+    ]
+  },
+  {
+    "id": 438,
+    "type": "theoretical",
+    "question": "预渲染为框架部署中适合的路由带来什么好处？",
+    "options": [
+      "每个 loader 都改在构建时运行",
+      "预渲染页面无法水合",
+      "预渲染使适配器不再需要",
+      "已知路径的已构建 HTML 可静态/快速提供，而数据路由仍按配置动态处理"
+    ],
+    "correctIndex": 3,
+    "explanation": "预渲染外壳/页面在适当处以预构建输出换取运行时渲染。",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "routing"
+    ]
+  },
+  {
+    "id": 439,
+    "type": "theoretical",
+    "question": "内部链接为何优先使用 href() 而非模板字符串 URL？",
+    "options": [
+      "模板字符串总会破坏锚点",
+      "href() 会设置 session Cookie",
+      "有类型的路由助手会对照配置检查路由名/参数，并一致地编码 params",
+      "href() 会在导航前获取数据"
+    ],
+    "correctIndex": 2,
+    "explanation": "感知路由的助手可减少链接中的拼写错误和不匹配 params。",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "navigation"
+    ]
+  },
+  {
+    "id": 440,
+    "type": "theoretical",
+    "question": "哪些代码必须远离被客户端包导入的路由组件？",
+    "options": [
+      "没有服务端依赖的普通工具函数",
+      "纯类型导入",
+      "数据库客户端和密钥等仅服务端模块，它们应放在 loaders/actions/entry server 代码中",
+      "JSX 元素"
+    ],
+    "correctIndex": 2,
+    "explanation": "凡是客户端组件图可达的代码都可能被打包发送给浏览器。",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "loaders"
+    ]
+  },
+  {
+    "id": 441,
+    "type": "theoretical",
+    "question": "框架模式中仅服务端环境变量如何保持机密？",
+    "options": [
+      "Meta 标签将它们带到水合阶段",
+      "Loaders 在浏览器运行并剥离 env",
+      "它们在服务器 entry/loaders/actions 中读取，而客户端包只接收显式序列化的公开值",
+      "通过在 Vite 配置中重命名来隐藏它们"
+    ],
+    "correctIndex": 2,
+    "explanation": "服务器执行上下文就是边界；客户端代码不得导入含机密的模块。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "deployment"
+    ]
+  },
+  {
+    "id": 442,
+    "type": "theoretical",
+    "question": "除禁用提交按钮外，如何减少重复变更重试？",
+    "options": [
+      "服务端 actions 应幂等或有唯一性守卫，因为禁用按钮无法阻止重试、跨标签页双击或恶意重发",
+      "Loaders 自动对 POST fetches 去重",
+      "禁用按钮保证有过至多一次 POST",
+      "Cookie 可阻止重复提交"
+    ],
+    "correctIndex": 0,
+    "explanation": "客户端禁用只是 UX 点缀；正确性需要服务端幂等/唯一性检查。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 443,
+    "type": "theoretical",
+    "question": "fetcher GET load 通常会触发当前页面的 loader 重新验证吗？",
+    "options": [
+      "只有向当前路由的 fetcher.load 才会导航",
+      "每个 fetcher.load 都重新验证所有已匹配 loaders",
+      "不会，将数据加载到 fetcher.data 本身不会重新验证当前页面 loaders；变更（action 结果）才驱动重新验证",
+      "Loads 总清除 actionData"
+    ],
+    "correctIndex": 2,
+    "explanation": "fetcher.load 是读入隔离的 fetcher 状态，与 POST action 完成不同。",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 444,
+    "type": "theoretical",
+    "question": "服务器分配 id 前，乐观条目适合什么键策略？",
+    "options": [
+      "永远将数组索引用作 id",
+      "仅以已提交的标题文本为键",
+      "让服务器 action 采用 URL hash",
+      "为待处理行使用稳定的临时客户端 id（例如随机 UUID），重新验证后换成服务器 id"
+    ],
+    "correctIndex": 3,
+    "explanation": "临时 id 在确认数据替换前标识临时行。",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "forms"
+    ]
+  },
+  {
+    "id": 445,
+    "type": "theoretical",
+    "question": "边界中 isRouteErrorResponse 与检查 error instanceof Error 有何不同？",
+    "options": [
+      "两种检查在任何情况下都相同",
+      "路由错误是带 status/data 的抛出 Responses，而意外 Errors 是普通 Error 对象；该助手收窄前者",
+      "路由错误从不到达边界",
+      "instanceof Error 也匹配抛出的 Responses"
+    ],
+    "correctIndex": 1,
+    "explanation": "边界对 HTTP 响应与意外异常有不同的分支处理。",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "typescript"
+    ]
+  },
+  {
+    "id": 446,
+    "type": "theoretical",
+    "question": "资源路由使用文档 headers() 导出设置其响应头吗？",
+    "options": [
+      "资源路由返回自己的 Response，因此其响应头来自该响应而非文档合并",
+      "headers() 可覆盖资源 loader 的 Content-Type",
+      "资源路由渲染根布局",
+      "资源路由继承所有文档 meta 标签"
+    ],
+    "correctIndex": 0,
+    "explanation": "非 UI 路由绕过文档渲染并直接控制其响应。",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 447,
+    "type": "theoretical",
+    "question": "基于 Cookie 的 session 数据适用什么大小限制？",
+    "options": [
+      "Cookie sessions 可靠地存放 MB 级数据",
+      "浏览器限制每个 Cookie 约 4 KB，因此应使 Cookie sessions 保持小巧，并将更大的状态卸载到服务端存储",
+      "服务器可设置比浏览器接受更大的 Cookie",
+      "已签名 Cookie 可压缩到无限大小"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cookie 容量使服务端 session 存储更适合庞大状态。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 448,
+    "type": "theoretical",
+    "question": "检查上传大小和声明类型后还需什么校验？",
+    "options": [
+      "不需要，框架会消毒所有文件",
+      "上传授权、安全的存储/提供服务（内容配置/类型），以及畸形 multipart 请求体的处理",
+      "只设置 Cookie 标志",
+      "只在磁盘上重命名文件"
+    ],
+    "correctIndex": 1,
+    "explanation": "上传安全是 action 层关切，超出接受请求体本身。",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "authentication"
+    ]
+  },
+  {
+    "id": 449,
+    "type": "theoretical",
+    "question": "stale-while-revalidate 与普通 max-age 过期有何不同？",
+    "options": [
+      "SWR 只适用于 Cookie",
+      "SWR 禁用后台重新验证",
+      "SWR 靠永远提供新鲜数据来延长 max-age",
+      "超 max-age 后，缓存可在 SWR 窗口内提供陈旧内容同时异步重新验证，而非阻塞等待源站"
+    ],
+    "correctIndex": 3,
+    "explanation": "SWR 以有界的陈旧窗口换取延迟。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 450,
+    "type": "theoretical",
+    "question": "构建时生成 +types 除编辑器提示外还有什么贡献？",
+    "options": [
+      "构建时的类型检查可因陈旧/不匹配的路由契约失败，尽早捕获集成错误",
+      "类型使文件上传更快",
+      "类型设置 HTTP 响应头",
+      "生成类型在生产中作为运行时校验器运行"
+    ],
+    "correctIndex": 0,
+    "explanation": "Typegen 通过 CI/build 检查使编译时契约保持一致。",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "deployment"
+    ]
+  },
+  {
+    "id": 451,
+    "type": "practical",
+    "question": "给定 route(\"*\", \"not-found.tsx\") 并访问 /nowhere/deep 时，兜底 loader 的 params[\"*\"] 是什么？",
+    "options": [
+      "undefined，因为兜底路由没有 params",
+      "\"nowhere/deep\"",
+      "\"*\" 字面量，因为 splat 捕获的是模式",
+      "\"/nowhere/deep\" 带前导斜杠"
+    ],
+    "correctIndex": 1,
+    "explanation": "根 splat 捕获前导斜杠之后整个未匹配余量。",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "loaders"
+    ]
+  },
+  {
+    "id": 452,
+    "type": "practical",
+    "question": "给定在 /invoices 处的 <NavLink to=\"/\" end className={({isActive})=>isActive?\"home-on\":\"\"}>，应用什么类？",
+    "options": [
+      "来自 loader 的 pending 类",
+      "空字符串，因为 end 将根链接限定为精确匹配",
+      "home-on，因为 / 前缀匹配一切",
+      "只有 prefetch 完成后才是 home-on"
+    ],
+    "correctIndex": 1,
+    "explanation": "end 使 active 匹配精确化，因此离开 / 时根链接不是 active。",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "routing"
+    ]
+  },
+  {
+    "id": 453,
+    "type": "practical",
+    "question": "给定 action：const fd = await request.formData(); const first = fd.get(\"owner\"); return { first }; 提交 owner=Ada 时，fetcher/页面 action 数据显示什么？",
+    "options": [
+      "名为 Ada 的 File",
+      "{ first: undefined }，因为 actions 无法向 fetchers 返回裸对象",
+      "{ first: [\"Ada\"] }，来自 get 的数组",
+      "{ first: \"Ada\" }"
+    ],
+    "correctIndex": 3,
+    "explanation": "get 返回文本字段的第一个字符串值。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 454,
+    "type": "practical",
+    "question": "给定 shouldRevalidate({ currentUrl, nextUrl }) { return currentUrl.pathname !== nextUrl.pathname; }，点击指向同一 pathname 但带新 hash 的 Link 时，loaders 做什么？",
+    "options": [
+      "它们只在服务器入口中运行",
+      "它们不重新验证，因为 pathname 未变",
+      "它们在任何 URL 变化时都重新验证",
+      "它们离开再返回以强制重运行"
+    ],
+    "correctIndex": 1,
+    "explanation": "比较 pathname 可让 loaders 跳过它们不依赖的同页 hash/search 变化。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "navigation"
+    ]
+  },
+  {
+    "id": 455,
+    "type": "practical",
+    "question": "给定 <Form method=\"get\" action=\"/find\"><input name=\"tag\" value=\"a b\"/><input name=\"tag\" value=\"c#d\"/></Form>，提交的查询包含什么？",
+    "options": [
+      "只有一个 tag 值，因为名称去重",
+      "tag=a+b&tag=c%23d，重复键已 URL 编码",
+      "URL 片段中的 JSON",
+      "路径 /find/a b/c#d"
+    ],
+    "correctIndex": 1,
+    "explanation": "GET 表单将重复字段编码为带正确编码的重复查询键。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "navigation"
+    ]
+  },
+  {
+    "id": 456,
+    "type": "practical",
+    "question": "给定 fetcher 代码：{fetcher.state===\"submitting\" ? <p>Sending {String(fetcher.formData?.get(\"email\"))}</p> : <p>Send</p>}，提交中且 email=a@b.c 时显示什么？",
+    "options": [
+      "\"Sending a@b.c\"，来自进行中的 fetcher.formData",
+      "\"Sending undefined\"，因为 formData 只在 idle 后存在",
+      "之前的 fetcher.data email",
+      "页面的 loader email"
+    ],
+    "correctIndex": 0,
+    "explanation": "fetcher.formData 在 submitting 时暴露待处理提交值。",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "forms"
+    ]
+  },
+  {
+    "id": 457,
+    "type": "practical",
+    "question": "给定删除变更：if (fetcher.state===\"submitting\" && fetcher.formData?.get(\"id\")===\"3\") hide row 3，且 action 改为返回 400 校验 data 后，idle 后该行做什么？",
+    "options": [
+      "被 fetcher.formData 内容移除",
+      "重定向到错误页面",
+      "重新出现，因为失败校验确定为确认的 loader 数据",
+      "因为乐观删除在本地是永久的而一直隐藏"
+    ],
+    "correctIndex": 2,
+    "explanation": "fetcher.formData 在确定时清除，只有服务器确认的删除才保持隐藏。",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "actions"
+    ]
+  },
+  {
+    "id": 458,
+    "type": "practical",
+    "question": "给定 ErrorBoundary：if (isRouteErrorResponse(error)) return <p>{error.status} {error.data?.message ?? error.statusText}</p>; 且抛出 data({message:\"Quota\"},{status:429}) 时，输出是什么？",
+    "options": [
+      "来自默认状态的 \"400 Quota\"",
+      "只有 \"429 Too Many Requests\"，因为 data 被隐藏",
+      "空白页面，因为 data 载荷在边界中抛错",
+      "\"429 Quota\""
+    ],
+    "correctIndex": 3,
+    "explanation": "边界同时读取状态和抛出的 data 载荷。",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "typescript"
+    ]
+  },
+  {
+    "id": 459,
+    "type": "practical",
+    "question": "给定 root.tsx 的 ErrorBoundary 渲染 <html><head><Meta/><Links/></head><body><Outlet/><Scripts/></body></html>（替换失败的根路由），根 loader 抛出时产生什么？",
+    "options": [
+      "只有无文档结构的边界段落",
+      "浏览器的原生错误页面总会产生",
+      "带失败 loader 数据的正常根布局",
+      "完整的错误文档外壳，含 head 资源和脚本以及边界内容"
+    ],
+    "correctIndex": 3,
+    "explanation": "完整的根边界外壳使错误文档保持有效。",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 460,
+    "type": "practical",
+    "question": "给定 UI 路由 loader 返回 new Response(JSON.stringify({ok:true}), { headers: { \"Content-Type\": \"application/json\" } }) 时，useLoaderData 收到什么？",
+    "options": [
+      "组件必须调用 .json() 的 Response 对象",
+      "undefined，因为 UI loaders 不能返回 Responses",
+      "已解析的 JSON 值 { ok: true } 作为 loader 数据，而非原始 Response 对象",
+      "只有响应头字符串"
+    ],
+    "correctIndex": 2,
+    "explanation": "框架会将 UI 路由 loaders 的数据响应解析为 loaderData。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 461,
+    "type": "practical",
+    "question": "给定通过普通 Form POST 就外部目标返回 redirect(\"https://example.com/done\") 的 action，会发生什么？",
+    "options": [
+      "Fetchers 总将其作为 action 数据原样收到",
+      "浏览器作为文档重定向/导航结果被送往外部 URL",
+      "它被当作内部路由并在路由树中返回 404",
+      "该 URL 被存入 session Cookie"
+    ],
+    "correctIndex": 1,
+    "explanation": "外部重定向与 redirectDocument 式流程类似地离开应用路由上下文。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "navigation"
+    ]
+  },
+  {
+    "id": 462,
+    "type": "practical",
+    "question": "给定结账输入复选框 toppings=a、toppings=b 时，action 中 fd.getAll(\"toppings\") 是什么？",
+    "options": [
+      "拼接后的 \"ab\"",
+      "只有 \"a\"，因为复选框会覆盖",
+      "[\"a\", \"b\"]",
+      "每个复选框一个 File 条目"
+    ],
+    "correctIndex": 2,
+    "explanation": "同名已勾选复选框可通过 getAll 收集。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 463,
+    "type": "practical",
+    "question": "给定 params 代码：const id = params[\"*\"]; 链接 /files/report.pdf 位于 files/* 之下时，id 是什么？",
+    "options": [
+      "从文件名解析的 1",
+      "\"report.pdf\"",
+      "\"files/report.pdf\"",
+      "splat 路由上为 undefined"
+    ],
+    "correctIndex": 1,
+    "explanation": "Splat 余量不含静态前缀。",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "loaders"
+    ]
+  },
+  {
+    "id": 464,
+    "type": "practical",
+    "question": "给定在 /teams/7/members 处的 <Link to=\".\" relative=\"path\">，解析到何处？",
+    "options": [
+      "总是根路由 \"/\"",
+      "来自 splat 参数的外部 URL",
+      "当前路由层级父级，与 URL 段无关",
+      "/teams/7，即当前 URL 路径的父目录"
+    ],
+    "correctIndex": 3,
+    "explanation": "路径相对点段按 URL 路径段解析，因此 \".\" 去掉最后一个段。",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 465,
+    "type": "practical",
+    "question": "给定在 /search?q=hats&page=2 处 useSearchParams 且 setSearchParams({ q: \"boots\" }) 时，page 会怎样？",
+    "options": [
+      "page 仍为 2，因为 params 自动合并",
+      "导航被 useBlocker 阻止",
+      "page 被移除，因为新 params 对象替换查询字符串",
+      "Loader 自动重运行两次"
+    ],
+    "correctIndex": 2,
+    "explanation": "setSearchParams 以所提供值替换完整 search 字符串。",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "routing"
+    ]
+  },
+  {
+    "id": 466,
+    "type": "practical",
+    "question": "给定 loader 用 fetch(`${origin}/api/me`, { headers: { cookie: request.headers.get(\"cookie\") ?? \"\" } }) 获取内部 API 路由时，为何转发 Cookie？",
+    "options": [
+      "设置响应 Cache-Control",
+      "使内部请求以同一用户认证，而非匿名调用",
+      "使 API 路由成为资源路由",
+      "绕过 loader 重新验证"
+    ],
+    "correctIndex": 1,
+    "explanation": "需要身份的内部调用必须显式传播凭据。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "authentication"
+    ]
+  },
+  {
+    "id": 467,
+    "type": "practical",
+    "question": "给定 action 校验代码：const email = String(fd.get(\"email\")); if (!email.includes(\"@\")) return data({email:\"Invalid\"},{status:400}); 提交 email=x 时，组件的 actionData.email 是什么？",
+    "options": [
+      "\"Invalid\"",
+      "undefined，因为 400 答案进入 ErrorBoundary",
+      "回显输入的 \"x\"",
+      "抛出的 Response statusText"
+    ],
+    "correctIndex": 0,
+    "explanation": "返回的校验载荷作为 action 数据可见。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 468,
+    "type": "practical",
+    "question": "给定外部 webhook 改变数据后调用 const revalidator = useRevalidator(); revalidator.revalidate() 时，此后正确的事实来源是什么？",
+    "options": [
+      "首次加载保留的陈旧 loader 数据",
+      "上次提交的 FormData",
+      "重新验证期间获取的新鲜已匹配 loader 数据",
+      "被推进 fetcher.data 的 webhook 载荷"
+    ],
+    "correctIndex": 2,
+    "explanation": "手动重新验证会重新获取 loaders，使 UI 反映外部变化。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "loaders"
+    ]
+  },
+  {
+    "id": 469,
+    "type": "practical",
+    "question": "给定 fetcher 在其 state 为 loading（重新验证先前 POST）时提交，在同一 fetcher 上开始另一提交会做什么？",
+    "options": [
+      "将整页导航到 action 路由",
+      "在该 fetcher 上开始新提交，随之过渡其状态并取代先前待处理工作",
+      "因为 loading 时 fetchers 锁定而抛错",
+      "将两次提交合并为一个 FormData"
+    ],
+    "correctIndex": 1,
+    "explanation": "单个 fetcher 一次只处理一个活跃操作，新提交会接管该 fetcher。",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "actions"
+    ]
+  },
+  {
+    "id": 470,
+    "type": "practical",
+    "question": "给定 <Form method=\"post\" onSubmit={(e)=>{e.preventDefault();}}><button>Save</button></Form> 且无其他处理器代码时，点击 Save 会做什么？",
+    "options": [
+      "发生到同一 URL 的 GET 导航",
+      "什么都不发送：默认提交被阻止且没有 action 运行",
+      "浏览器只显示原生校验弹窗",
+      "路由 action 仍运行，因为 Forms 忽略 preventDefault"
+    ],
+    "correctIndex": 1,
+    "explanation": "除非代码自行提交，否则 preventDefault 会阻止框架/原生提交。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 471,
+    "type": "practical",
+    "question": "给定子路由 loader，其父级已匹配 :teamId=7 时，子 params 对 teamId 包含什么？",
+    "options": [
+      "父组件挂载前为 undefined",
+      "只有子级本地 params；祖先被隐藏",
+      "数字形式的 teamId 7",
+      "来自父段合并的 teamId \"7\"，加上子路由自身 params"
+    ],
+    "correctIndex": 3,
+    "explanation": "Loader params 合并叶子路由的完整已匹配路径。",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "nested-routes",
+      "loaders"
+    ]
+  },
+  {
+    "id": 472,
+    "type": "practical",
+    "question": "给定 meta 合并：子级返回 [{ name: \"description\", content: \"Shoes\" }] 且父级也返回 description 时，渲染的 description 是什么？",
+    "options": [
+      "没有 description，因为重复无效",
+      "总渲染两个 description 标签",
+      "子级的 \"Shoes\" description 胜出",
+      "父级 description 总胜出"
+    ],
+    "correctIndex": 2,
+    "explanation": "更深 meta 描述符覆盖祖先同一 name/property 的描述符。",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 473,
+    "type": "practical",
+    "question": "给定资源路由返回自己 Response 响应头的同时，headers 导出返回 { \"Cache-Control\": \"public, max-age=60\", \"X-Frame-Options\": \"DENY\" } 时，哪组响应头支配该资源响应？",
+    "options": [
+      "两组保证合并为一个并集",
+      "资源 loader 自己的 Response 响应头，而非文档 headers() 合并",
+      "headers() 结果替代 Response 的 Content-Type",
+      "DENY 被加入资源正文"
+    ],
+    "correctIndex": 1,
+    "explanation": "资源响应绕过文档渲染并拥有自己的响应头。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 474,
+    "type": "practical",
+    "question": "给定流式代码中 <Await resolve={data.a}> 与 <Await resolve={data.b}> 分别位于独立 Suspense 边界且 b 慢时，a 区段做什么？",
+    "options": [
+      "a 一解析就显示，而 b 仍显示其回退",
+      "两个边界都显示 b 的回退",
+      "抛到最近的 ErrorBoundary",
+      "等待 b，因为一个 loader 阻塞所有 Awaits"
+    ],
+    "correctIndex": 0,
+    "explanation": "每个边界独立流式传输。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "loaders"
+    ]
+  },
+  {
+    "id": 475,
+    "type": "practical",
+    "question": "给定 loader 中：const res = await fetch(url, {headers:{Accept:\"application/json\"}}); return res.json(); 组件收到什么类型的值？",
+    "options": [
+      "供之后读取的 fetch Response 对象",
+      "原始 JSON 文本字符串总会如此",
+      "undefined，因为 loaders 无法 await fetch",
+      "已解析的 JSON 值作为 loader 数据"
+    ],
+    "correctIndex": 3,
+    "explanation": "Loaders 通常返回可序列化的已解析数据供组件使用。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 476,
+    "type": "practical",
+    "question": "给定 Node 适配器的服务器入口：const handler = createRequestHandler(build, process.env.NODE_ENV); export default handler; env/mode 影响什么？",
+    "options": [
+      "Session 密钥值",
+      "路由树中存在哪些路由",
+      "框架运行时行为，例如开发错误细节与生产处理的区别",
+      "浏览器的配色方案"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mode 在已托管的框架处理器中选择开发/生产行为。",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 477,
+    "type": "practical",
+    "question": "给定 TypeScript：function Page({ loaderData }: Route.ComponentProps) { return <p>{loaderData?.user?.name ?? \"Guest\"}</p>; }，loader 返回 { user: null } 时，输出是什么？",
+    "options": [
+      "渲染为 [object Object] 的空用户对象",
+      "访问 null 的 .name 导致运行时崩溃",
+      "\"Guest\"，因为可选链处理了可空 user",
+      "只有类型错误，且运行时输出正确为 \"Guest\""
+    ],
+    "correctIndex": 2,
+    "explanation": "可选链加回退值可安全渲染可空推断形状。",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "loaders"
+    ]
+  },
+  {
+    "id": 478,
+    "type": "practical",
+    "question": "给定 action：const fd = await request.formData(); for (const [k,v] of fd.entries()) log(k, typeof v); 文本 a=1 与文件 f 时，日志是什么？",
+    "options": [
+      "按条目顺序 a/string 然后 f/File（object）",
+      "按键排序的 f/File 然后 a/string",
+      "只有 f，因为文本字段被跳过",
+      "二者都是字符串，因为 FormData 读取时字符串化文件"
+    ],
+    "correctIndex": 0,
+    "explanation": "条目保留提交顺序和值类型。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 479,
+    "type": "practical",
+    "question": "给定 fetcher 向 /other POST 返回 data({saved:true}) 时，该路由组件（同一路由）当前页面的 useActionData 从该 fetcher 收到什么？",
+    "options": [
+      "ErrorBoundary 渲染",
+      "另一路由的 loader 数据自动传入",
+      "来自另一路由 action 的 undefined action 数据；saved 在 fetcher.data 中，不在页面 useActionData 中",
+      "{saved:true}，因为所有 action 数据都是页面全局的"
+    ],
+    "correctIndex": 2,
+    "explanation": "useActionData 按路由作用域；fetcher 结果停留在 fetcher 上。",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "actions"
+    ]
+  },
+  {
+    "id": 480,
+    "type": "practical",
+    "question": "给定在创建帖子的 Form POST 提交期间用 navigation.formData?.get(\"title\") 渲染预览，服务器确认并重新验证后，列表显示什么？",
+    "options": [
+      "什么都不显示，因为 formData 清除删除 loader 条目",
+      "Session Cookie 中存储的标题",
+      "永远显示以已提交标题为键的预览",
+      "Loader 数据中已持久化的帖子，替换临时预览"
+    ],
+    "correctIndex": 3,
+    "explanation": "确认的 loader 数据取代临时 navigation formData。",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "forms"
+    ]
+  },
+  {
+    "id": 481,
+    "type": "practical",
+    "question": "给定 loader 抛出 Response 503，且无 data 载荷时 ErrorBoundary 渲染 error.statusText，输出是什么？",
+    "options": [
+      "框架的堆栈跟踪",
+      "loaderData 为空的路由组件",
+      "503 及状态文本（例如 Service Unavailable），无载荷消息",
+      "自动重定向到 /503"
+    ],
+    "correctIndex": 2,
+    "explanation": "抛出 data 没有载荷时，边界回退到 statusText。",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "loaders"
+    ]
+  },
+  {
+    "id": 482,
+    "type": "practical",
+    "question": "给定 meta() 返回 [{ title: \"Blog\" }, { property: \"og:title\", content: \"Blog\" }] 且根中有 <Meta/> 时，head 包含什么？",
+    "options": [
+      "文档的 title 元素和 og:title meta 属性",
+      "只有 JSON-LD script",
+      "只有 title，因为 og 条目被忽略",
+      "HTTP 响应头而非 head 标签"
+    ],
+    "correctIndex": 0,
+    "explanation": "Meta 描述符渲染对应 head 元素，包括 Open Graph 属性。",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 483,
+    "type": "practical",
+    "question": "给定 loader 返回 data(rows, { headers: { \"Cache-Control\": \"public, max-age=0, must-revalidate\" } }) 并由 headers() 转发时，缓存复用时必须做什么？",
+    "options": [
+      "因为 max-age=0 在所有缓存中都禁止存储，所以永不存储",
+      "向缓存条目添加 session Cookie",
+      "在一小时内无限期提供陈旧内容",
+      "存储响应时在复用前向源站重新验证"
+    ],
+    "correctIndex": 3,
+    "explanation": "max-age 为 0 的 must-revalidate 在存储/过期后强制复用前重新验证。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "loaders"
+    ]
+  },
+  {
+    "id": 484,
+    "type": "practical",
+    "question": "给定两个 <Await> 组件都在同一 Suspense 边界内（同一边界含一个快速字段和一个慢速字段）时，慢速字段延迟什么？",
+    "options": [
+      "什么都不延迟，因为 Suspense 自动按字段划分",
+      "文档 head meta 标签",
+      "只有慢速字段，保留快速同级原位",
+      "在二者都解析前延迟整个边界的内容"
+    ],
+    "correctIndex": 3,
+    "explanation": "共享 Suspense 边界一起显示，不同于独立边界。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "loaders"
+    ]
+  },
+  {
+    "id": 485,
+    "type": "practical",
+    "question": "给定：return redirect(\"/files/9\", { headers: { \"Set-Cookie\": await commitSession(s) } }); 上传后 /files/9 loader 从何处读取身份？",
+    "options": [
+      "FormData 文件条目",
+      "已上传文件字节",
+      "action 设置的 localStorage 标志",
+      "刚设置的 session Cookie，随重定向跟随请求发送"
+    ],
+    "correctIndex": 3,
+    "explanation": "已提交 session Cookie 会随重定向导航传递。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "file-uploads"
+    ]
+  },
+  {
+    "id": 486,
+    "type": "practical",
+    "question": "给定 createCookie(\"theme\", { path: \"/\" }) 从没有该 Cookie 的请求解析时，parse 返回什么？",
+    "options": [
+      "该具名 Cookie 缺失时的默认值 undefined",
+      "保证的空字符串 \"\"",
+      "默认浏览器主题",
+      "抛给 ErrorBoundary 的错误"
+    ],
+    "correctIndex": 0,
+    "explanation": "缺失 Cookie 解析为 undefined，除非配置了默认值。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 487,
+    "type": "practical",
+    "question": "给定仪表板 loader：const user = await getUser(request); if (!user) throw redirect(\"/login\"); 持有有效 session Cookie 时渲染什么？",
+    "options": [
+      "来自另一用户的缓存仪表板",
+      "总是登录页，因为守卫忽略 sessions",
+      "ErrorBoundary 401 页面",
+      "该用户的仪表板组件及其 loader 数据"
+    ],
+    "correctIndex": 3,
+    "explanation": "有效 session 通过守卫，loader 数据正常渲染。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "loaders"
+    ]
+  },
+  {
+    "id": 488,
+    "type": "practical",
+    "question": "给定上传处理：const files = fd.getAll(\"docs\").filter(v=>v instanceof File); 一个文件加一个空文件输入时，files 包含什么？",
+    "options": [
+      "被 filter 包含的空输入字符串条目",
+      "没有条目，因为 getAll 排除文件",
+      "只有真实 File 条目（长度 1）",
+      "两个条目，因为空输入是大小为 0 且名为 empty 的 Files"
+    ],
+    "correctIndex": 2,
+    "explanation": "空文件输入产生字符串/空条目，会被 instanceof File 过滤移除。",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "actions"
+    ]
+  },
+  {
+    "id": 489,
+    "type": "practical",
+    "question": "给定从框架构建返回 handler(request, { env, ctx }) 的 Cloudflare 式 fetch 导出时，loaders 通过什么访问 env 绑定？",
+    "options": [
+      "客户端 import.meta.env 密钥",
+      "entry.server/适配器代码传入的服务器 context",
+      "document meta 标签",
+      "session Cookie 载荷"
+    ],
+    "correctIndex": 1,
+    "explanation": "平台 env 是服务器 context，而非客户端暴露的数据。",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "typescript"
+    ]
+  },
+  {
+    "id": 490,
+    "type": "practical",
+    "question": "给定 loader 返回推断为 { count: number } 且组件代码 loaderData.count.toFixed(1)，loader 返回 count 3 时，渲染显示什么？",
+    "options": [
+      "Number.prototype.toFixed 给出的 \"3.0\"",
+      "运行时类型错误且无输出",
+      "\"3\"，因为数字字符串化不带小数位",
+      "NaN，因为 loader 数字变成字符串"
+    ],
+    "correctIndex": 0,
+    "explanation": "有类型的数字 loader 数据在运行时保留数字行为。",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "loaders"
+    ]
+  },
+  {
+    "id": 491,
+    "type": "practical",
+    "question": "给定组件位于 teams/:teamId/members/:memberId 之下且 URL 为 /teams/7/members/3 时，useParams() 返回什么？",
+    "options": [
+      "只有叶子路由的 { memberId: \"3\" }",
+      "{ teamId: \"7\", memberId: \"3\" }",
+      "自动数字 params {teamId:7,memberId:3}",
+      "嵌套路由的 splat \"*\""
+    ],
+    "correctIndex": 1,
+    "explanation": "useParams 合并分支中所有已匹配动态段。",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 492,
+    "type": "practical",
+    "question": "给定 action 在 fetcher POST 后使用 throw redirect(\"/done\") 时，fetcher 提交以什么结束？",
+    "options": [
+      "当前组件渲染 ErrorBoundary",
+      "路由器为 fetcher/导航流程跟随该重定向，而不是用页面载荷填充 fetcher.data",
+      "POST 在所有情况下都无路由器处理自动重试为到 /done 的 GET",
+      "fetcher.data 变为字符串 \"/done\""
+    ],
+    "correctIndex": 1,
+    "explanation": "抛出的重定向是路由器处理的控制流，包括提交。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "navigation"
+    ]
+  },
+  {
+    "id": 493,
+    "type": "practical",
+    "question": "给定 shouldRevalidate({ formMethod }) { return formMethod === \"post\"; } 在普通 Link 导航（无表单）后，loaders 做什么？",
+    "options": [
+      "它们被 useBlocker 阻止",
+      "它们重新验证，因为每次导航都是 post",
+      "它们不会仅因该规则为该链接导航重新验证",
+      "它们只在服务器上运行"
+    ],
+    "correctIndex": 2,
+    "explanation": "formMethod 区分变更驱动与导航驱动的重新验证检查。",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "forms"
+    ]
+  },
+  {
+    "id": 494,
+    "type": "practical",
+    "question": "给定 <Form encType=\"application/x-www-form-urlencoded\"><input type=\"file\" name=\"doc\"></Form>，选取文件时 action 的 fd.get(\"doc\") 是什么？",
+    "options": [
+      "文件名字符串（而非文件字节），因为 urlencoded 表单不携带文件内容",
+      "带完整字节的 File，因为浏览器会升级编码",
+      "undefined，因为文件输入被剥离",
+      "服务器端可用的 Blob URL 字符串"
+    ],
+    "correctIndex": 0,
+    "explanation": "文件内容需要 multipart 编码；urlencoded 只发送文件名。",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "file-uploads"
+    ]
+  },
+  {
+    "id": 495,
+    "type": "practical",
+    "question": "给定 action 成功但重新验证仍在 loading（fetcher.state===\"loading\"）的 fetcher 乐观删除时，该行状态是什么？",
+    "options": [
+      "显示且以 fetcher.formData id 为键",
+      "被 fetcher 从 loader 数据中永久移除",
+      "立即恢复，因为 loading 表示失败",
+      "在 idle 并带确认 loader 数据前一直乐观隐藏/待处理"
+    ],
+    "correctIndex": 3,
+    "explanation": "乐观移除会持续到重新验证阶段，直到确认数据确定。",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "fetchers"
+    ]
+  },
+  {
+    "id": 496,
+    "type": "practical",
+    "question": "给定 headers({ loaderHeaders, actionHeaders }) 存在时返回 actionHeaders，POST action 设置 X-Action: save 后，文档响应头包含什么？",
+    "options": [
+      "只有 loader 响应头，因为 actions 无法设置文档响应头",
+      "通过 headers 导出转发的 action 的 X-Action 响应头",
+      "表单字段 title 作为响应头",
+      "自动的 Set-Cookie"
+    ],
+    "correctIndex": 1,
+    "explanation": "Action 响应头可供 headers 导出合并使用。",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "actions"
+    ]
+  },
+  {
+    "id": 497,
+    "type": "practical",
+    "question": "给定带 SameSite=Strict 的 session Cookie 从另一站点跨站顶级 GET 导航链接发送时，该 Cookie 怎样？",
+    "options": [
+      "因为 Strict 允许顶级 GET（像 Lax 一样）而被发送",
+      "浏览器为每个站点复制它",
+      "在该跨站导航上不发送，因此应用看到匿名 session",
+      "只有导航是 POST 时才发送"
+    ],
+    "correctIndex": 2,
+    "explanation": "严格模式完全不发送跨站 Cookie，不同于 Lax 的顶级 GET 例外。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 498,
+    "type": "practical",
+    "question": "给定登录代码：const from = new URL(request.url).searchParams.get(\"from\") ?? \"/dashboard\"; return redirect(from); 从 /login?from=/settings POST 后，用户落到何处？",
+    "options": [
+      "Session Cookie 存储的路径",
+      "自动的 referer 响应头值",
+      "/settings，取自登录 action 请求 URL 查询",
+      "总是 /dashboard，因为 redirect() 忽略 from"
+    ],
+    "correctIndex": 2,
+    "explanation": "在登录 URL 中保留目标路径，可让 action 认证后重定向回去。",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "actions"
+    ]
+  },
+  {
+    "id": 499,
+    "type": "practical",
+    "question": "给定子路径部署中通过路由相对 href 助手引用的公开资源，生成的 URL 根植于何处？",
+    "options": [
+      "永远无路径前缀的 CDN 根目录",
+      "按部署配置的路由/base 规则，使链接位于应用路径之下",
+      "data: URL 中",
+      "总是域名根目录，与 base 无关"
+    ],
+    "correctIndex": 1,
+    "explanation": "已构建链接会遵守应用配置的 base/路由前缀。",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "routing"
+    ]
+  },
+  {
+    "id": 500,
+    "type": "practical",
+    "question": "给定 Route.ActionArgs 类型书写：export async function action({ request, params }: Route.ActionArgs) { const id = params.id; ... } 用于 posts/:id 时，params.id 的类型是什么？",
+    "options": [
+      "框架解析的 number",
+      "所有情况下都需要强制转换的 unknown",
+      "生成路由 params 类型中的 string",
+      "undefined，因为 ActionArgs 省略了 params"
+    ],
+    "correctIndex": 2,
+    "explanation": "生成的 ActionArgs 按路由模式将 params 类型化为字符串。",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "actions"
     ]
   }
 ];

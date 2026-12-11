@@ -1,4 +1,6 @@
-// Remix questions (ru), from the standalone question bank.
+// Translated from i18n/en.js (standalone question bank).
+// type, topics and correctIndex are identical across locales; docUrl is
+// localized only for MDN pages (en-US -> ru), identical otherwise.
 export const questions = [
   {
     "id": 1,
@@ -241,7 +243,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Типизированные props компонента генерируются из экспортов модуля маршрута, поэтому loaderData соответствует типу возвращаемого значения loader.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -439,7 +441,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Resource-маршруты обеспечивают работу конечных точек, например sitemap.xml или загрузок, возвращая Response напрямую.",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules",
       "routing"
@@ -457,7 +459,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Модули маршрутов — это единица соглашений: серверные экспорты, экспорты UI и клиентские экспорты могут сосуществовать в одном файле.",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules"
     ]
@@ -474,7 +476,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Когда данные поступают из clientLoader, HydrationFallback рендерится вместо компонента, пока данные не будут готовы.",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules",
       "loaders"
@@ -671,7 +673,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Экспорт headers получает заголовки loaders и actions и определяет финальные заголовки документа.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "route-modules"
@@ -689,7 +691,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "meta() возвращает дескрипторы, рендеримые компонентом Meta; дочерние маршруты могут переопределять заголовки.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "route-modules"
@@ -707,7 +709,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Компонент Meta выдаёт теги link и meta на основе экспортов meta совпавших маршрутов.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "route-modules"
@@ -725,7 +727,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Корневой layout рендерит HTML-оболочку с Meta, Links, Outlet, ScrollRestoration и Scripts.",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules",
       "navigation"
@@ -814,7 +816,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Необработанные выбросы loader распространяются вверх по ветке маршрутов до ближайшего ErrorBoundary.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "loaders"
@@ -1117,7 +1119,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Resource-маршруты возвращают сырые Response и не рендерят UI, идеально для лент и загрузок.",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules",
       "loaders"
@@ -1171,7 +1173,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "HydrationFallback подставляет собой компонент, пока клиентские данные загружаются при гидрации, затем рендерится компонент.",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules",
       "loaders"
@@ -1278,7 +1280,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Дескрипторы meta из совпавших маршрутов рендерятся как теги head компонентом Meta.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers"
     ]
@@ -1330,7 +1332,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Сгенерированные типы Route связывают props компонента с формой возвращаемого значения loader для этого маршрута.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -1348,7 +1350,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "GET-формы сериализуют поля в строку запроса и навигируют как ссылка.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "navigation"
@@ -1419,7 +1421,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Ошибки всплывают до ближайшего boundary в совпавшей ветке, здесь — дочернего.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "nested-routes"
@@ -1473,7 +1475,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Без компонента по умолчанию нечего рендерить как UI для совпавших навигаций.",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules"
     ]
@@ -1667,7 +1669,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Без дочернего boundary ошибка всплывает до родительского boundary.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "nested-routes"
@@ -1757,7 +1759,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Экспорт headers управляет настоящими HTTP-заголовками ответов loader и документа.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "caching"
@@ -1987,7 +1989,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Навигационный formData существует во время отправки и очищается после, полезен для оптимистичного UI при навигациях.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "optimistic-ui",
@@ -2096,7 +2098,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Неотмеченные чекбоксы ничего не отправляют, поэтому проверки присутствия — обычный паттерн.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -2114,7 +2116,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Все отправляемые клиентом значения недоверенны и должны ревалидироваться на сервере.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "authentication"
@@ -2132,7 +2134,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Фреймворк отклоняет межсайтовые отправки формы, чей Origin не совпадает, добавляя устойчивость к CSRF для форм приложения.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "authentication"
@@ -2150,7 +2152,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Ожидающее состояние навигации или fetcher позволяет UI отключать кнопки во время отправки.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "fetchers"
@@ -2221,7 +2223,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Ревалидация после завершения сверяет оптимистичный UI с серверной истиной, включая случаи ошибок.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "data-loading"
@@ -2239,7 +2241,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Ожидающие данные формы дают мгновенную обратную связь, пока работает action.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "fetchers"
@@ -2257,7 +2259,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Оптимистичные строки обычно используют временные ключи, которые заменяются настоящими записями после ревалидации.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "forms"
@@ -2311,7 +2313,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Мутации принадлежат методам вроде POST, чтобы кэши и prefetch никогда не вызывали побочных эффектов.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -2329,7 +2331,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "getAll сохраняет многозначные поля, например мультиселекты и повторяющиеся поля ввода.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -2347,7 +2349,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Формы фреймворка — это настоящие HTML-формы, поэтому они работают до гидрации и без JS.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "deployment"
@@ -2365,7 +2367,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "preventDefault отменяет нативный путь отправки, контролируемый фреймворком.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms"
     ]
@@ -2508,7 +2510,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Серверные actions парсят поля по именам их полей ввода.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -2526,7 +2528,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "useSubmit отправляет программно через роутер, подобно fetcher, но на основе навигации.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "fetchers"
@@ -2544,7 +2546,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Перенаправления фиксируют новую навигацию, отбрасывая предыдущий оптимистичный вид.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "navigation"
@@ -2775,7 +2777,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Сопоставление ожидающего formData с id строки позволяет показывать оптимистичный UI для отдельного элемента.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "fetchers"
@@ -2793,7 +2795,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Снятые checkbox отсутствуют в FormData, поэтому get возвращает null.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -2811,7 +2813,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "getAll собирает все значения для повторяющихся имён полей.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms"
     ]
@@ -2828,7 +2830,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "GET-формы кодируют поля в строку запроса.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "navigation"
@@ -2846,7 +2848,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Отправки форм проявляются как навигация submitting с доступным formData.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "navigation",
@@ -2935,7 +2937,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "preventDefault отменяет отправку фреймворком, если только код не отправляет данные вручную.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms"
     ]
@@ -2987,7 +2989,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Ревалидация заменяет оптимистичные заглушки серверной правдой.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "data-loading"
@@ -3023,7 +3025,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Скрытые поля можно подделать; цены и разрешения решаются на сервере.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "authentication"
@@ -3041,7 +3043,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Проверка Origin против Host блокирует cross-site отправки форм.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "authentication"
@@ -3059,7 +3061,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Ожидающее состояние навигации можно использовать для управления отключёнными элементами управления.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "navigation"
@@ -3095,7 +3097,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "useSubmit с GET выполняет навигацию так же, как отправка поисковой формы.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "navigation"
@@ -3167,7 +3169,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Присутствие в FormData — надёжный сигнал отмеченного состояния.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -3185,7 +3187,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Navigation formData очищается после отправки; дальше работают ревалидированные данные loader.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "navigation"
@@ -3238,7 +3240,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Ключи FormData — плоские строки; вложенное именование — это соглашение приложения, которое разбирают вручную.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -3274,7 +3276,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Ожидающие данные формы, совпадающие с id, задают оптимистичную стилизацию удаления.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "forms"
@@ -3310,7 +3312,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Поисковые навигации управляются loader; новые значения запроса дают новые данные loader.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "loaders"
@@ -3381,7 +3383,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Отправка формы по умолчанию нацелена на URL action рендерящего маршрута.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "routing"
@@ -3417,7 +3419,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Сверяйте временные оптимистичные ключи с серверными записями после ревалидации.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "data-loading"
@@ -3435,7 +3437,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Записи FormData перечисляют все отправленные поля.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -3471,7 +3473,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Оптимистичный рендер — это наложение на время ожидания поверх авторитетных данных loader.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "fetchers"
@@ -3507,7 +3509,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Имена input напрямую отображаются в ключи FormData в action.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "authentication"
@@ -3579,7 +3581,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Экспорты ErrorBoundary перехватывают выброшенные ошибки и рендерят запасной UI с обработкой статуса.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries"
     ]
@@ -3596,7 +3598,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "isRouteErrorResponse сужает выброшенные Response, чтобы границы могли ветвиться по статусу и данным.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "typescript"
@@ -3614,7 +3616,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Корневые границы заменяют корневой layout, поэтому в корне они должны выдавать полный документ.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "route-modules"
@@ -3632,7 +3634,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "isRouteErrorResponse позволяет границам показывать подходящие сообщения и скрывать детали реализации.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries"
     ]
@@ -3649,7 +3651,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "headers() получает loaderHeaders и actionHeaders и возвращает заголовки документа для отправки.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers"
     ]
@@ -3666,7 +3668,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Фреймворк комбинирует дескрипторы meta вниз по ветке, самый глубокий побеждает при дублях вроде title.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "nested-routes"
@@ -3684,7 +3686,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Links выдаёт теги link, такие как stylesheet, собранные из модулей маршрутов.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "route-modules"
@@ -3810,7 +3812,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "createCookieSessionStorage и связанные адаптеры сохраняют доверенные сервером данные сессии.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "cookies"
@@ -3828,7 +3830,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Мутация и последующий commit сессии выдаёт обновлённый заголовок cookie в ответе.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "cookies"
@@ -3846,7 +3848,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Уничтожение сессии завершает состояние текущей браузерной сессии.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "authentication"
@@ -3864,7 +3866,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Используйте cookie-сессии для id и флагов; секреты держите в серверных хранилищах.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "cookies",
@@ -3883,7 +3885,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "HttpOnly блокирует кражу через JS, Secure требует HTTPS, SameSite ограничивает cross-site отправку.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "cookies",
       "sessions"
@@ -3901,7 +3903,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Серверный код читает сессию из заголовка cookie запроса в loader и action.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "loaders"
@@ -3919,7 +3921,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Состояние аутентификации должно устанавливаться и проверяться на сервере.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "actions"
@@ -3937,7 +3939,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Скрытие в UI — не авторизация; владение обеспечивают серверные loader/action.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "loaders"
@@ -3955,7 +3957,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Серверный контекст и вспомогательные функции сессии надёжно распределяют auth по функциям данных.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "sessions"
@@ -3973,7 +3975,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Серверные action должны заново авторизовать id и никогда не наследовать доверие клиента.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "actions"
@@ -3991,7 +3993,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Хранилище учётных данных использует специализированное хеширование паролей, а соли для каждого пользователя встроены в сами алгоритмы.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "sessions"
@@ -4009,7 +4011,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Перегенерация состояния сессии после входа снижает риск фиксации.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "sessions"
@@ -4117,7 +4119,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Адаптеры, такие как пресеты Node, Cloudflare или Deno, запускают обработчик фреймворка на каждой платформе.",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment"
     ]
@@ -4134,7 +4136,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Объект сборки адаптера питает обработчик, который рендерит документы и запросы данных.",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment",
       "route-modules"
@@ -4152,7 +4154,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Относительные или совпадающие с репозиторием базы Vite сохраняют загрузку собранных ассетов по отдаваемому подпути.",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment",
       "routing"
@@ -4170,7 +4172,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Файлы entry связывают гидратацию и корневой документ для клиентского бандла.",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment",
       "route-modules"
@@ -4188,7 +4190,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Генерация типов связывает формы производителя и потребителя статически, а не как runtime-гарантии.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -4206,7 +4208,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Ограничение экспортов сгенерированными типами рано обнаруживает дрейф сигнатур.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "actions"
@@ -4224,7 +4226,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Статические типы не гарантируют недоверенные runtime-полезные нагрузки.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -4242,7 +4244,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Обобщённая форма привязывает тип результата хука к типу возврата loader.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -4260,7 +4262,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Обобщения хуков выводят тип возврата action для кода компонента.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "actions"
@@ -4278,7 +4280,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Ожидающий UI предварителен, пока ревалидация не подтвердит состояние сервера.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "authentication"
@@ -4314,7 +4316,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Выход — это мутация, и он должен уничтожать серверное состояние сессии через action.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "sessions",
@@ -4333,7 +4335,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Уровень SameSite настраивает баланс удобства и подверженности cross-site запросам.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "cookies",
       "sessions"
@@ -4405,7 +4407,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Meta-дескрипторы с property рендерят социальные meta-теги, отличные от HTTP-заголовков.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers"
     ]
@@ -4422,7 +4424,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Экспорт headers на маршрут компонует финальные заголовки ответа для его сегмента.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "caching"
@@ -4476,7 +4478,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "isRouteErrorResponse сужает выброшенный Response, чтобы отрендерился UI статуса.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "typescript"
@@ -4494,7 +4496,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Запасное значение в экспорте headers поставляет публичную директиву кэша.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "caching"
@@ -4512,7 +4514,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Meta более глубокого маршрута переопределяет дубли, такие как title.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "nested-routes"
@@ -4548,7 +4550,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Фиксация изменённой сессии выдаёт Set-Cookie, чтобы последующие запросы её несли.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "cookies"
@@ -4602,7 +4604,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Охранные loader делают redirect неаутентифицированных пользователей с сохранением намеченного пути.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "loaders"
@@ -4620,7 +4622,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Авторизация владения в action блокирует межпользовательские мутации.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "actions"
@@ -4638,7 +4640,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Опции сериализуют усиленные атрибуты cookie.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "cookies",
       "sessions"
@@ -4674,7 +4676,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Сгенерированные типы отражают возврат loader; строка рендерится как текст.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -4692,7 +4694,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Generic выводит точную форму возврата loader.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -4710,7 +4712,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Ревалидация сверяет оптимистичный UI с авторитетными данными при неудаче.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "actions"
@@ -4728,7 +4730,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Уничтожение и фиксация сессии завершает auth для последующих запросов.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "sessions"
@@ -4746,7 +4748,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Корневые границы должны сами рендерить полную оболочку документа.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "route-modules"
@@ -4764,7 +4766,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Адаптеры подключают сборку фреймворка к серверным платформам.",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment"
     ]
@@ -4817,7 +4819,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Meta-дескрипторы становятся тегами head через компонент Meta.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers"
     ]
@@ -4834,7 +4836,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Значения cookie-сессии видны клиенту; никогда не храните там секреты.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "cookies",
@@ -4871,7 +4873,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Redirect из loader следуются в протоколе данных и для fetcher тоже.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "fetchers"
@@ -4889,7 +4891,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Экспорт headers компонует финальные заголовки ответа.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers"
     ]
@@ -4942,7 +4944,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Полезные нагрузки fetcher и action имеют отдельные типы и жизненный цикл от данных loader.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "fetchers"
@@ -4960,7 +4962,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Зафиксированная cookie путешествует с последующими запросами для чтения сессии.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "authentication",
@@ -4979,7 +4981,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Относительные базы сохраняют загрузку ассетов сайта-проекта из вложенных путей.",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment",
       "routing"
@@ -4997,7 +4999,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Неудачные проверки учётных данных возвращают единообразные встроенные ошибки без раскрытия деталей аккаунта.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "actions"
@@ -5033,7 +5035,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Экспорты headers совпавших маршрутов участвуют в финальном ответе.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "nested-routes"
@@ -5051,7 +5053,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Типизированные fetcher выводят полезные нагрузки из generic целевого action или loader.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "fetchers"
@@ -5105,7 +5107,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Строгий SameSite удерживает cookie при cross-site запросах.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "cookies",
       "sessions"
@@ -5140,7 +5142,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Обработчики соединяют runtime с рендером фреймворка и обработкой данных.",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment",
       "route-modules"
@@ -5176,7 +5178,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Redirect плюс ревалидация заменяют оптимистичные заглушки серверными данными.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "actions"
@@ -5194,7 +5196,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Незаданные дескрипторы наследуются от предков в совпавшей ветке.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "nested-routes"
@@ -5212,7 +5214,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Ответы loader могут устанавливать cookie, которые браузер затем отправляет.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "loaders"
@@ -5248,7 +5250,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Сгенерированные типы показывают nullable поля, поэтому компоненты должны их защищать.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -5302,7 +5304,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Авторитетная ревалидация убирает запись из отрендеренных данных.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "fetchers"
@@ -5320,7 +5322,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Серверные action разбирают searchParams текущего URL запроса для возвратных целей.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "actions"
@@ -5338,7 +5340,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Адаптеры целятся в каждый runtime, а базовая обработка остаётся стандартной для веба.",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment"
     ]
@@ -5355,10 +5357,3610 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Продакшен-границы скрывают внутренности, логируя на сервере.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "deployment"
+    ]
+  },
+  {
+    "id": 301,
+    "type": "theoretical",
+    "question": "В React Router v7 что представляет собой framework mode по сравнению со старым отдельным фреймворком Remix?",
+    "options": [
+      "Фреймворк-преемник, интегрированный в React Router и объединяющий маршрутизацию, SSR, loaders, actions и модули маршрутов в одном инструменте",
+      "Отдельная библиотека роутера без серверного рендеринга",
+      "Генератор статических сайтов на этапе сборки без маршрутов времени выполнения",
+      "CSS-фреймворк только для серверных компонентов"
+    ],
+    "correctIndex": 0,
+    "explanation": "Framework mode воссоединяет модель данных и рендеринга в стиле Remix с React Router, поэтому модули маршрутов могут запускать loaders и actions на сервере.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 302,
+    "type": "theoretical",
+    "question": "Какую оболочку документа должен предоставлять корневой модуль маршрута в framework mode?",
+    "options": [
+      "Только Outlet внутри фрагмента, а остальное придумывает браузер",
+      "Полную структуру <html>, <head> и <body>, содержащую Meta, Links, Outlet и Scripts",
+      "Только компонент неудавшейся страницы и перенаправление",
+      "JSON-объект, описывающий дерево маршрутов"
+    ],
+    "correctIndex": 1,
+    "explanation": "Корневой маршрут заменяет документ, поэтому он должен рендерить HTML-оболочку и компоненты фреймворка, которые выводят теги head, вложенное содержимое и скрипты.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 303,
+    "type": "theoretical",
+    "question": "Для чего используется clientLoader.hydrate в модуле маршрута?",
+    "options": [
+      "Он заставляет серверный loader запускаться дважды при каждом запросе",
+      "Он дегидрирует cookies в localStorage",
+      "Он помечает loader как серверный action",
+      "Он запускается на клиенте после гидрации, чтобы при необходимости (повторно) загрузить данные clientLoader перед рендером компонента вместо данных SSR loader"
+    ],
+    "correctIndex": 3,
+    "explanation": "clientLoader.hydrate позволяет только клиентскому loader завершить или заменить свои данные во время гидрации, пока HydrationFallback закрывает первый клиентский рендер.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 304,
+    "type": "theoretical",
+    "question": "Для чего нужен clientAction в framework mode?",
+    "options": [
+      "Выполнять транзакцию базы данных на сервере",
+      "Полностью обрабатывать POST в браузере для маршрута, например мутацию только на клиенте или в SPA mode",
+      "Загружать файлы напрямую на диск сервера",
+      "Создавать ответ с перенаправлением из loader"
+    ],
+    "correctIndex": 1,
+    "explanation": "clientAction — это клиентский аналог action для маршрутов, которые мутируют без вызова серверного action.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 305,
+    "type": "theoretical",
+    "question": "Какую проблему решает single fetch для запросов данных в framework mode?",
+    "options": [
+      "Он заменяет HTTP-кэширование состоянием компонентов в памяти",
+      "Он убирает необходимость для любого loader валидировать params",
+      "Он заставляет каждую страницу пререндериться при сборке",
+      "Он уменьшает лишние походы за .data, объединяя данные совпавших loaders/actions, нужные для навигации, в меньшее число запросов"
+    ],
+    "correctIndex": 3,
+    "explanation": "Single fetch группирует запросы данных для навигации, поэтому вложенным совпавшим маршрутам не нужен отдельный поход за каждым.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "loaders"
+    ]
+  },
+  {
+    "id": 306,
+    "type": "theoretical",
+    "question": "Что позволяет делать useBlocker компоненту в framework mode React Router?",
+    "options": [
+      "Блокировать все loaders до разрешения promise",
+      "Блокировать навигацию, пока условие blocker истинно, например когда в форме есть несохранённые изменения",
+      "Фильтровать заблокированные маршруты из дерева маршрутов",
+      "Запрещать рендер Form без JavaScript"
+    ],
+    "correctIndex": 1,
+    "explanation": "useBlocker перехватывает попытки навигации и предоставляет выбор proceed/reset, когда его условие выполняется.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "forms"
+    ]
+  },
+  {
+    "id": 307,
+    "type": "theoretical",
+    "question": "Почему framework Form по-прежнему успешно отправляется при отключённом JavaScript?",
+    "options": [
+      "Потому что loaders полностью выполняются в парсере HTML",
+      "Потому что это настоящая HTML-форма, чья отправка доходит до action, после чего фреймворк прогрессивно улучшает взаимодействие при загрузке JS",
+      "Потому что браузер синтезирует данные action без запроса",
+      "Потому что Forms откатываются к хранению в localStorage"
+    ],
+    "correctIndex": 1,
+    "explanation": "Progressive enhancement означает, что нативный POST формы работает без JS; с JS роутер перехватывает его для клиентских переходов.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 308,
+    "type": "theoretical",
+    "question": "Что означают состояния fetcher submitting, loading и idle для POST fetcher?",
+    "options": [
+      "Submitting отправляет мутацию, loading повторно валидирует/загружает данные в полёте после её возврата, а idle означает, что fetcher завершил работу",
+      "Idle означает, что должен рендериться ErrorBoundary",
+      "Все три означают, что fetcher по-прежнему рендерит компонент маршрута",
+      "Submitting загружает только GET данные, а loading только отправляет POST"
+    ],
+    "correctIndex": 0,
+    "explanation": "Средняя фаза loading после POST fetcher сигнализирует о ревалидации затронутых loaders перед возвратом к idle.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 309,
+    "type": "theoretical",
+    "question": "Как фреймворк обрабатывает ошибку, выброшенную во время рендера компонента, по сравнению с loader?",
+    "options": [
+      "Ни один из видов не может перехватить ErrorBoundary, экспортируемый маршрутом",
+      "Ошибки loader логируются, а ошибки рендеринга становятся перенаправлениями",
+      "Оба вида всплывают до ближайшего ErrorBoundary в совпавшей ветке, а ошибки рендеринга тоже перехватывает эта граница",
+      "Ошибки рендеринга всегда аварийно завершают документ и обходят boundaries"
+    ],
+    "correctIndex": 2,
+    "explanation": "Экспорты ErrorBoundary формируют обработку ошибок для loaders, actions и рендеринга внутри поддерева их маршрута.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 310,
+    "type": "theoretical",
+    "question": "Когда несколько совпавших маршрутов экспортируют headers(), как формируется набор заголовков ответа документа?",
+    "options": [
+      "Заголовки объединяются только из маршрутов без loaders",
+      "Их результаты объединяются вниз по ветке, а более глубокие маршруты могут устанавливать или переопределять заголовки ответа документа",
+      "Каждый результат headers() отправляется как отдельный HTTP-ответ",
+      "Отправляется только результат headers() корневого маршрута"
+    ],
+    "correctIndex": 1,
+    "explanation": "Экспорт headers получает заголовки loaders и actions предков и вносит вклад в один объединённый набор заголовков документа.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 311,
+    "type": "theoretical",
+    "question": "В чём главное отличие cookie session storage от серверного хранилища сессий?",
+    "options": [
+      "Cookie storage шифрует данные, поэтому может надёжно хранить полезные нагрузки неограниченного размера в мегабайты",
+      "Cookie storage хранит подписанные данные сессии в самой cookie, а серверное хранилище хранит в cookie только id, а данные — на сервере",
+      "Серверное storage вообще никогда не использует cookie",
+      "Cookie storage отправляет пароль сессии в каждый API"
+    ],
+    "correctIndex": 1,
+    "explanation": "createCookieSessionStorage подписывает сериализованные данные в cookie, поэтому они читаемы клиентом и ограничены по размеру, в отличие от хранилища на сервере.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 312,
+    "type": "theoretical",
+    "question": "Почему один и тот же секрет не следует легкомысленно повторно использовать для разных целей подписания cookie?",
+    "options": [
+      "Браузеры отклоняют cookies, чей секрет уникален",
+      "Секреты игнорируются, как только cookie помечена httpOnly",
+      "Утёкшее или подделанное значение для одной цели можно было бы воспроизвести для другой, поэтому секреты следует ограничивать областью и ротировать для каждой цели",
+      "Общий секрет делает cookies меньше"
+    ],
+    "correctIndex": 2,
+    "explanation": "Секреты подписания обеспечивают целостность именно этой cookie; ограничение их области и ротация ограничивают радиус ущерба при компрометации одного секрета.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 313,
+    "type": "theoretical",
+    "question": "В чём различие между authentication и authorization в приложении на фреймворке?",
+    "options": [
+      "Это взаимозаменяемые названия проверки пароля",
+      "Authorization — это только скрытие кнопок на клиенте",
+      "Authentication доказывает, кто пользователь, а authorization решает, может ли этот пользователь выполнить запрошенное действие над ресурсом",
+      "Authentication решает заголовки кэша"
+    ],
+    "correctIndex": 2,
+    "explanation": "Loaders и actions сначала устанавливают личность, а затем применяют проверки владения или роли для конкретного ресурса.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "actions"
+    ]
+  },
+  {
+    "id": 314,
+    "type": "theoretical",
+    "question": "Что делает parseMultipartFormData при загрузке файла в action?",
+    "options": [
+      "Рендерит превью файлов в браузере",
+      "Парсит тело multipart-запроса и вызывает обработчик загрузки для каждой файловой части, собирая записи для action",
+      "Сжимает файлы до того, как они дойдут до Form",
+      "Преобразует JSON-тело в cookie сессии"
+    ],
+    "correctIndex": 1,
+    "explanation": "Хелпер загрузки фреймворка потребляет multipart form data и передаёт части File обработчику, например обработчику в памяти или на диске.",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "actions"
+    ]
+  },
+  {
+    "id": 315,
+    "type": "theoretical",
+    "question": "Почему ответы loader для аутентифицированных пользователей обычно должны избегать директив общего кэша, таких как public, даже когда HTML-оболочка выглядит общей?",
+    "options": [
+      "CDN отклоняют любой ответ, содержащий заголовок cookie",
+      "Общий кэш мог бы сохранить и воспроизвести персонализированные данные другому пользователю, если заголовки или ключи неверны",
+      "Аутентифицированные страницы вообще не могут использовать HTTP",
+      "Public-кэширование полностью отключает loaders"
+    ],
+    "correctIndex": 1,
+    "explanation": "Персонализированные HTML и данные должны использовать оформление private или no-store, чтобы общие кэши не отдавали ответ одного пользователя другому.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "authentication"
+    ]
+  },
+  {
+    "id": 316,
+    "type": "theoretical",
+    "question": "Какое видимое пользователю преимущество у streaming SSR по сравнению с ожиданием каждого promise loader?",
+    "options": [
+      "Быстрое содержимое можно отправить первым, пока медленные разделы показывают fallbacks, что улучшает время до первого значимого рендера",
+      "Он заставляет браузеры кэшировать весь документ",
+      "Он гарантирует, что все данные придут одним пакетом",
+      "Он убирает необходимость в fallbacks ErrorBoundary"
+    ],
+    "correctIndex": 0,
+    "explanation": "Отложенные promises позволяют серверу отправить оболочку и быстрые данные рано, а затем транслировать медленные разделы в границы Suspense.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "loaders"
+    ]
+  },
+  {
+    "id": 317,
+    "type": "theoretical",
+    "question": "Что дают команды react-router build и typegen в framework mode?",
+    "options": [
+      "typegen заменяет валидацию params во время выполнения",
+      "build записывает пароли конечных пользователей в бандл",
+      "build компилирует только CSS и никогда серверный код",
+      "build создаёт клиентский и серверный бандлы для деплоя, а typegen генерирует типы маршрутов для TypeScript"
+    ],
+    "correctIndex": 3,
+    "explanation": "CLI build выдаёт деплой-артефакты, а шаг typegen поддерживает сгенерированные +types в синхронизации с конфигурацией маршрутов.",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "typescript"
+    ]
+  },
+  {
+    "id": 318,
+    "type": "theoretical",
+    "question": "Чем href() помогает в framework mode вместо ручного написания строки пути?",
+    "options": [
+      "Он обходит сопоставление маршрутов для неизвестных путей",
+      "Он строит путь из зарегистрированной записи конфигурации маршрута и её params с проверкой типов по сконфигурированным маршрутам",
+      "Он шифрует URL перед навигацией",
+      "Он запрашивает HTML маршрута и возвращает его как строку"
+    ],
+    "correctIndex": 1,
+    "explanation": "Типизированный хелпер href строит ссылки из определений маршрутов, поэтому пути и params остаются согласованными с конфигурацией.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "routing"
+    ]
+  },
+  {
+    "id": 319,
+    "type": "theoretical",
+    "question": "Что происходит с импортами только для сервера, используемыми внутри loader или action, когда компонент маршрута рендерится на клиенте?",
+    "options": [
+      "Они копируются в видимый клиентский тег script",
+      "Они снова выполняются в браузере с доступом к window",
+      "Они отправляются как meta-теги для отладки",
+      "Фреймворк вырезает серверный код loader/action из клиентского бандла, поэтому секреты там не попадают в браузер"
+    ],
+    "correctIndex": 3,
+    "explanation": "Loaders и actions выполняются на сервере; клиентский бандл содержит их контракт данных, а не их серверную реализацию.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "loaders"
+    ]
+  },
+  {
+    "id": 320,
+    "type": "theoretical",
+    "question": "В SPA mode (ssr отключён) где обычно выполняются loaders?",
+    "options": [
+      "Только в кэше service worker",
+      "На клиенте через clientLoader или полученные данные, потому что нет серверного рендеринг-запроса, чтобы выполнить серверные loaders для оболочки",
+      "Только в статическом генераторе на этапе сборки",
+      "Внутри каждого компонента Link при наведении"
+    ],
+    "correctIndex": 1,
+    "explanation": "Без SSR нет серверного запроса документа, поэтому загрузка данных смещается на клиентскую сторону фреймворка.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 321,
+    "type": "theoretical",
+    "question": "За что отвечает server entry при деплое на фреймворке?",
+    "options": [
+      "Объявлять каждую цель Link в JSX",
+      "Рендерить компоненты HydrationFallback",
+      "Хранить данные сессии в cookies",
+      "Создавать обработчик запросов из собранного приложения фреймворка и предоставлять платформ-контекст, например значения окружения, loaders и actions"
+    ],
+    "correctIndex": 3,
+    "explanation": "entry.server связывает собранное приложение с сервером платформы и передаёт контекст в обработку запросов фреймворка.",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 322,
+    "type": "theoretical",
+    "question": "Как loader должен использовать AbortSignal запроса при внешнем fetch?",
+    "options": [
+      "Игнорировать его, потому что fetch никогда нельзя отменить",
+      "Передавать request.signal в fetch, чтобы уход с навигации или отмена могли прервать нисходящий запрос вместо траты серверной работы",
+      "Использовать его как код статуса ответа",
+      "Передавать document.cookie как сигнал"
+    ],
+    "correctIndex": 1,
+    "explanation": "Пересылка сигнала распространяет отмену от навигации в браузере на вышестоящие fetch-запросы, начатые loader.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 323,
+    "type": "theoretical",
+    "question": "По какой причине после успешного POST action следует перенаправлять, а не возвращать созданные данные в ответе?",
+    "options": [
+      "Кнопки назад в браузере не могут обрабатывать встроенные данные action",
+      "Перенаправления — единственный способ вернуть data() из action",
+      "Паттерн POST-redirect-GET делает обновление безопасным и показывает новый канонический URL вместо повторной отправки мутации",
+      "Возврат данных раскрыл бы id нового ресурса"
+    ],
+    "correctIndex": 2,
+    "explanation": "Перенаправление после создания избегает дублирующих POST при обновлении и приводит пользователя на страницу ресурса.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "navigation"
+    ]
+  },
+  {
+    "id": 324,
+    "type": "theoretical",
+    "question": "Как shouldRevalidate может отличить POST от обычной навигации?",
+    "options": [
+      "Он получает информацию, включая formMethod и formAction для ревалидаций, вызванных action, наряду с currentUrl и nextUrl",
+      "Он получает только новый id маршрута",
+      "Он должен напрямую проверять window.location",
+      "Он получает props компонента страницы"
+    ],
+    "correctIndex": 0,
+    "explanation": "Аргументы shouldRevalidate описывают, что вызвало возможный повторный запуск, поэтому loader может ревалидироваться только после релевантных мутаций.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "actions"
+    ]
+  },
+  {
+    "id": 325,
+    "type": "theoretical",
+    "question": "Как action надёжно отличает текстовое поле от загруженного файла в FormData?",
+    "options": [
+      "URL-декодированием границы multipart",
+      "Чтением значений через document.querySelector",
+      "Проверкой только суффикса имени поля",
+      "Проверкой типа значения: текстовые поля дают строки, а файловые поля дают записи File (или Blob)"
+    ],
+    "correctIndex": 3,
+    "explanation": "FormData.get возвращает строку для обычных полей и File для файловых полей, и actions явно валидируют это.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "file-uploads"
+    ]
+  },
+  {
+    "id": 326,
+    "type": "theoretical",
+    "question": "Когда два экземпляра useFetcher разделяют состояние, а когда каждый независим?",
+    "options": [
+      "Fetchers разделяют состояние только после отправки Form",
+      "Ключ fetcher объединяет два разных action в один",
+      "Отдельные вызовы независимы по умолчанию, а экземпляры fetcher, созданные с одним ключом, разделяют одно состояние fetcher",
+      "Все fetchers на странице всегда разделяют одно состояние"
+    ],
+    "correctIndex": 2,
+    "explanation": "useFetcher({ key }) координирует несколько компонентов вокруг одного fetcher, а разные ключи сохраняют отправки независимыми.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "optimistic-ui"
+    ]
+  },
+  {
+    "id": 327,
+    "type": "theoretical",
+    "question": "Что optimistic UI должен сделать, когда серверный action в итоге отклоняет ожидающее изменение?",
+    "options": [
+      "Автоматически перенаправить на страницу входа",
+      "Откатиться к подтверждённым сервером данным после ревалидации или обработки ошибок, заменив временное оптимистичное значение",
+      "Продолжать показывать отклонённое значение, потому что пользователь сначала его видел",
+      "Сохранить оптимистичное значение в cookie"
+    ],
+    "correctIndex": 1,
+    "explanation": "Оптимистичный рендер является предварительным; результат action и ревалидированные данные loader являются источником истины, когда они завершатся.",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "actions"
+    ]
+  },
+  {
+    "id": 328,
+    "type": "theoretical",
+    "question": "В чём разница между HydrationFallback и ErrorBoundary в модуле маршрута?",
+    "options": [
+      "ErrorBoundary показывается только до завершения гидрации",
+      "HydrationFallback перехватывает ошибки loader с сервера",
+      "HydrationFallback рендерится, пока идёт гидрация только клиентской загрузки, а ErrorBoundary рендерится, когда маршрут выбрасывает ошибку",
+      "Это два названия одного компонента"
+    ],
+    "correctIndex": 2,
+    "explanation": "Один покрывает ожидающую клиентскую инициализацию, а другой — сбои, поэтому они появляются при разных условиях.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 329,
+    "type": "theoretical",
+    "question": "Какие виды дескрипторов, кроме title, может вносить экспорт meta маршрута?",
+    "options": [
+      "Только значения cookie",
+      "Только имена файлов JS-бандла",
+      "Meta-теги, свойства Open Graph, links и scripts, собранные для head документа",
+      "Только коды статуса HTTP-ответа"
+    ],
+    "correctIndex": 2,
+    "explanation": "meta() возвращает дескрипторы, которые корневой компонент Meta рендерит как элементы head, например title и теги og.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 330,
+    "type": "theoretical",
+    "question": "Почему cookie сессии обычно имеют срок действия (maxAge или expires)?",
+    "options": [
+      "Срок действия шифрует данные сессии",
+      "Срок действия нужен, чтобы cookie можно было подписать",
+      "Срок действия делает cookie видимой для JavaScript",
+      "Чтобы браузер перестал отправлять сессию по истечении заданного времени жизни, и устаревшие сессии не жили бесконечно"
+    ],
+    "correctIndex": 3,
+    "explanation": "Атрибуты времени жизни сессии ограничивают срок предъявления cookie с учётными данными, дополняя серверную инвалидацию при выходе.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 331,
+    "type": "theoretical",
+    "question": "Почему следует ротировать или перегенерировать сессию после входа или смены привилегий?",
+    "options": [
+      "Чтобы id сессии до входа (возможно, зафиксированный) не остался валидным для теперь аутентифицированного пользователя",
+      "Чтобы cookie хранилище стало больше",
+      "Чтобы изменить хэш пароля пользователя",
+      "Чтобы заставить каждый loader ревалидироваться"
+    ],
+    "correctIndex": 0,
+    "explanation": "Выдача свежего id сессии при аутентификации убирает риск fixation, связанный с анонимной сессией.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "sessions"
+    ]
+  },
+  {
+    "id": 332,
+    "type": "theoretical",
+    "question": "Почему валидации только расширения загружаемого файла недостаточно на сервере?",
+    "options": [
+      "Браузеры всегда переписывают недоверенные расширения",
+      "Фреймворк автоматически переписывает каждую загрузку в PNG",
+      "Имена файлов и объявленные типы содержимого предоставляет клиент; сервер должен также ограничивать размер и безопасно проверять/принимать содержимое перед хранением или отдачей",
+      "Расширения определяют заголовки HTTP-кэша"
+    ],
+    "correctIndex": 2,
+    "explanation": "Атрибуты accept и расширения — это только подсказки, поэтому серверная валидация не должна доверять им в решениях о безопасности.",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "authentication"
+    ]
+  },
+  {
+    "id": 333,
+    "type": "theoretical",
+    "question": "Что сигнализирует заголовок Vary: Cookie на кэшируемом ответе?",
+    "options": [
+      "Что ответ нельзя кэшировать никогда",
+      "Что ответ устанавливает новое значение cookie",
+      "Что loaders должны игнорировать cookies",
+      "Что сохранённый ответ может различаться по заголовку Cookie запроса, поэтому кэши должны ключировать варианты, а не слепо воспроизводить один вариант"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vary сообщает общим кэшам, что Cookie входит в измерение ключа кэша для таких ответов.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "cookies"
+    ]
+  },
+  {
+    "id": 334,
+    "type": "theoretical",
+    "question": "В чём компромисс streaming ответа документа в framework mode?",
+    "options": [
+      "Пользователи раньше видят оболочку и быстрые разделы, но медленные разделы могут дольше показывать fallbacks, а поздние ошибки всплывают в boundaries",
+      "Streaming делает ответ невозможным для публичного кэширования",
+      "Streaming отключает SSR для всей страницы",
+      "Streaming заставляет все loaders выполняться на клиенте"
+    ],
+    "correctIndex": 0,
+    "explanation": "Прогрессивная отправка улучшает воспринимаемую скорость, откладывая медленные данные ценой placeholder UI.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "deployment"
+    ]
+  },
+  {
+    "id": 335,
+    "type": "theoretical",
+    "question": "Чем различаются платформенные адаптеры между сервером Node и edge/fetch адаптером платформы?",
+    "options": [
+      "Fetch-адаптеры никогда не получают контекст окружения",
+      "Node-адаптеры адаптируют Node-запросы к обработчику фреймворка, а fetch-адаптеры предоставляют стандартный для веба fetch-обработчик для runtime платформы",
+      "Node-адаптеры рендерят React-компоненты вместо фреймворка",
+      "Оба хранят сессии в одной и той же cookie"
+    ],
+    "correctIndex": 1,
+    "explanation": "Собранный обработчик фреймворка размещается через адаптер, подходящий для модели запросов целевого runtime.",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "routing"
+    ]
+  },
+  {
+    "id": 336,
+    "type": "theoretical",
+    "question": "Почему вывод typegen нужно перегенерировать при изменении маршрутов?",
+    "options": [
+      "Перегенерация шифрует данные loader",
+      "Сгенерированные типы описывают текущее дерево маршрутов, params и контракты loader/action; устаревшие типы больше не соответствуют конфигурации",
+      "Typegen создаёт хранилище сессий",
+      "Сгенерированные типы отправляются браузерам как валидаторы времени выполнения"
+    ],
+    "correctIndex": 1,
+    "explanation": "Запуск шага typegen в dev/build сохраняет +types согласованными с routes.ts после изменений маршрутов.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 337,
+    "type": "theoretical",
+    "question": "Как getKey у ScrollRestoration настраивает позиции прокрутки?",
+    "options": [
+      "Он выбирает ключ хранилища для location, обычно по pathname, чтобы разные страницы восстанавливались независимо от записей истории",
+      "Он полностью отключает прокрутку",
+      "Он генерирует случайное смещение прокрутки",
+      "Он устанавливает заголовок Cache-Control"
+    ],
+    "correctIndex": 0,
+    "explanation": "Пользовательская функция getKey сопоставляет locations с ключами восстановления, когда ключей на основе pathname недостаточно.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "routing"
+    ]
+  },
+  {
+    "id": 338,
+    "type": "theoretical",
+    "question": "Что заставляет splat-маршрут ранжироваться ниже статических и динамических сегментов при сопоставлении?",
+    "options": [
+      "Splat сопоставляет самый широкий остаток пути, поэтому более конкретные сегменты предпочтительнее, когда может совпасть несколько маршрутов",
+      "Splat никогда не сопоставляет оставшиеся сегменты",
+      "Статические маршруты исключаются при наличии splat",
+      "Splat сопоставляются только после фиксированного тайм-аута"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ранжирование предпочитает самое конкретное совпадение; catch-all splat — наименее конкретный fallback.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 339,
+    "type": "theoretical",
+    "question": "Когда контекст Outlet предпочтительнее useRouteLoaderData для передачи родительских данных глубоко вложенному дочернему маршруту?",
+    "options": [
+      "Контекст Outlet заменяет собственный loader дочернего маршрута",
+      "Контекст Outlet предназначен для значений, которые layout уже рендерит, а useRouteLoaderData читает конкретный loader предка по id маршрута из любого места",
+      "Контекст Outlet передаёт серверные секреты клиенту",
+      "useRouteLoaderData работает только в корневом компоненте"
+    ],
+    "correctIndex": 1,
+    "explanation": "Оба передают данные вниз, но один — это контекст времени рендера от layout, а другой — типизированные данные loader, адресуемые по id маршрута.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "nested-routes",
+      "loaders"
+    ]
+  },
+  {
+    "id": 340,
+    "type": "theoretical",
+    "question": "Что компонент Scripts выдаёт в корневом маршруте?",
+    "options": [
+      "Заголовки Set-Cookie для сессий",
+      "Meta-теги title для текущей страницы",
+      "Элементы навигационных ссылок для каждого маршрута",
+      "Теги script, нужные для гидрации приложения фреймворка и загрузки его клиентских бандлов"
+    ],
+    "correctIndex": 3,
+    "explanation": "Scripts рендерит клиентские entry-скрипты фреймворка, чтобы серверно отрендеренный документ гидратировался.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "meta-and-headers"
+    ]
+  },
+  {
+    "id": 341,
+    "type": "theoretical",
+    "question": "Какое серверное значение framework context обычно передаёт в loaders в приложении, размещённом адаптером?",
+    "options": [
+      "Содержимое localStorage браузера",
+      "Props компонента корневого маршрута",
+      "Сгенерированный объект типа TypeScript",
+      "Платформенно-специфичные значения из entry.server, например привязки окружения или контекст запроса от хоста"
+    ],
+    "correctIndex": 3,
+    "explanation": "Context — это серверно-определённый канал для хост-значений, например Cloudflare env или опций Node-сервера.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "deployment"
+    ]
+  },
+  {
+    "id": 342,
+    "type": "theoretical",
+    "question": "Чем возврат data(payload, { status: 400 }) из action отличается от выброса Response с 400?",
+    "options": [
+      "Оба всегда одинаково заполняют useActionData",
+      "Выброс отправляет payload компоненту action",
+      "Возврат data всегда запускает ErrorBoundary",
+      "Возвращённый payload доходит до useActionData/fetchers как данные action, а выброшенный ответ вместо этого уходит в обработку ошибок"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ошибки валидации обычно возвращаются как данные, чтобы форма могла рендерить ошибки полей, не переходя в boundary.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "error-boundaries"
+    ]
+  },
+  {
+    "id": 343,
+    "type": "theoretical",
+    "question": "Как совпавшие вложенные loaders избегают последовательного водопада при навигации?",
+    "options": [
+      "Фреймворк запускает совпавшие loaders параллельно и объединяет их результаты для перехода",
+      "Loaders выполняются только после демонтирования предыдущего маршрута",
+      "Loader родителя пропускается при наличии дочернего маршрута",
+      "Каждый дочерний loader ждёт монтирования родительского компонента"
+    ],
+    "correctIndex": 0,
+    "explanation": "Параллельное выполнение loaders не даёт глубине вложенности сериализовать каждый запрос данных.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 344,
+    "type": "theoretical",
+    "question": "Почему мутация никогда не должна использовать GET framework Form?",
+    "options": [
+      "Браузеры блокируют каждую отправку GET",
+      "GET actions не могут читать search params",
+      "GET-запросы предназначены для безопасных и кэшируемых чтений; мутации принадлежат POST actions, чтобы их не запускали ссылки, prefetch или краулеры",
+      "GET-формы не могут содержать поля ввода"
+    ],
+    "correctIndex": 2,
+    "explanation": "Использование POST для мутаций сохраняет семантику безопасной и предотвращает случайные изменения состояния от запросов на чтение.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 345,
+    "type": "theoretical",
+    "question": "Как fetcher.submit сериализует отправку обычным объектом?",
+    "options": [
+      "Кодирует объект только в query string URL",
+      "Строит записи в стиле FormData из объекта (обрабатывая значения, например строки и файлы) и отправляет их целевому action как отправку формы",
+      "Сохраняет объект в cookie сессии",
+      "Отправляет объект как JSON-тело, которое action должен парсить как JSON"
+    ],
+    "correctIndex": 1,
+    "explanation": "fetcher.submit с объектом имитирует поля формы, поэтому actions стабильно читают записи через formData.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "forms"
+    ]
+  },
+  {
+    "id": 346,
+    "type": "theoretical",
+    "question": "Как React useOptimistic может дополнять паттерны optimistic UI фреймворка?",
+    "options": [
+      "Он делает fetcher.formData ненужным в каждом случае",
+      "Он может удерживать предварительное значение, пока идёт transition/action, и автоматически откатываться, когда подтверждённое значение завершается",
+      "Он навсегда заменяет loaders локальным состоянием",
+      "Он шифрует оптимистичные значения перед отправкой"
+    ],
+    "correctIndex": 1,
+    "explanation": "Источники ожидающих данных фреймворка, такие как fetcher.formData или navigation.formData, можно сверять с предварительным клиентским значением.",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "loaders"
+    ]
+  },
+  {
+    "id": 347,
+    "type": "theoretical",
+    "question": "Какие сбои route ErrorBoundary может перехватить от clientLoader или clientAction?",
+    "options": [
+      "Ошибки, выброшенные во время клиентской загрузки или клиентских actions, всплывают до ближайшей границы, как другие ошибки маршрута",
+      "Только серверные ошибки loader, никогда клиентские ошибки",
+      "Клиентские сбои автоматически становятся перенаправлениями",
+      "Клиентские ошибки обходят все boundaries к консоли браузера"
+    ],
+    "correctIndex": 0,
+    "explanation": "Независимо от того, поступают ли данные от серверных или клиентских экспортов, выброшенные ошибки распространяются до ближайшей границы в ветке.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 348,
+    "type": "theoretical",
+    "question": "Что представляют аргументы headers() actionHeaders и loaderHeaders?",
+    "options": [
+      "Заголовки запроса, отправленные только браузером",
+      "Сгенерированные объявления TypeScript",
+      "Заголовки, возвращённые совпавшими actions и loaders, которые маршрут может пересылать или переопределять в ответе документа",
+      "Props компонента, переданные корню"
+    ],
+    "correctIndex": 2,
+    "explanation": "Экспорт headers объединяет то, что установили loaders и actions, чтобы ответы документа могли сохранять заголовки кэша или cookie.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "actions"
+    ]
+  },
+  {
+    "id": 349,
+    "type": "theoretical",
+    "question": "Почему cookie-сессия не подходит для больших или чувствительных полезных нагрузок?",
+    "options": [
+      "Cookies ограничены по размеру и, будучи просто подписанными, читаемы клиентом, поэтому большие или секретные данные принадлежат серверному хранилищу с ключом по id",
+      "Cookies не могут хранить никакие строковые значения",
+      "Подписанные cookies шифруются ключом сервера",
+      "Браузеры отправляют cookies только fetch-запросам с того же origin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cookie storage обменивает серверное состояние на подписанную cookie с данными, с ограничениями ёмкости и конфиденциальности.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 350,
+    "type": "theoretical",
+    "question": "Что сгенерированная типизация Route.ActionArgs даёт action помимо request?",
+    "options": [
+      "Клиентское хранилище сессий",
+      "Автоматическое HTML-экранирование полей формы",
+      "Валидацию отправленных паролей во время выполнения",
+      "Типизированные params для маршрута action, чтобы доступ к params action проверялся по определению маршрута"
+    ],
+    "correctIndex": 3,
+    "explanation": "ActionArgs связывает типизацию params и request с сконфигурированным маршрутом, дополняя выведенный тип возврата.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "actions"
+    ]
+  },
+  {
+    "id": 351,
+    "type": "practical",
+    "question": "Дано route(\"teams/:teamId\", \"team.tsx\", [index(\"team-home.tsx\")]) и посещение /teams/9, что рендерится и что такое params.teamId в index loader?",
+    "options": [
+      "params.teamId — это число 9 без преобразования",
+      "URL даёт 404, потому что у index-маршрута нет сегмента",
+      "Рендерится только родитель, потому что у index-маршрутов нет loader",
+      "Index-дочерний маршрут рендерится внутри layout команды, а params.teamId равен \"9\""
+    ],
+    "correctIndex": 3,
+    "explanation": "Index-дочерний маршрут совпадает с родительским путём точно, а динамические params передаются как строки из URL.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 352,
+    "type": "practical",
+    "question": "Дано loader: export function loader({ params }) { return { slug: params.slug }; } для /blog/hello-world, что получает компонент?",
+    "options": [
+      "loaderData.slug равен undefined, потому что loaders не могут читать slugs",
+      "loaderData.slug равен \"hello-world\"",
+      "loaderData.slug равен /blog/hello-world",
+      "loaderData.slug — это число, распарсенное из slug"
+    ],
+    "correctIndex": 1,
+    "explanation": "Значение динамического сегмента передаётся через params неизменённым как строка.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "routing"
+    ]
+  },
+  {
+    "id": 353,
+    "type": "practical",
+    "question": "Дано: const { isActive, isPending } = ... на NavLink, реализованном как className={({isActive,isPending})=>isPending?\"pending\":isActive?\"active\":\"\"} для /settings во время навигации на /settings, какой класс показывается во время перехода?",
+    "options": [
+      "Никакой класс, потому что NavLink отключает pending-стилизацию",
+      "Только класс active, потому что pending никогда не сообщается",
+      "Серверно сгенерированный класс от loader",
+      "Класс pending, пока навигация в полёте"
+    ],
+    "correctIndex": 3,
+    "explanation": "Состояние render-prop у NavLink различает цель в полёте (pending) и текущее местоположение (active).",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "routing"
+    ]
+  },
+  {
+    "id": 354,
+    "type": "practical",
+    "question": "Дано <Form method=\"get\" action=\"/search\"><input name=\"q\" value=\"rain boots\"/></Form> отправлена, какой URL получается?",
+    "options": [
+      "/search?q=rain+boots (URL-кодированная query string)",
+      "/search#rain+boots только как фрагмент",
+      "/search/rain boots как сегмент пути",
+      "POST на /search с JSON-телом"
+    ],
+    "correctIndex": 0,
+    "explanation": "Отправка GET-формы сериализует именованные поля в query string URL action.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "navigation"
+    ]
+  },
+  {
+    "id": 355,
+    "type": "practical",
+    "question": "Дано: export function shouldRevalidate({ formAction }) { return formAction === \"/posts\"; } после того, как action отправил POST на /comments, что происходит с этим loader?",
+    "options": [
+      "Он повторно выполняется только на сервере",
+      "Он заменяется результатом action в компоненте",
+      "Он не ревалидируется для этого action на /comments",
+      "Он всегда ревалидируется, потому что выполнился action"
+    ],
+    "correctIndex": 2,
+    "explanation": "formAction позволяет shouldRevalidate ограничивать ревалидацию мутациями от конкретного маршрута.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "actions"
+    ]
+  },
+  {
+    "id": 356,
+    "type": "practical",
+    "question": "Дано код ErrorBoundary: if (isRouteErrorResponse(error)) return <p>{error.status}: {error.data?.title}</p>; и выброшенный data({title:\"No entry\"},{status:404}), что рендерится?",
+    "options": [
+      "Общая страница с трассировкой стека",
+      "Компонент loader с частичными данными",
+      "404: undefined, потому что error.data никогда не доступен",
+      "404: No entry"
+    ],
+    "correctIndex": 3,
+    "explanation": "Выброшенные ответы data() несут свою полезную нагрузку в error.data для отображения boundary.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "loaders"
+    ]
+  },
+  {
+    "id": 357,
+    "type": "practical",
+    "question": "Дано cookie сессии, подписанная createCookieSessionStorage, и session.get(\"theme\"), когда cookie не отправлялась, что возвращает get?",
+    "options": [
+      "Ошибка заголовка null cookie, выброшенная getSession",
+      "undefined, потому что у новой пустой сессии нет значения theme",
+      "Сама сериализованная строка cookie",
+      "\"dark\" как значение фреймворка по умолчанию"
+    ],
+    "correctIndex": 1,
+    "explanation": "Отсутствующая cookie даёт свежую сессию; отсутствующие ключи читаются как undefined.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 358,
+    "type": "practical",
+    "question": "Дано loader, возвращающий data(post, { status: 200, headers: { \"Cache-Control\": \"private, no-store\" } }) для черновика владельца, что должен сделать общий CDN?",
+    "options": [
+      "Не сохранять и не воспроизводить ответ для других пользователей, потому что private/no-store запрещает общее кэширование",
+      "Пересылать его каждому посетителю с браузерной cookie",
+      "Срезать статус до 304",
+      "Кэшировать его публично только с ключом по URL"
+    ],
+    "correctIndex": 0,
+    "explanation": "Заголовки кэша private/no-store защищают персонализированные ответы loader от общих кэшей.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "authentication"
+    ]
+  },
+  {
+    "id": 359,
+    "type": "practical",
+    "question": "Дано: <Suspense fallback={<p>Loading…</p>}><Await resolve={loaderData.post}>{(post)=><h1>{post.title}</h1>}</Await></Suspense> до разрешения promise, что показывается?",
+    "options": [
+      "Абзац fallback, а затем заголовок, когда транслируемое значение придёт",
+      "h1 с неопределённым заголовком",
+      "Пустая страница до завершения всего документа",
+      "ErrorBoundary, потому что promises — это ошибки"
+    ],
+    "correctIndex": 0,
+    "explanation": "Await показывает дочерние элементы только после разрешения своего promise; Suspense между тем показывает fallback.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "loaders"
+    ]
+  },
+  {
+    "id": 360,
+    "type": "practical",
+    "question": "Дано fetcher: const f = useFetcher(); f.submit({title:\"Hi\"},{method:\"post\",action:\"/posts\"}); пока f.state===\"submitting\" и после того, как станет idle с возвращёнными данными {id:7}, что видит компонент?",
+    "options": [
+      "f.formData остаётся {id:7} после idle",
+      "f.data равен {id:7} во время submitting, а formData очищается только при размонтировании",
+      "Маршрутный useActionData автоматически получает {id:7}",
+      "Во время submitting в f.formData есть title Hi; после idle в f.data находится {id:7}"
+    ],
+    "correctIndex": 3,
+    "explanation": "fetcher.formData — это отправка в полёте, а fetcher.data содержит завершённый результат action.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "actions"
+    ]
+  },
+  {
+    "id": 361,
+    "type": "practical",
+    "question": "Дано <input type=\"hidden\" name=\"role\" value=\"admin\"/> в форме регистрации, которую отправляет обычный пользователь, что должен сделать безопасный action?",
+    "options": [
+      "Отклонять каждую форму со скрытыми полями ввода",
+      "Сохранять role в cookie сессии как доказательство",
+      "Игнорировать скрытую role при авторизации и назначать роль пользователя по умолчанию на сервере",
+      "Доверять role=admin, потому что скрытые поля устанавливает сервер"
+    ],
+    "correctIndex": 2,
+    "explanation": "Скрытые поля при отправке всё равно контролирует клиент, поэтому решения о привилегиях должны приниматься на сервере.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "authentication"
+    ]
+  },
+  {
+    "id": 362,
+    "type": "practical",
+    "question": "Дано элементы: items.map(item => { const pending = fetcher.formData?.get(\"id\") === item.id && fetcher.state!==\"idle\"; return <li className={pending?\"deleting\":\"\"}>}), во время delete POST для элемента 3 какая строка помечается?",
+    "options": [
+      "Каждая строка, потому что состояние fetcher — это глобальная стилизация страницы",
+      "Только строка, чей id совпадает с id формы в formData",
+      "Ни одна строка, потому что formData недоступен во время submitting",
+      "Всегда первая строка, независимо от id"
+    ],
+    "correctIndex": 1,
+    "explanation": "Сопоставление fetcher.formData с id элемента ограничивает оптимистичную стилизацию затронутой строкой.",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "fetchers"
+    ]
+  },
+  {
+    "id": 363,
+    "type": "practical",
+    "question": "Дано layout: <Outlet context={{ section: \"Billing\" }} /> и дочерний маршрут, читающий useOutletContext(), что получает дочерний маршрут?",
+    "options": [
+      "undefined, потому что контекст не может пересекать маршруты",
+      "Автоматически данные родительского loader",
+      "{ section: \"Billing\" } из ближайшего контекста Outlet предка",
+      "Вместо этого собственные данные loader дочернего маршрута"
+    ],
+    "correctIndex": 2,
+    "explanation": "Контекст Outlet передаёт значения времени рендера от layout вложенным дочерним маршрутам.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "nested-routes",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 364,
+    "type": "practical",
+    "question": "Дано маршрут только с clientLoader (без серверного loader) и HydrationFallback, при первом клиентском рендере до готовности отложенных клиентских данных что показывается?",
+    "options": [
+      "Компонент по умолчанию с неопределённым loaderData",
+      "ErrorBoundary, потому что loader отсутствует",
+      "UI HydrationFallback",
+      "Серверно отрендеренный компонент из файла clientLoader"
+    ],
+    "correctIndex": 2,
+    "explanation": "HydrationFallback закрывает промежуток до доступности данных clientLoader во время гидрации.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "loaders"
+    ]
+  },
+  {
+    "id": 365,
+    "type": "practical",
+    "question": "Дано: if (isRouteErrorResponse(error) && error.status===400) return <p>{error.data.field} is invalid</p>; для выброшенного data({field:\"email\"},{status:400}) вывод — что?",
+    "options": [
+      "\"email is invalid\"",
+      "Компонент маршрута с полезной нагрузкой ошибки как loaderData",
+      "Трассировка стека 500, потому что 400 не является error response",
+      "Перенаправление на action формы"
+    ],
+    "correctIndex": 0,
+    "explanation": "Boundaries могут ветвиться и по суженному статусу, и по выброшенной полезной нагрузке данных.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "typescript"
+    ]
+  },
+  {
+    "id": 366,
+    "type": "practical",
+    "question": "Дано headers({ loaderHeaders }) { const h = new Headers(loaderHeaders); h.set(\"X-Request-Id\", \"abc\"); return h; } на совпавшем маршруте, ответы документа получают что?",
+    "options": [
+      "Заголовки loader плюс X-Request-Id: abc",
+      "Только X-Request-Id, потому что конструкция Headers отбрасывает заголовки loader",
+      "Заголовок Set-Cookie автоматически",
+      "Метод запроса как заголовок"
+    ],
+    "correctIndex": 0,
+    "explanation": "Копирование loaderHeaders в новый объект Headers сохраняет их при добавлении новых записей.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "caching"
+    ]
+  },
+  {
+    "id": 367,
+    "type": "practical",
+    "question": "Дано: return redirect(\"/dashboard\", { headers: { \"Set-Cookie\": await commitSession(session, { maxAge: 60*60*24 }) } }) после входа, что браузер отправит дальше?",
+    "options": [
+      "Пароль, использованный при входе",
+      "Полный объект сессии как query param",
+      "Cookie сессии до её истечения через один день (если ещё валидна)",
+      "Никакой cookie, потому что ответы с перенаправлением не могут устанавливать cookies"
+    ],
+    "correctIndex": 2,
+    "explanation": "commitSession сериализует сессию в Set-Cookie с выбранным временем жизни в ответе с перенаправлением.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "authentication"
+    ]
+  },
+  {
+    "id": 368,
+    "type": "practical",
+    "question": "Дано createCookie(\"prefs\") и await prefs.parse(request.headers.get(\"Cookie\")), когда заголовок cookie содержит prefs=dark, что возвращается?",
+    "options": [
+      "\"dark\", распарсенное значение cookie",
+      "Новая cookie для установки",
+      "Вся строка заголовка Cookie",
+      "undefined, потому что parse работает только с ответами"
+    ],
+    "correctIndex": 0,
+    "explanation": "createCookie связывает serialize (ответ) с parse (запрос) для одной и той же именованной cookie.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 369,
+    "type": "practical",
+    "question": "Дано защищённый loader: const user = await getUser(request); if (!user) throw redirect(\"/login?next=/admin\"); для анонимного запроса /admin результат — что?",
+    "options": [
+      "Перенаправление на /login?next=/admin",
+      "Компонент администратора с неопределённым user",
+      "Страница ErrorBoundary со статусом 401 всегда",
+      "Кэшированный HTML администратора для следующего посетителя"
+    ],
+    "correctIndex": 0,
+    "explanation": "Защита в loader до возврата данных отправляет анонимных пользователей на логин.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "loaders"
+    ]
+  },
+  {
+    "id": 370,
+    "type": "practical",
+    "question": "Дано upload action: const file = fd.get(\"avatar\"); if (!(file instanceof File)) return data({error:\"Avatar required\"},{status:400}); когда файл не выбран, useActionData получает что?",
+    "options": [
+      "undefined, потому что валидация требует выброса",
+      "Запись File с именем avatar",
+      "Страница ErrorBoundary с 400, потому что возврат data() выбрасывает ошибку",
+      "{ error: \"Avatar required\" } как данные action с ответом 400"
+    ],
+    "correctIndex": 3,
+    "explanation": "Возврат data() (а не выброс) доставляет ошибки валидации в данные action формы.",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "actions"
+    ]
+  },
+  {
+    "id": 371,
+    "type": "practical",
+    "question": "Дано loader: const fast = await getFast(); return { fast, slow: getSlow() }; с <Await resolve={slow}> в Suspense, что содержит начальный транслируемый HTML?",
+    "options": [
+      "Только медленное содержимое, потому что быстрые данные отложены",
+      "Клиентское перенаправление для перезагрузки страницы",
+      "Ничего до разрешения getSlow(), потому что возврат поля-promise блокирует",
+      "Оболочку/быстрое содержимое с показом fallback медленного раздела"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ожидание только быстрых данных позволяет ответу отправиться рано, пока возвращённый медленный promise транслируется позже.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 372,
+    "type": "practical",
+    "question": "Дано: const data = useLoaderData<typeof loader>(); при loader, возвращающем { user: { id: 1, name: \"Ada\" } }, data.user.name типизируется как что?",
+    "options": [
+      "string, выведенный из типа возврата loader",
+      "number, потому что имена преобразуются",
+      "any без проверки ни при каких обстоятельствах",
+      "unknown, потому что useLoaderData стирает типы"
+    ],
+    "correctIndex": 0,
+    "explanation": "Generic typeof loader переносит форму возврата loader в компонент.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "loaders"
+    ]
+  },
+  {
+    "id": 373,
+    "type": "practical",
+    "question": "Дано action: return data({ errors: { title: \"Required\" } }, { status: 422 }); отправленный fetcher, что содержит fetcher.data?",
+    "options": [
+      "{ errors: { title: \"Required\" } } со статусом ответа 422",
+      "Рендер ErrorBoundary, потому что возвращённые данные 4xx выбрасывают",
+      "Данные loader текущей страницы без изменений как fetcher.data",
+      "undefined, потому что до fetchers доходят только данные 200"
+    ],
+    "correctIndex": 0,
+    "explanation": "Возвращённые (не выброшенные) полезные нагрузки action попадают в fetcher.data независимо от выбранного статуса.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "fetchers"
+    ]
+  },
+  {
+    "id": 374,
+    "type": "practical",
+    "question": "Дано const revalidator = useRevalidator(); revalidator.revalidate(); в idle, какие переходы происходят?",
+    "options": [
+      "state становится loading, пока совпавшие loaders повторно выполняются, затем idle со свежими данными",
+      "Текущий маршрут размонтируется и загружается новый документ",
+      "Повторно выполняется только корневой loader, никогда текущий маршрут",
+      "state становится submitting, потому что отправляется POST"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ручная ревалидация повторно запускает применимые loaders без навигации или мутации.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "fetchers"
+    ]
+  },
+  {
+    "id": 375,
+    "type": "practical",
+    "question": "Дано два компонента, каждый вызывает useFetcher({ key: \"cart\" }), и один отправляет, какое состояние видят оба?",
+    "options": [
+      "Обновляется только отправляющий компонент; другой выбрасывает ошибку",
+      "Ключ игнорируется, если Form его не использует",
+      "Одно общее состояние fetcher, включая fetcher.data после завершения",
+      "Два независимых состояния, потому что каждый вызов хука изолирован"
+    ],
+    "correctIndex": 2,
+    "explanation": "Одинаковые ключи fetcher намеренно разделяют один fetcher между компонентами.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 376,
+    "type": "practical",
+    "question": "Дано route(\"docs/*\", \"docs.tsx\") и URL /docs, splat-параметр \"*\" в loader — это что?",
+    "options": [
+      "undefined выбрасывается как ошибка маршрутизации",
+      "Пустая строка для несопоставленного остатка",
+      "\"docs\", потому что префикс захвачен",
+      "null, и маршрут даёт 404"
+    ],
+    "correctIndex": 1,
+    "explanation": "Splat может совпадать с нулём сегментов, давая пустой захват остатка.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "loaders"
+    ]
+  },
+  {
+    "id": 377,
+    "type": "practical",
+    "question": "Дано export function loader() { return redirect(\"/login\"); } (возвращён, а не выброшен), вызванный клиентской навигацией по Link, что происходит?",
+    "options": [
+      "Роутер следует ему как навигационному перенаправлению на /login",
+      "Перенаправление игнорируется, потому что возвраты работают только для документов",
+      "Компонент рендерит объект Response как loaderData",
+      "ErrorBoundary рендерит перенаправление"
+    ],
+    "correctIndex": 0,
+    "explanation": "Возвращённые из loaders перенаправления роутер учитывает и для документов, и для клиентских навигаций.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "navigation"
+    ]
+  },
+  {
+    "id": 378,
+    "type": "practical",
+    "question": "Дано NavLink to=\"/\" без пропа end при местоположении /invoices, активна ли ссылка?",
+    "options": [
+      "Да, потому что \"/\" префиксно совпадает с каждым путём, если end не ограничивает это",
+      "Только после перенаправления loader",
+      "Нет, потому что корневые ссылки никогда не активны в других местах",
+      "Только если включён prefetch"
+    ],
+    "correctIndex": 0,
+    "explanation": "Без end активное сопоставление NavLink основано на префиксе, поэтому корневая ссылка совпадает с вложенными путями.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "routing"
+    ]
+  },
+  {
+    "id": 379,
+    "type": "practical",
+    "question": "Дано вложенные маршруты родитель :teamId и дочерний :memberId с конфликтующим именем параметра :id на обоих, useParams() в дочернем маршруте возвращает для id что?",
+    "options": [
+      "Id родителя, потому что родители всегда выигрывают",
+      "Оба id, соединённые слэшем",
+      "undefined, потому что конфликты удаляют параметр",
+      "Выигрывает значение id дочернего (более глубокого) маршрута для объединённых params"
+    ],
+    "correctIndex": 3,
+    "explanation": "Params объединяются вниз по ветке, и на конфликтах более глубокие совпадения переопределяют более мелкие.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "nested-routes",
+      "routing"
+    ]
+  },
+  {
+    "id": 380,
+    "type": "practical",
+    "question": "Дано const navigate = useNavigate(); navigate(-1); в браузере с историей, что происходит?",
+    "options": [
+      "Документ перезагружается с сервера",
+      "Отправляется ближайшая форма",
+      "Происходит навигация назад на одну запись истории",
+      "Происходит навигация на индекс маршрута -1, что даёт 404"
+    ],
+    "correctIndex": 2,
+    "explanation": "Отрицательные дельты перемещаются по истории подобно кнопке назад браузера.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "forms"
+    ]
+  },
+  {
+    "id": 381,
+    "type": "practical",
+    "question": "Дано useRouteLoaderData(\"root\") в глубоком дочернем маршруте, где корневой loader вернул { shop: \"Books\" }, что возвращается?",
+    "options": [
+      "undefined, потому что адресовать можно только предков",
+      "{ shop: \"Books\" }, адресуемый по id корневого маршрута",
+      "Данные action корня",
+      "Собственные данные loader дочернего маршрута"
+    ],
+    "correctIndex": 1,
+    "explanation": "Данные loader маршрута можно читать по id маршрута от любого потомка (или самого маршрута).",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 382,
+    "type": "practical",
+    "question": "Дано action: const fd = await request.formData(); return { kind: typeof fd.get(\"note\") }; с текстовым полем note=hi, kind равен чему?",
+    "options": [
+      "\"object\" для всех записей FormData",
+      "\"string\"",
+      "\"File\", потому что каждое поле становится File",
+      "undefined, потому что typeof строк скрыт"
+    ],
+    "correctIndex": 1,
+    "explanation": "Текстовые поля в FormData являются строками; только файловые поля дают записи File.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 383,
+    "type": "practical",
+    "question": "Дано Route.ComponentProps в компоненте, деструктурирующем actionData, где action возвращает data({error:\"Bad\"},{status:400}), actionData.error типизируется из чего?",
+    "options": [
+      "Только из типа возврата loader",
+      "Из search params в window.location",
+      "Из выведенной формы возврата action маршрута",
+      "Из вручную объявленного глобального интерфейса"
+    ],
+    "correctIndex": 2,
+    "explanation": "ComponentProps связывает actionData с выведенным типом возврата action.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "actions"
+    ]
+  },
+  {
+    "id": 384,
+    "type": "practical",
+    "question": "Дано <Form method=\"post\" encType=\"multipart/form-data\"> с <input type=\"file\" name=\"photo\"> и отключённым JS, action получает фото как что?",
+    "options": [
+      "JSON-поле в query string",
+      "Строку base64, автоматически вставленную браузером",
+      "Запись File, читаемую после парсинга multipart-тела в action",
+      "Ничего, потому что загрузки требуют JavaScript"
+    ],
+    "correctIndex": 2,
+    "explanation": "Нативная multipart-отправка несёт файловые части, которые серверный action парсит без JS.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "file-uploads"
+    ]
+  },
+  {
+    "id": 385,
+    "type": "practical",
+    "question": "Дано: const f = useFetcher(); f.load(\"/api/stats\"); дважды подряд на одном fetcher, что происходит с первой загрузкой?",
+    "options": [
+      "Маршруты объединяют оба ответа в один объект",
+      "Второй вызов синхронно выбрасывает ошибку",
+      "Обе загрузки конкурируют, и более медленная всегда перезаписывает",
+      "Более поздняя загрузка замещает/отменяет предыдущее ожидающее состояние загрузки для этого fetcher"
+    ],
+    "correctIndex": 3,
+    "explanation": "Один fetcher отслеживает одну загрузку/отправку в полёте, поэтому новая загрузка заменяет ожидающую.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "loaders"
+    ]
+  },
+  {
+    "id": 386,
+    "type": "practical",
+    "question": "Дано blocker: const blocker = useBlocker(dirty); if (blocker.state===\"blocked\") render a confirm that calls blocker.proceed(), что делает proceed?",
+    "options": [
+      "Позволяет заблокированной навигации продолжиться",
+      "Автоматически отправляет форму",
+      "Сбрасывает маршрут к его данным loader",
+      "Выбрасывает Response с перенаправлением"
+    ],
+    "correctIndex": 0,
+    "explanation": "proceed() отпускает перехваченную навигацию; reset() отменил бы её.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "forms"
+    ]
+  },
+  {
+    "id": 387,
+    "type": "practical",
+    "question": "Дано поля формы, отправленные в DOM-порядке name, email, снова name, request.formData().entries() даёт какой порядок?",
+    "options": [
+      "Алфавитный порядок по имени поля",
+      "Обратный порядок полей ввода",
+      "Только уникальные имена, без дублей",
+      "Записи в порядке отправки/DOM: name, email, затем снова name"
+    ],
+    "correctIndex": 3,
+    "explanation": "FormData сохраняет порядок, в котором поля были добавлены/отправлены.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 388,
+    "type": "practical",
+    "question": "Дано корневой маршрут рендерит <Outlet/>, но опускает <Scripts/>, что ломается после SSR?",
+    "options": [
+      "Сессии нельзя читать в loaders",
+      "Meta-теги дублируются",
+      "Страница рендерит серверный HTML, но не гидратируется/не запускает клиентские бандлы фреймворка",
+      "Loaders перестают выполняться на сервере"
+    ],
+    "correctIndex": 2,
+    "explanation": "Scripts загружает клиентскую точку входа; без неё интерактивность и клиентская маршрутизация никогда не стартуют.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "deployment"
+    ]
+  },
+  {
+    "id": 389,
+    "type": "practical",
+    "question": "Дано meta() родителя возвращает [{title:\"Docs\"}], а дочерний возвращает [{title:\"Intro\"}], заголовок документа — что?",
+    "options": [
+      "\"Intro\" от более глубокого совпавшего маршрута",
+      "Никакого заголовка, потому что дублирующиеся title отменяются",
+      "Оба заголовка, соединённые пайпом по умолчанию",
+      "\"Docs\", потому что родители всегда выигрывают при объединении meta"
+    ],
+    "correctIndex": 0,
+    "explanation": "Более глубокие записи meta переопределяют записи предков для одного и того же дескриптора, например title.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 390,
+    "type": "practical",
+    "question": "Дано экспорт headers возвращает { \"Cache-Control\": \"no-store\" } на аутентифицированном маршруте дашборда, ответ браузера/прокси обрабатывается как?",
+    "options": [
+      "Лишается заголовков Set-Cookie",
+      "Автоматически преобразуется в 304",
+      "Публично кэшируется для всех по URL",
+      "Не сохраняется кэшами, уважающими no-store, поэтому персонализированные данные перезапрашиваются/ревалидируются по правилам"
+    ],
+    "correctIndex": 3,
+    "explanation": "no-store запрещает сохранять ответ, защищая персонализированное содержимое.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "authentication"
+    ]
+  },
+  {
+    "id": 391,
+    "type": "practical",
+    "question": "Дано два отложенных поля, ожидаемых отдельными границами <Await> внутри отдельных fallback <Suspense>, медленное второе поле задерживает что?",
+    "options": [
+      "Весь документ до загрузки JS клиентом",
+      "Только fallback собственной границы; первый раздел может показаться раньше",
+      "Оба раздела, потому что один promise loader блокирует всё",
+      "Результат экспорта headers"
+    ],
+    "correctIndex": 1,
+    "explanation": "Отдельные границы Suspense/Await транслируются независимо.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "loaders"
+    ]
+  },
+  {
+    "id": 392,
+    "type": "practical",
+    "question": "Дано cookie, созданная с serialize(\"dark\", { httpOnly: true }) для UI-предпочтения, которое клиентский JS должен читать, в чём проблема?",
+    "options": [
+      "httpOnly cookies нельзя отправлять браузером",
+      "Cookie истекает немедленно",
+      "httpOnly cookies невидимы для document.cookie, поэтому клиентский JS не может прочитать значение предпочтения",
+      "Значение шифруется и нечитаемо для parse()"
+    ],
+    "correctIndex": 2,
+    "explanation": "httpOnly — это атрибут безопасности для секретов; читаемым предпочтениям его устанавливать не следует.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 393,
+    "type": "practical",
+    "question": "Дано login action, проверяющий пароль, затем устанавливающий userId и возвращающий redirect(\"/dashboard\"), dashboard loader опознаёт пользователя по чему?",
+    "options": [
+      "Cookie сессии, отправленной с запросом дашборда и прочитанной через getSession",
+      "Полю пароля, закэшированному браузером",
+      "Query param, добавленному хелпером redirect",
+      "localStorage, записанному action"
+    ],
+    "correctIndex": 0,
+    "explanation": "Зафиксированная cookie сессии несёт личность в последующие запросы loader.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "sessions"
+    ]
+  },
+  {
+    "id": 394,
+    "type": "practical",
+    "question": "Дано <input type=\"file\" accept=\"image/png\"> и загрузка через curl shell-скрипта, переименованного в photo.png, в action; безопасный action полагается на что?",
+    "options": [
+      "Блокирование curl-загрузок браузером",
+      "Применение атрибута accept сервером",
+      "Расширение имени файла как доказательство содержимого",
+      "Серверную валидацию размера/типа/содержимого, потому что accept — только подсказка для выбора файла"
+    ],
+    "correctIndex": 3,
+    "explanation": "Клиентские подсказки можно обойти; загрузки должны валидироваться и обрабатываться безопасно на сервере.",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "authentication"
+    ]
+  },
+  {
+    "id": 395,
+    "type": "practical",
+    "question": "Дано loader публичного sitemap, возвращающий new Response(xml, { headers: { \"Content-Type\": \"application/xml\", \"Cache-Control\": \"public, max-age=3600\" } }), как CDN может обращаться с повторными запросами?",
+    "options": [
+      "Преобразует XML в JSON для посетителей",
+      "Может отдавать закэшированный sitemap до часа без обращения к origin",
+      "Должен обращаться к origin при каждом запросе, потому что XML нельзя кэшировать",
+      "Устанавливает cookie сессии в ответе"
+    ],
+    "correctIndex": 1,
+    "explanation": "Публичные заголовки кэша у ответа ресурса разрешают общее кэширование на заданное время жизни.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 396,
+    "type": "practical",
+    "question": "Дано обработка в стиле <Await resolve={data.item} errorElement={<p>Failed</p>}> где promise отклоняется и существует окружающий ErrorBoundary, что рендерится?",
+    "options": [
+      "Перенаправление на URL loader",
+      "Элемент с неопределёнными полями",
+      "Fallback навсегда, потому что отклонение трактуется как pending",
+      "Boundary/error UI для этого раздела вместо содержимого элемента"
+    ],
+    "correctIndex": 3,
+    "explanation": "Отклонённый отложенный promise всплывает как ошибка в своей границе вместо разрешённого содержимого.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "error-boundaries"
+    ]
+  },
+  {
+    "id": 397,
+    "type": "practical",
+    "question": "Дано entry-код для fetch-платформы: export default { fetch(request, env) { return handler(request, { env }); } } адаптированный из сборки фреймворка, loaders получают доступ к env как?",
+    "options": [
+      "Через window.env в браузере",
+      "Через контекст, переданный обработчику запросов серверной точкой входа",
+      "Через значение cookie сессии",
+      "Через meta-тег, отрендеренный корнем"
+    ],
+    "correctIndex": 1,
+    "explanation": "Привязки платформы передаются как серверный контекст и не попадают в клиентский HTML.",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "loaders"
+    ]
+  },
+  {
+    "id": 398,
+    "type": "practical",
+    "question": "Дано loaderData с типом { user: { name: string } | null } и код loaderData.user.name без защиты для гостя (user null), результат во время выполнения — что?",
+    "options": [
+      "TypeScript автоматически вставляет проверку null во время выполнения",
+      "Loader повторно выполняется до ненулевого user",
+      "Имя безопасно рендерится как пустой текст",
+      "TypeError при рендере, перехватываемый ближайшим ErrorBoundary"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nullable выведенные типы требуют сужения/защиты; сами типы не меняют значения во время выполнения.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "error-boundaries"
+    ]
+  },
+  {
+    "id": 399,
+    "type": "practical",
+    "question": "Дано код action: const fd = await request.formData(); const tags = fd.getAll(\"tag\"); с отправленными tag=a&tag=b, tags — это что?",
+    "options": [
+      "\"a,b\" как одна строка",
+      "[\"a\", \"b\"] в порядке отправки",
+      "\"b\" только, потому что поздние значения перезаписывают в getAll",
+      "Список File для текстовых полей"
+    ],
+    "correctIndex": 1,
+    "explanation": "getAll собирает каждую запись для повторяющегося имени поля.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 400,
+    "type": "practical",
+    "question": "Дано shouldRevalidate({ actionResult }) { return actionResult !== undefined; } после того, как fetcher POST вернул данные другому маршруту, loaders текущей страницы делают что?",
+    "options": [
+      "Они никогда не ревалидируются после POST fetcher",
+      "Они перенаправляются на URL action fetcher",
+      "Они ревалидируются, потому что для решения о ревалидации присутствует результат action",
+      "Ререндерится только компонент целевого маршрута fetcher"
+    ],
+    "correctIndex": 2,
+    "explanation": "Результаты action запускают проверку shouldRevalidate для затронутых loaders.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "fetchers"
+    ]
+  },
+  {
+    "id": 401,
+    "type": "theoretical",
+    "question": "В React Router v7 чем различаются declarative, data и framework modes?",
+    "options": [
+      "Framework mode только для CSS, data mode только для баз данных",
+      "Declarative mode требует серверной точки входа для каждого маршрута",
+      "Declarative mode — это только роутер, data mode добавляет loaders/actions с экземпляром роутера, а framework mode добавляет конфигурацию маршрутов, SSR и соглашения файлов/точек входа",
+      "Это три названия одной и той же SPA-настройки"
+    ],
+    "correctIndex": 2,
+    "explanation": "Режимы наслаивают возможности: примитивы маршрутизации, затем API данных, затем полные соглашения фреймворка и конвейер SSR.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 402,
+    "type": "theoretical",
+    "question": "Что происходит с соседними страницами, когда дочерний маршрут выбрасывает ошибку и дочернего ErrorBoundary нет?",
+    "options": [
+      "Всё приложение перенаправляется на корневой маршрут",
+      "Соседние страницы пререндерятся без дочернего маршрута",
+      "Только текст дочернего маршрута становится пустым, а соседние маршруты продолжают рендерить ошибки",
+      "Ошибка всплывает до ближайшего ErrorBoundary предка, заменяя рендеринг этого поддерева"
+    ],
+    "correctIndex": 3,
+    "explanation": "Распространение до границы заменяет поддерево ближайшей границы, которая может находиться в родительском layout.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 403,
+    "type": "theoretical",
+    "question": "За что отвечает client entry в framework mode?",
+    "options": [
+      "Хранить пароли в cookies",
+      "Определять loader каждого маршрута",
+      "Отдавать статические ассеты с диска",
+      "Загружать гидрацию серверно отрендеренного приложения или запускать SPA с клиентским runtime фреймворка"
+    ],
+    "correctIndex": 3,
+    "explanation": "entry.client создаёт клиентский роутер/гидрацию поверх отрендеренного документа.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "deployment"
+    ]
+  },
+  {
+    "id": 404,
+    "type": "theoretical",
+    "question": "Как взаимодействуют preventScrollReset на Link и ScrollRestoration?",
+    "options": [
+      "Оба всегда заставляют прокручивать наверх",
+      "ScrollRestoration применяется только к внешним URL",
+      "preventScrollReset просит конкретную навигацию не сбрасывать прокрутку, а ScrollRestoration в остальном управляет восстановлением/сбросом позиций",
+      "preventScrollReset отключает навигацию Link"
+    ],
+    "correctIndex": 2,
+    "explanation": "Опции для отдельной навигации могут отказаться от поведения прокрутки по умолчанию, управляемого в корне.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 405,
+    "type": "theoretical",
+    "question": "Почему клиентская навигация может повторно использовать данные loader маршрута вместо перезапроса каждый раз?",
+    "options": [
+      "Кэш браузера автоматически хранит JSON loader",
+      "Клиентские навигации пропускают loaders для всех маршрутов",
+      "Кэш loaders роутера и shouldRevalidate решают свежесть, поэтому неизменённые совпавшие loaders не обязаны повторно выполняться при каждом переходе",
+      "Loaders мемоизируются навсегда после первой загрузки"
+    ],
+    "correctIndex": 2,
+    "explanation": "Правила ревалидации балансируют свежесть и стоимость перезапроса во время клиентских переходов.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 406,
+    "type": "theoretical",
+    "question": "На какую защиту same-origin полагается фреймворк для улучшенных POST Form?",
+    "options": [
+      "Он проверяет характеристики origin/host отправки для мутаций, обрабатываемых роутером, дополняя cookies SameSite против кросс-сайтовых POST",
+      "Он требует CAPTCHA в каждой форме",
+      "Он доверяет только скрытым полям, похожим на CSRF",
+      "Он отключает POST из fetchers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Проверки same-origin на запросах мутаций снижают риск кросс-сайтовой подделки наряду с атрибутами cookie.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 407,
+    "type": "theoretical",
+    "question": "Какой шаблон запросов single fetch использует для клиентских данных loader?",
+    "options": [
+      "Запросы данных для совпавших маршрутов объединяются (обычно через конечные точки .data) вместо одного запроса на маршрут",
+      "Сообщения WebSocket для каждого loader",
+      "Один запрос документа на сегмент маршрута",
+      "Статические JSON-файлы, сгенерированные для каждого URL"
+    ],
+    "correctIndex": 0,
+    "explanation": "Группирование данных совпавших loaders сокращает походы за данными при клиентских навигациях.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "loaders"
+    ]
+  },
+  {
+    "id": 408,
+    "type": "theoretical",
+    "question": "Что происходит с улучшенной отправкой framework Form, если JS включён, но action роутера отсутствует?",
+    "options": [
+      "Вместо этого ресурс создаёт loader",
+      "Форма преобразуется в GET-поиск",
+      "Отправка доходит до маршрутизации без совпавшего action и всплывает как ошибка/сбой в стиле 405, а не молча создавая данные",
+      "Браузер придумывает action по умолчанию"
+    ],
+    "correctIndex": 2,
+    "explanation": "Для целевых POST должны существовать actions; loaders обрабатывают чтения, а не мутации.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 409,
+    "type": "theoretical",
+    "question": "Чем fetcher.load отличается от клика по префетченному Link на тот же GET-маршрут?",
+    "options": [
+      "Они идентичны, включая навигацию",
+      "Prefetch по Link никогда не вызывает loaders",
+      "fetcher.load всегда запускает целевой action",
+      "fetcher.load запрашивает данные loader этого маршрута в fetcher.data без навигации, а переход по Link заменяет страницу и запускает совпавшие loaders"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fetchers отделяют загрузку данных от состояния навигации и замены страницы.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "loaders"
+    ]
+  },
+  {
+    "id": 410,
+    "type": "theoretical",
+    "question": "Что происходит с optimistic UI, когда action возвращает ошибки валидации как данные вместо выброса?",
+    "options": [
+      "Отправка завершается данными action, оптимистичные ожидающие значения очищаются, и подтверждённые данные loader снова ведут UI",
+      "Страница попадает в ErrorBoundary для возвратов data с 400",
+      "Оптимистичные значения сохраняются, пока пользователь вручную их не очистит",
+      "Loaders пропускаются, потому что валидация не пройдена"
+    ],
+    "correctIndex": 0,
+    "explanation": "Возврат ошибок — это обычный результат action, поэтому ожидающее оптимистичное состояние разрешается серверными данными.",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "actions"
+    ]
+  },
+  {
+    "id": 411,
+    "type": "theoretical",
+    "question": "Почему корневой ErrorBoundary должен рендерить Meta/Links/Scripts, когда заменяет корневой layout?",
+    "options": [
+      "Чтобы скрыть статус ошибки от пользователей",
+      "Чтобы повторно запустить падающий loader",
+      "Чтобы устанавливать cookie сессии на страницах ошибок",
+      "Чтобы документы ошибок оставались валидными HTML-страницами со стилями, тегами head и скриптами гидрации, где уместно"
+    ],
+    "correctIndex": 3,
+    "explanation": "Корневая граница — это оболочка документа для ошибок своего поддерева и должна выдавать полную страницу.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 412,
+    "type": "theoretical",
+    "question": "Какие записи дескрипторов meta() может возвращать для структурированных данных помимо простых тегов?",
+    "options": [
+      "Коды статуса HTTP",
+      "Записи, описывающие элементы link и script, а также meta-теги для head документа",
+      "Определения столбцов базы данных",
+      "Только строки og:title"
+    ],
+    "correctIndex": 1,
+    "explanation": "Дескрипторы Meta сопоставляются элементам head, которые фреймворк рендерит через компонент Meta.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 413,
+    "type": "theoretical",
+    "question": "Почему подписанные, но незашифрованные данные cookie-сессии вызывают беспокойство о приватности?",
+    "options": [
+      "Любой, у кого есть cookie, может прочитать её содержимое, хотя не может подделать валидные подписанные данные без секрета",
+      "Любой может подделать их без секрета",
+      "Подпись шифрует их публичным ключом",
+      "Cookies по умолчанию отправляются каждому сайту"
+    ],
+    "correctIndex": 0,
+    "explanation": "Подпись целостности не является конфиденциальностью; секреты и персональные данные принадлежат серверу.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 414,
+    "type": "theoretical",
+    "question": "Какие атрибуты cookie наиболее прямо усиливают cookie сессии?",
+    "options": [
+      "Опускание имени cookie",
+      "Установка Domain в публичный суффикс",
+      "Большое значение cookie",
+      "HttpOnly, Secure (по HTTPS), SameSite и подходящий ограниченный Path, плюс срок действия"
+    ],
+    "correctIndex": 3,
+    "explanation": "Эти атрибуты ограничивают доступ скриптов, подверженность транспорту, кросс-сайтовую отправку и область действия.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 415,
+    "type": "theoretical",
+    "question": "Почему проверка пароля использует медленное сравнение с солью и хэшом, а не хранение/сравнение в открытом виде?",
+    "options": [
+      "Адаптивные хэши с солью сопротивляются офлайн-подбору при утечке базы данных и не раскрывают повторно используемые пароли",
+      "Сравнение в открытом виде быстрее, поэтому предпочтительнее",
+      "Хэширование полностью убирает необходимость в ограничении частоты логина",
+      "Соли хранятся как cookie сессии"
+    ],
+    "correctIndex": 0,
+    "explanation": "Authentication хранит верификаторы, а не пароли, и сравнивает их библиотекой хэширования.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "sessions"
+    ]
+  },
+  {
+    "id": 416,
+    "type": "theoretical",
+    "question": "В чём преимущество потоковой передачи обработчика multipart-загрузки в объектное хранилище вместо буферизации в памяти?",
+    "options": [
+      "Загрузки в память всегда отклоняются браузерами",
+      "Объектное хранилище убирает необходимость в проверках авторизации",
+      "Streaming автоматически шифрует файл",
+      "Большие файлы не нужно полностью держать в серверной памяти, и они могут сохраняться по мере поступления с ограничением размера во время streaming"
+    ],
+    "correctIndex": 3,
+    "explanation": "Обработчики загрузок могут направлять части в хранилище, соблюдая ограничения, что подходит для больших файлов.",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "deployment"
+    ]
+  },
+  {
+    "id": 417,
+    "type": "theoretical",
+    "question": "Чем HTTP-кэширование данных loader отличается от свежести loaders в памяти роутера?",
+    "options": [
+      "Это один и тот же кэш под двумя названиями",
+      "HTTP Cache-Control управляет браузерами/общими кэшами, хранящими ответы, а свежесть роутера управляет тем, перезапускают ли клиентские навигации loaders",
+      "Свежесть роутера автоматически устанавливает заголовки CDN",
+      "HTTP-кэширование перезапускает loaders при каждом попадании"
+    ],
+    "correctIndex": 1,
+    "explanation": "Оба слоя влияют на устаревание, но работают с разными хранилищами и триггерами.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 418,
+    "type": "theoretical",
+    "question": "Какой порядок отправки даёт streaming SSR для отложенного раздела?",
+    "options": [
+      "Streaming отправляет отдельные документы для каждого раздела",
+      "Оболочка и разрешённые разделы отправляются первыми, а затем поздние куски заменяют fallback Suspense по мере разрешения promises",
+      "Все разделы отправляются вместе только в конце",
+      "Отложенные разделы отправляются до head документа"
+    ],
+    "correctIndex": 1,
+    "explanation": "Streaming SSR в React сначала выдаёт fallbacks и правит их по мере поступления отложенных данных.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "loaders"
+    ]
+  },
+  {
+    "id": 419,
+    "type": "theoretical",
+    "question": "Как fetch-платформенный адаптер обычно получает привязки окружения в framework mode?",
+    "options": [
+      "entry.server передаёт env/context платформы в createRequestHandler, который предоставляет его loaders/actions как context",
+      "Привязки читаются loaders из localStorage",
+      "Значения env рендерятся в meta-теги",
+      "Файлы .env собираются в клиентский JS"
+    ],
+    "correctIndex": 0,
+    "explanation": "Значения, предоставленные хостом, проходят через серверный контекст, удерживая секреты вне клиента.",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "loaders"
+    ]
+  },
+  {
+    "id": 420,
+    "type": "theoretical",
+    "question": "Что вывод перегрузки data() даёт TypeScript в loader?",
+    "options": [
+      "Валидацию во время выполнения, что статус соответствует полезной нагрузке",
+      "Тип возвращённой полезной нагрузки выводится для loaderData, а опции status/headers остаются отдельными от полезной нагрузки",
+      "Стирание типа полезной нагрузки до unknown",
+      "Автоматическое преобразование полезной нагрузки в тип тела Response"
+    ],
+    "correctIndex": 1,
+    "explanation": "data() сохраняет вывод полезной нагрузки для потребителей, неся опции ответа.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "loaders"
+    ]
+  },
+  {
+    "id": 421,
+    "type": "theoretical",
+    "question": "Что различает useNavigation().state во время переходов?",
+    "options": [
+      "idle в покое, loading, пока выполняются loaders для навигации, и submitting, пока идёт отправка формы/action",
+      "Только то, завершил ли документ загрузку",
+      "Включено ли восстановление прокрутки",
+      "Есть ли на странице какой-нибудь fetcher"
+    ],
+    "correctIndex": 0,
+    "explanation": "Фазы навигации и отправки формы по-разному ведут ожидающий UI.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 422,
+    "type": "theoretical",
+    "question": "Почему layout-маршруту нужен стабильный id для useRouteLoaderData от дочерних маршрутов?",
+    "options": [
+      "Id полностью заменяют params URL",
+      "Id маршрутов адресуют данные loader в хранилище роутера, поэтому дочерние маршруты должны ссылаться на фактический id layout",
+      "Id генерируются из display name компонентов во время выполнения",
+      "Стабильные id позволяют loaders пропускать ревалидацию"
+    ],
+    "correctIndex": 1,
+    "explanation": "Адресация по id избегает неоднозначности, когда у нескольких предков есть loaders.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "nested-routes",
+      "loaders"
+    ]
+  },
+  {
+    "id": 423,
+    "type": "theoretical",
+    "question": "Какие данные loader выигрывают на клиенте, когда для маршрута существуют и серверный loader, и clientLoader?",
+    "options": [
+      "Браузер выбирает то, что завершится последним",
+      "clientLoader всегда заменяет серверные данные до SSR",
+      "Правила фреймворка используют серверные данные loader для SSR/гидрации, если только clientLoader.hydrate не решит загрузить/заменить их на клиенте",
+      "Оба автоматически объединяются по полям"
+    ],
+    "correctIndex": 2,
+    "explanation": "clientLoader.hydrate — это явный opt-in на клиентскую загрузку во время гидрации.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "loaders"
+    ]
+  },
+  {
+    "id": 424,
+    "type": "theoretical",
+    "question": "Может ли clientLoader выбрасывать перенаправление, которому следует роутер?",
+    "options": [
+      "Да, клиентские ошибки loader и перенаправления участвуют в той же обработке маршрутизации/ошибок, что и другие навигации",
+      "Их нужно перехватывать в window.onerror",
+      "Нет, перенаправления работают только от серверных loaders",
+      "Перенаправления от clientLoader рендерятся как компоненты"
+    ],
+    "correctIndex": 0,
+    "explanation": "Клиентские loaders выполняются внутри роутера, поэтому выброшенные перенаправления — это сигналы навигации.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "navigation"
+    ]
+  },
+  {
+    "id": 425,
+    "type": "theoretical",
+    "question": "Что action, возвращающий полный Response (не data() или redirect()), доставляет fetcher?",
+    "options": [
+      "Fetcher получает распарсенные/данные тела ответа согласно обработке фреймворка, а POST документа следуют семантике ответа",
+      "Полные Responses может получать только ErrorBoundary",
+      "Fetchers игнорируют все возвраты не data()",
+      "Полные Responses становятся cookie сессии"
+    ],
+    "correctIndex": 0,
+    "explanation": "Actions могут возвращать Responses напрямую; fetchers выводят их данные в fetcher.data.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "fetchers"
+    ]
+  },
+  {
+    "id": 426,
+    "type": "theoretical",
+    "question": "Какие аргументы помогают shouldRevalidate избежать перезапроса loader для нерелевантного изменения поиска?",
+    "options": [
+      "Объект props компонента",
+      "Содержимое cookie сессии",
+      "currentUrl/nextUrl и информация о форме позволяют вернуть false, когда изменение не влияет на входы этого loader",
+      "Записи производительности браузера"
+    ],
+    "correctIndex": 2,
+    "explanation": "Контекст об URL и отправках поддерживает выборочную ревалидацию.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "loaders"
+    ]
+  },
+  {
+    "id": 427,
+    "type": "theoretical",
+    "question": "Как следует предпочитать неуправляемые поля ввода в framework-формах без библиотеки состояния?",
+    "options": [
+      "Синхронизировать каждое нажатие клавиши в cookie",
+      "Никогда не давать полям ввода атрибуты name",
+      "Требовать управляемые поля ввода для всех полей",
+      "Позволить DOM держать значения и читать их из FormData в action, при необходимости перерендеривая значения по умолчанию из данных loader/action"
+    ],
+    "correctIndex": 3,
+    "explanation": "Нативное состояние формы плюс парсинг серверным action — это базовая линия progressive enhancement.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 428,
+    "type": "theoretical",
+    "question": "Что такое fetcher.data до завершения какой-либо загрузки или отправки?",
+    "options": [
+      "Пустой объект {}, гарантированный фреймворком",
+      "Данные loader текущей страницы по умолчанию",
+      "undefined, пока fetcher успешно не получит данные",
+      "Объект отправленной FormData"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fetch заполняют fetcher.data только после завершения ответа.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 429,
+    "type": "theoretical",
+    "question": "Как оптимистичный список может показать настоящий серверный id ожидающего элемента после успеха?",
+    "options": [
+      "Ревалидированные данные loader заменяют временный элемент, поэтому ключи/id рендера должны браться из подтверждённых данных после завершения",
+      "Оптимистичные элементы навсегда сохраняют временные id",
+      "Временный id переписывается в cookie",
+      "Сервер принимает временный id как свой первичный ключ"
+    ],
+    "correctIndex": 0,
+    "explanation": "Подтверждение заменяет предварительные идентификаторы сохранёнными из данных loader.",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 430,
+    "type": "theoretical",
+    "question": "Что рендерится для отложенного раздела, пока его promise ожидается во время streaming SSR?",
+    "options": [
+      "ErrorBoundary, потому что pending — это ошибка",
+      "Пустой документ до гидрации",
+      "Снова вся страница родительского loader",
+      "Его fallback Suspense в транслируемом HTML с заменой при приходе куска promise"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fallbacks — это заглушки для ожидающего транслируемого содержимого.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "streaming"
+    ]
+  },
+  {
+    "id": 431,
+    "type": "theoretical",
+    "question": "Когда листовой маршрут не возвращает meta с title, а его родитель возвращает, какой title выигрывает?",
+    "options": [
+      "Корневой title всегда переопределяет всех остальных",
+      "Title автоматически объединяются",
+      "Title родителя остаётся эффективным, потому что meta объединяется вниз по ветке, а лист не добавляет переопределения",
+      "Никакой элемент title не выдаётся"
+    ],
+    "correctIndex": 2,
+    "explanation": "Объединение заполняет отсутствующие дескрипторы листа из предков.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 432,
+    "type": "theoretical",
+    "question": "Почему результат destroySession нужно отправлять браузеру, а не просто вызывать на сервере?",
+    "options": [
+      "Заголовок Set-Cookie с истёкшей/очищенной сессией должен дойти до браузера, чтобы удалить/заменить сохранённую cookie сессии",
+      "Сервер может отозвать cookie, которую больше никогда не отправляет",
+      "Вызов удаляет cookie из хранилища браузера удалённо",
+      "destroySession автоматически перенаправляет"
+    ],
+    "correctIndex": 0,
+    "explanation": "Удаление cookie происходит, когда браузер получает истёкший заголовок Set-Cookie в ответе.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 433,
+    "type": "theoretical",
+    "question": "Как в createCookie сочетаются parse и serialize?",
+    "options": [
+      "serialize создаёт значение Set-Cookie для ответов, а parse читает значение обратно из заголовков Cookie запросов",
+      "Оба работают только в клиентских компонентах",
+      "parse автоматически устанавливает expires",
+      "serialize читает запросы, а parse пишет ответы"
+    ],
+    "correctIndex": 0,
+    "explanation": "Пара поддерживает круговой обмен именованной cookie между серверными запросами и ответами.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 434,
+    "type": "theoretical",
+    "question": "Почему после входа следует выдавать новый id сессии вместо повторного использования анонимного?",
+    "options": [
+      "Новые id делают пароли короче",
+      "Старые id не могут нести значения userId",
+      "Браузеры требуют новую cookie после перенаправления",
+      "Свежий аутентифицированный id предотвращает fixation и ограничивает ценность любой cookie до входа, посаженной атакующим"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ротация идентификатора сессии при смене привилегий — стандартная гигиена сессий.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "cookies"
+    ]
+  },
+  {
+    "id": 435,
+    "type": "theoretical",
+    "question": "Почему нужно проверять magic bytes или определённое по содержимому в дополнение к объявленному типу загрузки?",
+    "options": [
+      "Объявленные типы и расширения контролирует атакующий, поэтому проверка содержимого помогает отклонять несоответствующие или опасные файлы",
+      "Расширения меняют содержимое файлов",
+      "Браузеры всегда врут о типах содержимого",
+      "Magic bytes автоматически устанавливают Cache-Control"
+    ],
+    "correctIndex": 0,
+    "explanation": "Серверная валидация не должна доверять одним только клиентским метаданным.",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "authentication"
+    ]
+  },
+  {
+    "id": 436,
+    "type": "theoretical",
+    "question": "Что ETag/условные запросы добавляют к кэшируемому ответу loader?",
+    "options": [
+      "Они полностью заменяют Cache-Control",
+      "Они шифруют полезную нагрузку loader",
+      "Они заставляют loaders повторно выполняться при каждом запросе",
+      "Клиенты или кэши могут ревалидироваться с If-None-Match и получать 304, когда представление неизменно"
+    ],
+    "correctIndex": 3,
+    "explanation": "Валидаторы позволяют кэшам дёшево освежать записи без полных полезных нагрузок.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "loaders"
+    ]
+  },
+  {
+    "id": 437,
+    "type": "theoretical",
+    "question": "Чем отклонённый отложенный promise внутри <Await> проявляется по сравнению с выбросом loader?",
+    "options": [
+      "Отложенные отклонения молча проглатываются",
+      "До boundaries могут доходить только выбросы loader",
+      "Оба рендерит ближайший ErrorBoundary этого поддерева после завершения отклонения",
+      "Отклонения становятся перенаправлениями на тот же маршрут"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ошибки streaming по-прежнему участвуют в обработке boundaries.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "error-boundaries"
+    ]
+  },
+  {
+    "id": 438,
+    "type": "theoretical",
+    "question": "Что даёт пререндеринг деплою фреймворка для подходящих маршрутов?",
+    "options": [
+      "Каждый loader затем выполняется только при сборке",
+      "Пререндеренные страницы не могут гидратироваться",
+      "Пререндеринг убирает необходимость в адаптерах",
+      "Собранный HTML для известных путей можно раздавать статично/быстро, а маршруты с данными по-прежнему обрабатываются динамически, как сконфигурировано"
+    ],
+    "correctIndex": 3,
+    "explanation": "Пререндеренные оболочки/страницы обменивают рендеринг во время выполнения на предсобранный вывод, где уместно.",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "routing"
+    ]
+  },
+  {
+    "id": 439,
+    "type": "theoretical",
+    "question": "Почему href() предпочтительнее URL из шаблонных строк для внутренних ссылок?",
+    "options": [
+      "Шаблонные строки всегда ломают якоря",
+      "href() устанавливает cookie сессии",
+      "Типизированные хелперы маршрутов проверяют имена маршрутов/params по конфигурации и согласованно кодируют params",
+      "href() запрашивает данные перед навигацией"
+    ],
+    "correctIndex": 2,
+    "explanation": "Хелперы с учётом маршрутов уменьшают опечатки и несоответствующие params в ссылках.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "navigation"
+    ]
+  },
+  {
+    "id": 440,
+    "type": "theoretical",
+    "question": "Какой код должен оставаться вне компонента маршрута, импортируемого клиентскими бандлами?",
+    "options": [
+      "Обычные utility-функции без серверных зависимостей",
+      "Импорты только типов",
+      "Модули только для сервера, например клиенты базы данных и секреты, которым место в loaders/actions/entry server code",
+      "JSX-элементы"
+    ],
+    "correctIndex": 2,
+    "explanation": "Всё, достижимое из графа клиентских компонентов, может быть собрано для браузера.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "loaders"
+    ]
+  },
+  {
+    "id": 441,
+    "type": "theoretical",
+    "question": "Как серверные переменные окружения остаются секретными в framework mode?",
+    "options": [
+      "Meta-теги несут их к гидрации",
+      "Loaders выполняются в браузере с вырезанным env",
+      "Они читаются в серверных entry/loaders/actions, а клиентские бандлы получают только явно сериализованные публичные значения",
+      "Они скрываются переименованием в клиентском раскрытии конфигурации Vite"
+    ],
+    "correctIndex": 2,
+    "explanation": "Граница — это контекст серверного выполнения; клиентский код не должен импортировать модули с секретами.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "deployment"
+    ]
+  },
+  {
+    "id": 442,
+    "type": "theoretical",
+    "question": "Как можно уменьшить дублирующие повторы мутаций помимо отключения кнопки отправки?",
+    "options": [
+      "Серверные actions должны быть идемпотентными или защищёнными уникальностью, потому что отключённые кнопки не останавливают повторы, двойные клики во вкладках или вредоносные повторные отправки",
+      "Loaders автоматически дедуплицируют POST fetch",
+      "Отключение кнопки гарантирует ровно один POST навсегда",
+      "Cookies предотвращают дублирующие отправки"
+    ],
+    "correctIndex": 0,
+    "explanation": "Отключение на клиенте — это полировка UX; корректность требует серверных проверок идемпотентности/уникальности.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 443,
+    "type": "theoretical",
+    "question": "Запускает ли GET-загрузка fetcher обычно ревалидацию loader текущей страницы?",
+    "options": [
+      "Только fetcher.load на текущий маршрут осуществляет навигацию",
+      "Каждый fetcher.load ревалидирует все совпавшие loaders",
+      "Нет, загрузка данных в fetcher.data сама по себе не ревалидирует loaders текущей страницы; ревалидацию ведут мутации (результаты action)",
+      "Загрузки всегда очищают actionData"
+    ],
+    "correctIndex": 2,
+    "explanation": "fetcher.load — это чтение в изолированное состояние fetcher, в отличие от завершения POST action.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 444,
+    "type": "theoretical",
+    "question": "Какая стратегия ключей подходит оптимистичным элементам до присвоения сервером id?",
+    "options": [
+      "Использовать индекс массива навсегда как id",
+      "Использовать отправленный текст title как единственный ключ",
+      "Попросить серверный action принять URL hash",
+      "Использовать стабильный временный клиентский id (например, случайный UUID) для ожидающей строки, затем заменить на серверный id после ревалидации"
+    ],
+    "correctIndex": 3,
+    "explanation": "Временные id идентифицируют предварительные строки, пока подтверждённые данные их не заменят.",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "forms"
+    ]
+  },
+  {
+    "id": 445,
+    "type": "theoretical",
+    "question": "Чем isRouteErrorResponse отличается от проверки error instanceof Error в boundary?",
+    "options": [
+      "Обе проверки идентичны во всех случаях",
+      "Route errors — это выброшенные Responses со статусом/данными, а неожиданные Errors — обычные объекты Error; хелпер сужает первые",
+      "Route errors никогда не доходят до boundaries",
+      "instanceof Error также совпадает с выброшенными Responses"
+    ],
+    "correctIndex": 1,
+    "explanation": "Boundaries по-разному ветвятся для HTTP-ответов и неожиданных исключений.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "typescript"
+    ]
+  },
+  {
+    "id": 446,
+    "type": "theoretical",
+    "question": "Используют ли resource-маршруты экспорт headers() документа, чтобы устанавливать заголовки своего ответа?",
+    "options": [
+      "Resource-маршруты возвращают собственный Response, поэтому их заголовки берутся из этого ответа, а не из объединения документа",
+      "headers() может переопределить Content-Type loader ресурса",
+      "Resource-маршруты рендерят корневой layout",
+      "Resource-маршруты наследуют все meta-теги документа"
+    ],
+    "correctIndex": 0,
+    "explanation": "Маршруты без UI обходят рендеринг документа и напрямую контролируют свои ответы.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 447,
+    "type": "theoretical",
+    "question": "Какое ограничение размера действует на данные сессии в cookie?",
+    "options": [
+      "Cookie-сессии могут надёжно хранить мегабайты",
+      "Браузеры ограничивают cookies примерно 4 KB каждой, поэтому специалисты держат cookie-сессии небольшими и выносят большее состояние в серверное хранилище",
+      "Серверы могут устанавливать cookies больше, чем принимает браузер",
+      "Подписанные cookies сжимаются до неограниченного размера"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ёмкость cookie делает серверные хранилища сессий предпочтительнее для объёмного состояния.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 448,
+    "type": "theoretical",
+    "question": "Какая валидация всё ещё требуется после проверки размера и объявленного типа загрузки?",
+    "options": [
+      "Никакая, фреймворк санитаризирует все файлы",
+      "Авторизация на загрузку, безопасное хранение/отдача (content disposition/type) и обработка повреждённых multipart-тел",
+      "Только установка флага cookie",
+      "Только переименование файла на диске"
+    ],
+    "correctIndex": 1,
+    "explanation": "Безопасность загрузок — это задача на уровне action помимо принятия тела.",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "authentication"
+    ]
+  },
+  {
+    "id": 449,
+    "type": "theoretical",
+    "question": "Чем stale-while-revalidate отличается от обычного истечения max-age?",
+    "options": [
+      "SWR применяется только к cookies",
+      "SWR отключает фоновую ревалидацию",
+      "SWR продлевает max-age, отдавая свежие данные навсегда",
+      "После max-age кэши могут отдавать устаревшее содержимое в окне SWR, асинхронно ревалидируясь вместо блокировки на origin"
+    ],
+    "correctIndex": 3,
+    "explanation": "SWR обменивает ограниченное окно устаревания на задержку.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 450,
+    "type": "theoretical",
+    "question": "Что генерация +types даёт на этапе сборки помимо подсказок редактора?",
+    "options": [
+      "Проверка типов во время сборки может упасть на устаревших/несоответствующих контрактах маршрутов, рано перехватывая интеграционные ошибки",
+      "Типы загружают файлы быстрее",
+      "Типы устанавливают HTTP-заголовки",
+      "Сгенерированные типы выполняются как валидаторы времени выполнения в продакшене"
+    ],
+    "correctIndex": 0,
+    "explanation": "Typegen сохраняет контракты времени компиляции согласованными через проверки CI/сборки.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "deployment"
+    ]
+  },
+  {
+    "id": 451,
+    "type": "practical",
+    "question": "Дано route(\"*\", \"not-found.tsx\") и посещение /nowhere/deep, params[\"*\"] в loader catch-all — это что?",
+    "options": [
+      "undefined, потому что у catch-all нет params",
+      "\"nowhere/deep\"",
+      "\"*\" буквально, потому что splat захватывает шаблон",
+      "\"/nowhere/deep\" с ведущим слэшем"
+    ],
+    "correctIndex": 1,
+    "explanation": "Корневой splat захватывает весь несопоставленный остаток после ведущего слэша.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "loaders"
+    ]
+  },
+  {
+    "id": 452,
+    "type": "practical",
+    "question": "Дано <NavLink to=\"/\" end className={({isActive})=>isActive?\"home-on\":\"\"}> при /invoices, какой класс применяется?",
+    "options": [
+      "Pending-класс от loader",
+      "Пустая строка, потому что end ограничивает корневую ссылку точными совпадениями",
+      "home-on, потому что / префиксно совпадает со всем",
+      "home-on только после завершения prefetch"
+    ],
+    "correctIndex": 1,
+    "explanation": "end делает активное сопоставление точным, поэтому корневая ссылка неактивна вне /.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "routing"
+    ]
+  },
+  {
+    "id": 453,
+    "type": "practical",
+    "question": "Дано action: const fd = await request.formData(); const first = fd.get(\"owner\"); return { first }; с отправленным owner=Ada, данные action у fetcher/страницы показывают что?",
+    "options": [
+      "File с именем Ada",
+      "{ first: undefined }, потому что actions не могут возвращать fetcher голые объекты",
+      "{ first: [\"Ada\"] } как массив от get",
+      "{ first: \"Ada\" }"
+    ],
+    "correctIndex": 3,
+    "explanation": "get возвращает первое строковое значение для текстового поля.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 454,
+    "type": "practical",
+    "question": "Дано shouldRevalidate({ currentUrl, nextUrl }) { return currentUrl.pathname !== nextUrl.pathname; } и клик по Link на тот же pathname с новым hash, loaders делают что?",
+    "options": [
+      "Они выполняются только в серверной точке входа",
+      "Они не ревалидируются, потому что pathname не изменился",
+      "Они всегда ревалидируются при любом изменении URL",
+      "Они уходят и возвращаются, чтобы форсировать повторный запуск"
+    ],
+    "correctIndex": 1,
+    "explanation": "Сравнение pathname позволяет loaders пропускать изменения hash/search только у той же страницы, от которых они не зависят.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "navigation"
+    ]
+  },
+  {
+    "id": 455,
+    "type": "practical",
+    "question": "Дано <Form method=\"get\" action=\"/find\"><input name=\"tag\" value=\"a b\"/><input name=\"tag\" value=\"c#d\"/></Form>, отправленный query содержит что?",
+    "options": [
+      "Только одно значение tag, потому что имена дедуплицируются",
+      "tag=a+b&tag=c%23d, повторяющиеся ключи с URL-кодированием",
+      "JSON во фрагменте URL",
+      "Путь /find/a b/c#d"
+    ],
+    "correctIndex": 1,
+    "explanation": "GET-формы кодируют повторяющиеся поля как повторяющиеся ключи query с надлежащим кодированием.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "navigation"
+    ]
+  },
+  {
+    "id": 456,
+    "type": "practical",
+    "question": "Дано код fetcher: {fetcher.state===\"submitting\" ? <p>Sending {String(fetcher.formData?.get(\"email\"))}</p> : <p>Send</p>} во время отправки с email=a@b.c, что показывается?",
+    "options": [
+      "\"Sending a@b.c\" из fetcher.formData в полёте",
+      "\"Sending undefined\", потому что formData существует только после idle",
+      "Предыдущий email из fetcher.data",
+      "Email loader страницы"
+    ],
+    "correctIndex": 0,
+    "explanation": "fetcher.formData раскрывает значения ожидающей отправки во время submitting.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "forms"
+    ]
+  },
+  {
+    "id": 457,
+    "type": "practical",
+    "question": "Дано delete-мутация: if (fetcher.state===\"submitting\" && fetcher.formData?.get(\"id\")===\"3\") hide row 3, и action вместо этого возвращает данные валидации с 400, после idle строка делает что?",
+    "options": [
+      "Удаляется по содержимому fetcher.formData",
+      "Перенаправляется на страницу ошибки",
+      "Появляется снова, потому что неудавшаяся валидация завершается подтверждёнными данными loader",
+      "Остаётся скрытой, потому что оптимистичные удаления локально постоянны"
+    ],
+    "correctIndex": 2,
+    "explanation": "Когда fetcher.formData очищается при завершении, скрытыми остаются только подтверждённые сервером удаления.",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "actions"
+    ]
+  },
+  {
+    "id": 458,
+    "type": "practical",
+    "question": "Дано ErrorBoundary: if (isRouteErrorResponse(error)) return <p>{error.status} {error.data?.message ?? error.statusText}</p>; и выброшенный data({message:\"Quota\"},{status:429}), вывод — что?",
+    "options": [
+      "\"400 Quota\" из статуса по умолчанию",
+      "Только \"429 Too Many Requests\", потому что данные скрыты",
+      "Пустая страница, потому что полезные нагрузки data выбрасываются в boundaries",
+      "\"429 Quota\""
+    ],
+    "correctIndex": 3,
+    "explanation": "Boundary читает и статус, и выброшенную полезную нагрузку данных.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "typescript"
+    ]
+  },
+  {
+    "id": 459,
+    "type": "practical",
+    "question": "Дано ErrorBoundary в root.tsx рендерит <html><head><Meta/><Links/></head><body><Outlet/><Scripts/></body></html> (заменяя падающий корень), выброс корневого loader даёт что?",
+    "options": [
+      "Только абзац boundary без структуры документа",
+      "Всегда нативная страница ошибок браузера",
+      "Обычный корневой layout с неудавшимися данными loader",
+      "Полную ошибочную оболочку документа с ресурсами head и скриптами плюс содержимое boundary"
+    ],
+    "correctIndex": 3,
+    "explanation": "Полная корневая оболочка boundary сохраняет валидность документов ошибок.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 460,
+    "type": "practical",
+    "question": "Дано код loader, возвращающий new Response(JSON.stringify({ok:true}), { headers: { \"Content-Type\": \"application/json\" } }) из loader UI-маршрута, useLoaderData получает что?",
+    "options": [
+      "Объект Response, для которого компонент должен вызвать .json()",
+      "undefined, потому что UI loaders не могут возвращать Responses",
+      "Распарсенное JSON-значение { ok: true } как данные loader, а не сырой объект Response",
+      "Только строку заголовка"
+    ],
+    "correctIndex": 2,
+    "explanation": "Фреймворк парсит ответы с данными для loaders UI-маршрутов в loaderData.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 461,
+    "type": "practical",
+    "question": "Дано action возвращает redirect(\"https://example.com/done\") для внешнего назначения через обычный POST Form, что происходит?",
+    "options": [
+      "Fetchers всегда получают его неизменённым как данные action",
+      "Браузер отправляется на внешний URL как результат перенаправления/навигации документа",
+      "Он трактуется как внутренний маршрут и даёт 404 в дереве маршрутов",
+      "URL сохраняется в cookie сессии"
+    ],
+    "correctIndex": 1,
+    "explanation": "Внешние перенаправления покидают контекст маршрутизации приложения подобно потокам в стиле redirectDocument.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "navigation"
+    ]
+  },
+  {
+    "id": 462,
+    "type": "practical",
+    "question": "Дано входы checkout toppings=a, toppings=b через checkboxes, fd.getAll(\"toppings\") в action — это что?",
+    "options": [
+      "\"ab\" в конкатенации",
+      "\"a\" только, потому что checkboxes перезаписывают",
+      "[\"a\", \"b\"]",
+      "Запись File для каждого checkbox"
+    ],
+    "correctIndex": 2,
+    "explanation": "Отмеченные checkboxes с одним именем собираются через getAll.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 463,
+    "type": "practical",
+    "question": "Дано код params: const id = params[\"*\"]; для ссылки /files/report.pdf при files/*, id равен чему?",
+    "options": [
+      "1, распарсенное из имени файла",
+      "\"report.pdf\"",
+      "\"files/report.pdf\"",
+      "undefined на splat-маршрутах"
+    ],
+    "correctIndex": 1,
+    "explanation": "Остаток splat исключает статический префикс.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "loaders"
+    ]
+  },
+  {
+    "id": 464,
+    "type": "practical",
+    "question": "Дано <Link to=\".\" relative=\"path\"> при /teams/7/members, куда оно разрешается?",
+    "options": [
+      "Всегда в корневой маршрут \"/\"",
+      "Во внешний URL из splat-параметра",
+      "В родителя текущей иерархии маршрутов независимо от сегментов URL",
+      "/teams/7, родительский каталог текущего пути URL"
+    ],
+    "correctIndex": 3,
+    "explanation": "Сегменты \".\" относительно пути разрешаются по сегментам пути URL, поэтому \".\" отбрасывает последний сегмент.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 465,
+    "type": "practical",
+    "question": "Дано useSearchParams при /search?q=hats&page=2 с setSearchParams({ q: \"boots\" }), что происходит с page?",
+    "options": [
+      "page остаётся 2, потому что params автоматически объединяются",
+      "Навигация блокируется useBlocker",
+      "page удаляется, потому что новый объект params заменяет query string",
+      "Loader автоматически повторно выполняется дважды"
+    ],
+    "correctIndex": 2,
+    "explanation": "setSearchParams заменяет полную search string предоставленными значениями.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "routing"
+    ]
+  },
+  {
+    "id": 466,
+    "type": "practical",
+    "question": "Дано loader запрашивает внутренний API-маршрут с fetch(`${origin}/api/me`, { headers: { cookie: request.headers.get(\"cookie\") ?? \"\" } }), зачем пересылать cookie?",
+    "options": [
+      "Чтобы установить Cache-Control ответа",
+      "Чтобы внутренний запрос был аутентифицирован как тот же пользователь вместо анонимного вызова",
+      "Чтобы сделать API-маршрут resource-маршрутом",
+      "Чтобы обойти ревалидацию loader"
+    ],
+    "correctIndex": 1,
+    "explanation": "Внутренним вызовам, нуждающимся в личности, нужно явно распространять учётные данные.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "authentication"
+    ]
+  },
+  {
+    "id": 467,
+    "type": "practical",
+    "question": "Дано код валидации action: const email = String(fd.get(\"email\")); if (!email.includes(\"@\")) return data({email:\"Invalid\"},{status:400}); с email=x, actionData.email компонента равен чему?",
+    "options": [
+      "\"Invalid\"",
+      "undefined, потому что ответы 400 уходят в ErrorBoundary",
+      "\"x\", отражённый из поля ввода",
+      "statusText выброшенного Response"
+    ],
+    "correctIndex": 0,
+    "explanation": "Возвращённые полезные нагрузки валидации видны как данные action.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 468,
+    "type": "practical",
+    "question": "Дано const revalidator = useRevalidator(); revalidator.revalidate() после того, как внешний webhook изменил данные, каков правильный источник истины после этого?",
+    "options": [
+      "Устаревшие данные loader, сохранённые от первой загрузки",
+      "FormData последней отправки",
+      "Свежие данные совпавших loaders, полученные при ревалидации",
+      "Полезная нагрузка webhook, отправленная в fetcher.data"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ручная ревалидация перезапрашивает loaders, чтобы UI отражал внешние изменения.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "loaders"
+    ]
+  },
+  {
+    "id": 469,
+    "type": "practical",
+    "question": "Дано fetcher отправляет, пока его состояние loading (ревалидация предыдущего POST), начало другой отправки на том же fetcher делает что?",
+    "options": [
+      "Навигирует всю страницу на маршрут action",
+      "Начинает новую отправку на этом fetcher, соответственно меняя его состояние и замещая предыдущую ожидающую работу",
+      "Выбрасывает ошибку, потому что fetchers блокируются во время loading",
+      "Объединяет обе отправки в один FormData"
+    ],
+    "correctIndex": 1,
+    "explanation": "Один fetcher обрабатывает одну активную операцию за раз, и новая отправка занимает этот fetcher.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "actions"
+    ]
+  },
+  {
+    "id": 470,
+    "type": "practical",
+    "question": "Дано <Form method=\"post\" onSubmit={(e)=>{e.preventDefault();}}><button>Save</button></Form> без другого кода обработчика, клик Save делает что?",
+    "options": [
+      "Происходит GET-навигация на тот же URL",
+      "Ничего не отправляется: отправка по умолчанию предотвращена, и action не выполняется",
+      "Браузер показывает только нативный попап валидации",
+      "Action маршрута всё равно выполняется, потому что Forms игнорируют preventDefault"
+    ],
+    "correctIndex": 1,
+    "explanation": "preventDefault останавливает отправку фреймворка/нативную, если код сам не выполняет отправку.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 471,
+    "type": "practical",
+    "question": "Дано loader дочернего маршрута, чей родитель уже совпал с :teamId=7, params дочернего включают для teamId что?",
+    "options": [
+      "undefined до монтирования родительского компонента",
+      "Только локальные params дочернего маршрута; предки скрыты",
+      "teamId как число 7",
+      "teamId \"7\", объединённый из родительского сегмента, плюс собственные params дочернего маршрута"
+    ],
+    "correctIndex": 3,
+    "explanation": "Params loader объединяют полный совпавший путь для листового маршрута.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "nested-routes",
+      "loaders"
+    ]
+  },
+  {
+    "id": 472,
+    "type": "practical",
+    "question": "Дано объединение meta, где дочерний возвращает [{ name: \"description\", content: \"Shoes\" }], а родитель тоже возвращает description, отрендеренный description — что?",
+    "options": [
+      "Никакого description, потому что дубли невалидны",
+      "Оба тега description рендерятся всегда",
+      "Выигрывает description дочернего маршрута \"Shoes\"",
+      "Description родителя выигрывает всегда"
+    ],
+    "correctIndex": 2,
+    "explanation": "Более глубокие дескрипторы meta переопределяют предков для того же name/property.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 473,
+    "type": "practical",
+    "question": "Дано экспорт headers: return { \"Cache-Control\": \"public, max-age=60\", \"X-Frame-Options\": \"DENY\" } на resource-маршруте, возвращающем собственные заголовки Response, какие заголовки управляют ответом ресурса?",
+    "options": [
+      "Оба набора объединяются в гарантированное объединение",
+      "Собственные заголовки Response loader ресурса, а не объединение headers() документа",
+      "Результат headers() заменяет Content-Type ответа",
+      "DENY добавляется в тело ресурса"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ответы ресурсов обходят рендеринг документа и владеют своими заголовками.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 474,
+    "type": "practical",
+    "question": "Дано streaming-код с <Await resolve={data.a}> и <Await resolve={data.b}> в отдельных границах Suspense, где b медленный, раздел a делает что?",
+    "options": [
+      "Появляется, как только разрешится a, пока b по-прежнему показывает свой fallback",
+      "Показывает fallback b в обеих границах",
+      "Выбрасывает ошибку до ближайшего ErrorBoundary",
+      "Ждёт b, потому что один loader блокирует все Await"
+    ],
+    "correctIndex": 0,
+    "explanation": "Каждая граница транслируется независимо.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "loaders"
+    ]
+  },
+  {
+    "id": 475,
+    "type": "practical",
+    "question": "Дано: const res = await fetch(url, {headers:{Accept:\"application/json\"}}); return res.json(); в loader, компонент получает значение какого типа?",
+    "options": [
+      "Объект fetch Response для чтения позже",
+      "Всегда строку сырого JSON-текста",
+      "undefined, потому что loaders не могут ожидать fetch",
+      "Распарсенное JSON-значение как данные loader"
+    ],
+    "correctIndex": 3,
+    "explanation": "Loaders обычно возвращают сериализуемые распарсенные данные для компонентов.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 476,
+    "type": "practical",
+    "question": "Дано серверная точка входа: const handler = createRequestHandler(build, process.env.NODE_ENV); export default handler; для Node-адаптера, env/режим влияют на что?",
+    "options": [
+      "Значение секрета сессии",
+      "Какие маршруты существуют в дереве маршрутов",
+      "Поведение runtime фреймворка, например детали ошибок разработки против продакшен-обработки",
+      "Цветовую схему браузера"
+    ],
+    "correctIndex": 2,
+    "explanation": "Режим выбирает поведение разработки/продакшена в размещённом обработчике фреймворка.",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 477,
+    "type": "practical",
+    "question": "Дано TypeScript: function Page({ loaderData }: Route.ComponentProps) { return <p>{loaderData?.user?.name ?? \"Guest\"}</p>; } при loader, возвращающем { user: null }, вывод — что?",
+    "options": [
+      "Пустой объект пользователя, отрендеренный как [object Object]",
+      "Аварийное завершение во время выполнения при доступе к .name у null",
+      "\"Guest\", потому что optional chaining обрабатывает nullable user",
+      "Только ошибка типов при корректном выводе во время выполнения \"Guest\""
+    ],
+    "correctIndex": 2,
+    "explanation": "Optional chaining плюс fallback безопасно рендерят для nullable выведенных форм.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "loaders"
+    ]
+  },
+  {
+    "id": 478,
+    "type": "practical",
+    "question": "Дано action: const fd = await request.formData(); for (const [k,v] of fd.entries()) log(k, typeof v); с текстом a=1 и файлом f, логи — что?",
+    "options": [
+      "a/string затем f/File (object), в порядке записей",
+      "f/File затем a/string по сортировке по ключу",
+      "Только f, потому что текстовые поля пропускаются",
+      "Оба как строки, потому что FormData превращает файлы в строки при чтении"
+    ],
+    "correctIndex": 0,
+    "explanation": "Записи сохраняют порядок отправки и типы значений.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 479,
+    "type": "practical",
+    "question": "Дано fetcher POST на /other, возвращающий data({saved:true}), useActionData текущей страницы (тот же компонент маршрута) получает от этого fetcher что?",
+    "options": [
+      "Рендер ErrorBoundary",
+      "Автоматически данные loader другого маршрута",
+      "Неопределённые данные action от action другого маршрута; saved находится в fetcher.data, а не в useActionData страницы",
+      "{saved:true}, потому что все данные action глобальны для страницы"
+    ],
+    "correctIndex": 2,
+    "explanation": "useActionData ограничен маршрутом; результаты fetcher остаются на fetcher.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "actions"
+    ]
+  },
+  {
+    "id": 480,
+    "type": "practical",
+    "question": "Дано navigation.formData?.get(\"title\"), используемый для рендера превью, пока POST Form для создания поста отправляется, после подтверждения сервером и ревалидации список показывает что?",
+    "options": [
+      "Ничего, потому что очистка formData удаляет элементы loader",
+      "Title, сохранённый в cookie сессии",
+      "Превью навсегда с ключом по отправленному title",
+      "Сохранённый пост из данных loader, заменяющий предварительное превью"
+    ],
+    "correctIndex": 3,
+    "explanation": "Подтверждённые данные loader замещают предварительные navigation.formData.",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "forms"
+    ]
+  },
+  {
+    "id": 481,
+    "type": "practical",
+    "question": "Дано выброшенный Response 503 в loader с ErrorBoundary, рендерящим error.statusText, когда полезной нагрузки данных нет, вывод — что?",
+    "options": [
+      "Трассировка стека от фреймворка",
+      "Компонент маршрута с пустым loaderData",
+      "503 со своим status text (например, Service Unavailable) и без сообщения полезной нагрузки",
+      "Автоматическое перенаправление на /503"
+    ],
+    "correctIndex": 2,
+    "explanation": "Boundaries откатываются к statusText, когда у выброшенных данных нет полезной нагрузки.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "loaders"
+    ]
+  },
+  {
+    "id": 482,
+    "type": "practical",
+    "question": "Дано meta() возвращает [{ title: \"Blog\" }, { property: \"og:title\", content: \"Blog\" }] и <Meta/> в корне, head содержит что?",
+    "options": [
+      "Элемент title и meta-свойство og:title для документа",
+      "Только скрипт JSON-LD",
+      "Только title, потому что записи og игнорируются",
+      "HTTP-заголовки вместо тегов head"
+    ],
+    "correctIndex": 0,
+    "explanation": "Дескрипторы Meta рендерят соответствующие элементы head, включая свойства Open Graph.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 483,
+    "type": "practical",
+    "question": "Дано loader возвращает data(rows, { headers: { \"Cache-Control\": \"public, max-age=0, must-revalidate\" } }), пересылаемый headers(), кэш при повторном использовании должен делать что?",
+    "options": [
+      "Никогда не сохранять его, потому что max-age=0 полностью запрещает хранение во всех кэшах",
+      "Добавить cookie сессии к закэшированной записи",
+      "Отдавать его устаревшим бесконечно в течение часа",
+      "Ревалидироваться с origin перед отдачей сохранённого ответа"
+    ],
+    "correctIndex": 3,
+    "explanation": "must-revalidate с max-age 0 заставляет ревалидироваться перед повторным использованием после сохранения/истечения.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "loaders"
+    ]
+  },
+  {
+    "id": 484,
+    "type": "practical",
+    "question": "Дано два компонента <Await> оба внутри одной границы Suspense (одно быстрое поле, одно медленное поле в той же границе), медленное поле задерживает что?",
+    "options": [
+      "Ничего, потому что Suspense автоматически по полям",
+      "Meta-теги head документа",
+      "Только медленное поле, сохраняя быстрое соседнее на месте",
+      "Содержимое всей границы до разрешения обоих"
+    ],
+    "correctIndex": 3,
+    "explanation": "Общая граница Suspense появляется вместе, в отличие от отдельных границ.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "loaders"
+    ]
+  },
+  {
+    "id": 485,
+    "type": "practical",
+    "question": "Дано: return redirect(\"/files/9\", { headers: { \"Set-Cookie\": await commitSession(s) } }); после загрузки, loader /files/9 читает личность из чего?",
+    "options": [
+      "Записи formData с файлом",
+      "Байтов загруженного файла",
+      "Флага localStorage, установленного action",
+      "Cookie сессии, только что установленной и отправленной с запросом следования перенаправлению"
+    ],
+    "correctIndex": 3,
+    "explanation": "Зафиксированные cookie сессии путешествуют с навигацией перенаправления.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "file-uploads"
+    ]
+  },
+  {
+    "id": 486,
+    "type": "practical",
+    "question": "Дано createCookie(\"theme\", { path: \"/\" }), распарсенная из запроса без этой cookie, parse возвращает что?",
+    "options": [
+      "undefined (значение по умолчанию при отсутствии) для именованной cookie",
+      "Гарантированную пустую строку \"\"",
+      "Тема браузера по умолчанию",
+      "Ошибка, выброшенная в ErrorBoundary"
+    ],
+    "correctIndex": 0,
+    "explanation": "Отсутствующие cookie парсятся в undefined, если не сконфигурировано значение по умолчанию.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 487,
+    "type": "practical",
+    "question": "Дано loader дашборда: const user = await getUser(request); if (!user) throw redirect(\"/login\"); с валидной cookie сессии рендерится что?",
+    "options": [
+      "Закэшированный дашборд другого пользователя",
+      "Всегда страница логина, потому что защита игнорирует сессии",
+      "Страница ErrorBoundary с 401",
+      "Компонент дашборда с его данными loader для этого пользователя"
+    ],
+    "correctIndex": 3,
+    "explanation": "Валидная сессия проходит защиту, и данные loader рендерятся как обычно.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "loaders"
+    ]
+  },
+  {
+    "id": 488,
+    "type": "practical",
+    "question": "Дано обработка загрузки: const files = fd.getAll(\"docs\").filter(v=>v instanceof File); при одном файле и одном пустом файловом поле, files содержит что?",
+    "options": [
+      "Строковую запись для пустого поля, включённую фильтром",
+      "Никаких записей, потому что getAll исключает файлы",
+      "Только настоящую запись File (длиной 1)",
+      "Обе записи, потому что пустые поля — это File размера 0 с именем empty"
+    ],
+    "correctIndex": 2,
+    "explanation": "Пустые файловые поля дают строковые/пустые записи, которые фильтр instanceof File удаляет.",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "actions"
+    ]
+  },
+  {
+    "id": 489,
+    "type": "practical",
+    "question": "Дано fetch-экспорт в стиле Cloudflare, возвращающий handler(request, { env, ctx }) из сборки фреймворка, loaders получают доступ к привязкам env через что?",
+    "options": [
+      "Клиентские секреты import.meta.env",
+      "Серверный контекст, переданный кодом entry.server/адаптора",
+      "Meta-теги документа",
+      "Полезную нагрузку cookie сессии"
+    ],
+    "correctIndex": 1,
+    "explanation": "Env платформы — это серверный контекст, а не данные, раскрытые клиенту.",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "typescript"
+    ]
+  },
+  {
+    "id": 490,
+    "type": "practical",
+    "question": "Дано возврат loader выведен как { count: number } и код компонента loaderData.count.toFixed(1), где loader возвращает count 3, рендер показывает что?",
+    "options": [
+      "\"3.0\" от Number.prototype.toFixed",
+      "Ошибку типов во время выполнения и отсутствие вывода",
+      "\"3\", потому что числа превращаются в строки без дробной части",
+      "NaN, потому что числа loader становятся строками"
+    ],
+    "correctIndex": 0,
+    "explanation": "Типизированные числовые данные loader сохраняют поведение number во время выполнения.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "loaders"
+    ]
+  },
+  {
+    "id": 491,
+    "type": "practical",
+    "question": "Дано useParams() в компоненте под маршрутом teams/:teamId/members/:memberId при /teams/7/members/3, он возвращает что?",
+    "options": [
+      "Только { memberId: \"3\" } для листового маршрута",
+      "{ teamId: \"7\", memberId: \"3\" }",
+      "Автоматически числовые params {teamId:7,memberId:3}",
+      "Splat \"*\" для вложенных маршрутов"
+    ],
+    "correctIndex": 1,
+    "explanation": "useParams объединяет все совпавшие динамические сегменты в ветке.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 492,
+    "type": "practical",
+    "question": "Дано action использует throw redirect(\"/done\") после fetcher POST, отправка fetcher завершается чем?",
+    "options": [
+      "Текущий компонент рендерит ErrorBoundary",
+      "Роутер следует перенаправлению для потока fetcher/навигации, а не заполняет fetcher.data полезной нагрузкой страницы",
+      "POST автоматически повторяется как GET на /done во всех случаях без обработки роутером",
+      "fetcher.data становится строкой \"/done\""
+    ],
+    "correctIndex": 1,
+    "explanation": "Выброшенные перенаправления — это управляющие потоки, обрабатываемые роутером, включая отправки.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "navigation"
+    ]
+  },
+  {
+    "id": 493,
+    "type": "practical",
+    "question": "Дано shouldRevalidate({ formMethod }) { return formMethod === \"post\"; } после обычной навигации по Link (без формы), loaders делают что?",
+    "options": [
+      "Они блокируются useBlocker",
+      "Они ревалидируются, потому что каждая навигация — это post",
+      "Они не ревалидируются только по этому правилу для навигации по ссылке",
+      "Они выполняются только на сервере"
+    ],
+    "correctIndex": 2,
+    "explanation": "formMethod различает проверки ревалидации, вызванные мутацией, и вызванные навигацией.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "forms"
+    ]
+  },
+  {
+    "id": 494,
+    "type": "practical",
+    "question": "Дано <Form encType=\"application/x-www-form-urlencoded\"><input type=\"file\" name=\"doc\"></Form>, fd.get(\"doc\") в action для выбранного файла — это что?",
+    "options": [
+      "Строка имени файла (не байты файла), потому что urlencoded-формы не несут содержимое файлов",
+      "File с полными байтами, потому что браузеры обновляют кодирование",
+      "undefined, потому что файловые поля вырезаются",
+      "Строка Blob URL, пригодная для использования на сервере"
+    ],
+    "correctIndex": 0,
+    "explanation": "Содержимое файлов требует multipart-кодирования; urlencoded отправляет только имя файла.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "file-uploads"
+    ]
+  },
+  {
+    "id": 495,
+    "type": "practical",
+    "question": "Дано оптимистичное удаление через fetcher, где action успешен, но ревалидация всё ещё loading (fetcher.state===\"loading\"), состояние строки — что?",
+    "options": [
+      "Показана с id из fetcher.formData как её ключ",
+      "Навсегда удалена fetcher из данных loader",
+      "Немедленно восстановлена, потому что loading означает сбой",
+      "По-прежнему оптимистично скрыта/ожидает до idle с подтверждёнными данными loader"
+    ],
+    "correctIndex": 3,
+    "explanation": "Оптимистичное удаление сохраняется сквозь фазу ревалидации, пока не завершатся подтверждённые данные.",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "fetchers"
+    ]
+  },
+  {
+    "id": 496,
+    "type": "practical",
+    "question": "Дано headers({ loaderHeaders, actionHeaders }) возвращает actionHeaders, когда они присутствуют, после того как POST action установил X-Action: save, заголовок документа содержит что?",
+    "options": [
+      "Только заголовки loader, потому что actions не могут устанавливать заголовки документа",
+      "Заголовок X-Action action, пересланный через экспорт headers",
+      "Поле формы title как заголовок",
+      "Set-Cookie автоматически"
+    ],
+    "correctIndex": 1,
+    "explanation": "Заголовки action доступны экспорту headers для объединения.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "actions"
+    ]
+  },
+  {
+    "id": 497,
+    "type": "practical",
+    "question": "Дано cookie сессии с SameSite=Strict отправляется при кросс-сайтовой навигации top-level GET по ссылке с другого сайта, cookie делает что?",
+    "options": [
+      "Отправляется, потому что Strict разрешает top-level GET, как Lax",
+      "Дублируется браузером для каждого сайта",
+      "Не отправляется при этой кросс-сайтовой навигации, поэтому приложение видит анонимную сессию",
+      "Отправляется только если навигация — это POST"
+    ],
+    "correctIndex": 2,
+    "explanation": "Strict полностью удерживает cookies при кросс-сайтовых запросах, в отличие от исключения Lax для top-level GET.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 498,
+    "type": "practical",
+    "question": "Дано код логина: const from = new URL(request.url).searchParams.get(\"from\") ?? \"/dashboard\"; return redirect(from); после отправки с /login?from=/settings, куда попадает пользователь?",
+    "options": [
+      "Сохранённый путь cookie сессии",
+      "Значение заголовка referer автоматически",
+      "/settings, взятый из query URL запроса login action",
+      "Всегда /dashboard, потому что from игнорируется redirect()"
+    ],
+    "correctIndex": 2,
+    "explanation": "Сохранение целевого назначения в URL логина позволяет action перенаправить обратно после аутентификации.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "actions"
+    ]
+  },
+  {
+    "id": 499,
+    "type": "practical",
+    "question": "Дано публичный ассет, на который ссылается route-relative хелпер href для деплоя в подпуть, сгенерированный URL укоренён где?",
+    "options": [
+      "В корне CDN вообще без префикса пути",
+      "Согласно сконфигурированным правилам route/base для деплоя, удерживая ссылку под путём приложения",
+      "В URL data:",
+      "Всегда в корне домена независимо от base"
+    ],
+    "correctIndex": 1,
+    "explanation": "Собранные ссылки уважают сконфигурированный base/префикс маршрутизации приложения.",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "routing"
+    ]
+  },
+  {
+    "id": 500,
+    "type": "practical",
+    "question": "Дано типизация Route.ActionArgs: export async function action({ request, params }: Route.ActionArgs) { const id = params.id; ... } для posts/:id, params.id типизируется как что?",
+    "options": [
+      "number, распарсенный фреймворком",
+      "unknown, требующий приведения во всех случаях",
+      "string из сгенерированного типа params маршрута",
+      "undefined, потому что ActionArgs опускает params"
+    ],
+    "correctIndex": 2,
+    "explanation": "Сгенерированный ActionArgs типизирует params из шаблона маршрута как строки.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "actions"
     ]
   }
 ];

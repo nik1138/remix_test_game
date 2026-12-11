@@ -1,4 +1,5 @@
-// Remix questions (en), from the standalone question bank.
+// Text sourced verbatim from this bank's question chunks.
+// type, topics and docUrl metadata are identical across locales.
 export const questions = [
   {
     "id": 1,
@@ -241,7 +242,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "The typed component props are generated from the route module exports, so loaderData matches the loader return type.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -439,7 +440,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Resource routes power endpoints such as sitemap.xml or downloads by returning Responses directly.",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules",
       "routing"
@@ -457,7 +458,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Route modules are the unit of convention: server exports, UI exports and client exports can coexist in one file.",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules"
     ]
@@ -474,7 +475,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "When data comes from a clientLoader, HydrationFallback renders instead of the component until data is ready.",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules",
       "loaders"
@@ -671,7 +672,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "The headers export receives loader and action headers and decides the final document headers.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "route-modules"
@@ -689,7 +690,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "meta() returns descriptors rendered by the Meta component; child routes can override titles.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "route-modules"
@@ -707,7 +708,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "The Meta component emits link and meta tags based on matched route meta exports.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "route-modules"
@@ -725,7 +726,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "The root layout renders the html shell with Meta, Links, Outlet, ScrollRestoration and Scripts.",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules",
       "navigation"
@@ -814,7 +815,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Unhandled loader throws propagate up the route branch to the closest ErrorBoundary.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "loaders"
@@ -1117,7 +1118,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Resource routes return raw Responses and render no UI, ideal for feeds and downloads.",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules",
       "loaders"
@@ -1171,7 +1172,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "HydrationFallback stands in while client-only data loads during hydration, then the component renders.",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules",
       "loaders"
@@ -1278,7 +1279,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Meta descriptors from matched routes are rendered as head tags by the Meta component.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers"
     ]
@@ -1330,7 +1331,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Generated Route types tie component props to the loader return shape for this route.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -1348,7 +1349,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "GET forms serialize fields into the query string and navigate like a link.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "navigation"
@@ -1419,7 +1420,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Errors bubble to the nearest boundary in the matched branch, here the child.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "nested-routes"
@@ -1473,7 +1474,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Without a default component there is nothing to render as UI for matched navigations.",
-    "docUrl": "https://reactrouter.com/start/framework/route-modules",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "route-modules"
     ]
@@ -1667,7 +1668,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Without a child boundary the error bubbles to the parent boundary.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "nested-routes"
@@ -1757,7 +1758,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "The headers export controls real HTTP headers on loader and document responses.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "caching"
@@ -1987,7 +1988,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Navigation formData exists while submitting and clearing afterwards, useful for optimistic UI on navigations.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "optimistic-ui",
@@ -2096,7 +2097,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Unchecked checkboxes submit nothing, so presence checks are the common pattern.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -2114,7 +2115,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "All client-submitted values are untrusted and must be revalidated on the server.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "authentication"
@@ -2132,7 +2133,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "The framework rejects cross-site form posts whose Origin does not match, adding CSRF resistance for app forms.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "authentication"
@@ -2150,7 +2151,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Pending state from navigation or a fetcher lets the UI disable buttons during submission.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "fetchers"
@@ -2221,7 +2222,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Revalidation after completion reconciles optimistic UI with server truth, including error cases.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "data-loading"
@@ -2239,7 +2240,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Pending form data drives instant feedback while the action runs.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "fetchers"
@@ -2257,7 +2258,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Optimistic rows usually use temporary keys that are replaced by real records after revalidation.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "forms"
@@ -2311,7 +2312,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Mutations belong on POST-like methods so caches and prefetches never trigger side effects.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -2329,7 +2330,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "getAll preserves multi-value fields such as multi-selects and repeated inputs.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -2347,7 +2348,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Framework forms are real HTML forms, so they work before hydration and without JS.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "deployment"
@@ -2365,7 +2366,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "preventDefault cancels the native submission path controlled by the framework.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms"
     ]
@@ -2508,7 +2509,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Server actions parse fields by their input names.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -2526,7 +2527,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "useSubmit submits programmatically through the router, similar to a fetcher but navigation-based.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "fetchers"
@@ -2544,7 +2545,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Redirects commit a new navigation, discarding the previous optimistic view.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "navigation"
@@ -2775,7 +2776,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Matching pending formData to the row id enables per-item optimistic UI.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "fetchers"
@@ -2793,7 +2794,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Unchecked checkboxes are absent from FormData, so get returns null.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -2811,7 +2812,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "getAll collects every value for repeated field names.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms"
     ]
@@ -2828,7 +2829,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "GET forms encode fields into the query string.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "navigation"
@@ -2846,7 +2847,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Form submissions surface as submitting navigation with accessible formData.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "navigation",
@@ -2935,7 +2936,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "preventDefault cancels the framework submission unless code submits manually.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms"
     ]
@@ -2987,7 +2988,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Revalidation replaces optimistic placeholders with server truth.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "data-loading"
@@ -3023,7 +3024,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Hidden fields are tamperable; pricing and permissions are decided server-side.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "authentication"
@@ -3041,7 +3042,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Origin versus Host validation blocks cross-site form posts.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "authentication"
@@ -3059,7 +3060,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Pending navigation state can drive disabled controls.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "navigation"
@@ -3095,7 +3096,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "useSubmit with GET navigates like a search form submission.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "navigation"
@@ -3167,7 +3168,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Presence in FormData is the reliable checked signal.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -3185,7 +3186,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Navigation formData clears after submission; revalidated loader data takes over.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "navigation"
@@ -3238,7 +3239,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "FormData keys are flat strings; nested naming is an application convention to parse manually.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -3274,7 +3275,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Pending form data matching the id drives the optimistic deleted styling.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "forms"
@@ -3310,7 +3311,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Search navigations are loader-driven; new query values produce new loader data.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "loaders"
@@ -3381,7 +3382,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Default form submission targets the rendering route action URL.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "routing"
@@ -3417,7 +3418,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Reconcile temporary optimistic keys with server records after revalidation.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "data-loading"
@@ -3435,7 +3436,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "FormData entries enumerate all submitted fields.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "actions"
@@ -3471,7 +3472,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Optimistic rendering is a pending-state overlay over authoritative loader data.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "fetchers"
@@ -3507,7 +3508,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Input names map directly to FormData keys in the action.",
-    "docUrl": "https://reactrouter.com/start/framework/forms-and-uploads",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
     "topics": [
       "forms",
       "authentication"
@@ -3579,7 +3580,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "ErrorBoundary exports catch thrown errors and render fallback UI with status handling.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries"
     ]
@@ -3596,7 +3597,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "isRouteErrorResponse narrows thrown Responses so boundaries can branch on status and data.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "typescript"
@@ -3614,7 +3615,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Root boundaries replace the root layout, so they must emit the full document when they are at the root.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "route-modules"
@@ -3632,7 +3633,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "isRouteErrorResponse lets boundaries present appropriate messages and hide implementation details.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries"
     ]
@@ -3649,7 +3650,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "headers() receives loaderHeaders and actionHeaders and returns the document headers to send.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers"
     ]
@@ -3666,7 +3667,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "The framework combines meta descriptors down the branch, deepest wins for duplicates like title.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "nested-routes"
@@ -3684,7 +3685,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Links emits link tags such as stylesheets collected from route modules.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "route-modules"
@@ -3810,7 +3811,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "createCookieSessionStorage and related adapters persist server-trusted session data.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "cookies"
@@ -3828,7 +3829,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Mutating then committing a session emits the updated cookie response header.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "cookies"
@@ -3846,7 +3847,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Destroying a session ends the current browser session state.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "authentication"
@@ -3864,7 +3865,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Use cookie sessions for ids and flags; keep secrets in server stores.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "cookies",
@@ -3883,7 +3884,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "HttpOnly blocks JS theft, Secure requires HTTPS, SameSite limits cross-site sending.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "cookies",
       "sessions"
@@ -3901,7 +3902,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Server code reads the session from the request cookie header in loaders and actions.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "loaders"
@@ -3919,7 +3920,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Authentication state must be established and checked on the server.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "actions"
@@ -3937,7 +3938,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "UI hiding is not authorization; server loaders/actions enforce ownership.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "loaders"
@@ -3955,7 +3956,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Server context and session helpers distribute auth reliably to data functions.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "sessions"
@@ -3973,7 +3974,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Server actions must authorize ids freshly, never inherit trust from the client.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "actions"
@@ -3991,7 +3992,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Credential storage uses dedicated password hashing with per-user salts built into the algorithms.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "sessions"
@@ -4009,7 +4010,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Regenerating session state after login reduces fixation risk.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "sessions"
@@ -4117,7 +4118,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Adapters such as Node, Cloudflare or Deno presets run the framework handler on each platform.",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment"
     ]
@@ -4134,7 +4135,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "The adapter build object feeds the handler that renders documents and data requests.",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment",
       "route-modules"
@@ -4152,7 +4153,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Relative or repo-matched Vite bases keep built assets loading under the served subpath.",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment",
       "routing"
@@ -4170,7 +4171,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Entry files wire hydration and the root document for the client bundle.",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment",
       "route-modules"
@@ -4188,7 +4189,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Type generation links producer and consumer shapes statically, not as runtime guarantees.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -4206,7 +4207,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Constraining exports with generated types catches signature drift early.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "actions"
@@ -4224,7 +4225,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Static types do not guarantee untrusted runtime payloads.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -4242,7 +4243,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "The generic form ties hook result type to the loader return type.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -4260,7 +4261,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Hook generics infer the action return type for component code.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "actions"
@@ -4278,7 +4279,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Pending UI is provisional until revalidation confirms server state.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "authentication"
@@ -4314,7 +4315,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Logout is a mutation and should destroy server session state through an action.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "sessions",
@@ -4333,7 +4334,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "SameSite level tunes usability versus cross-site request exposure.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "cookies",
       "sessions"
@@ -4405,7 +4406,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Meta descriptors with property render social meta tags distinct from HTTP headers.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers"
     ]
@@ -4422,7 +4423,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "The headers export per route composes the final response headers for its segment.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "caching"
@@ -4476,7 +4477,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "isRouteErrorResponse narrows the thrown Response so status UI renders.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "typescript"
@@ -4494,7 +4495,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "The fallback in the headers export supplies the public cache directive.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "caching"
@@ -4512,7 +4513,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Deeper route meta overrides duplicates such as title.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "nested-routes"
@@ -4548,7 +4549,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Committing the mutated session emits Set-Cookie so later requests carry it.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "cookies"
@@ -4602,7 +4603,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Guard loaders redirect unauthenticated users while preserving intent.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "loaders"
@@ -4620,7 +4621,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Ownership authorization in the action blocks cross-user mutation.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "actions"
@@ -4638,7 +4639,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "The options serialize the hardened cookie attributes.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "cookies",
       "sessions"
@@ -4674,7 +4675,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Generated types reflect the loader return; the string renders as text.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -4692,7 +4693,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "The generic infers the exact loader return shape.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -4710,7 +4711,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Revalidation reconciles optimistic UI with authoritative data on failure.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "actions"
@@ -4728,7 +4729,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Destroying and committing the session ends auth for subsequent requests.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "sessions"
@@ -4746,7 +4747,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Root boundaries must render the complete document shell themselves.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "route-modules"
@@ -4764,7 +4765,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Adapters plug the framework build into platform servers.",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment"
     ]
@@ -4817,7 +4818,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Meta descriptors become head tags via the Meta component.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers"
     ]
@@ -4834,7 +4835,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Cookie session values are visible to the client; never store secrets there.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "cookies",
@@ -4871,7 +4872,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Loader redirects are followed in the data protocol for fetchers too.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "fetchers"
@@ -4889,7 +4890,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "The headers export composes final response headers.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers"
     ]
@@ -4942,7 +4943,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Fetcher and action payloads have separate types and lifecycle from loader data.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "fetchers"
@@ -4960,7 +4961,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "The committed cookie travels with subsequent requests for session reads.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "authentication",
@@ -4979,7 +4980,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Relative bases keep project-site assets loading from nested paths.",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment",
       "routing"
@@ -4997,7 +4998,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Failed credential checks return uniform inline errors without leaking account details.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "actions"
@@ -5033,7 +5034,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Matched route headers exports participate in the final response.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "nested-routes"
@@ -5051,7 +5052,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Typed fetchers infer payloads from the target action or loader generics.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "fetchers"
@@ -5105,7 +5106,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Strict SameSite withholds cookies on cross-site requests.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "cookies",
       "sessions"
@@ -5140,7 +5141,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Handlers connect runtimes to framework rendering and data handling.",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment",
       "route-modules"
@@ -5176,7 +5177,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Redirect plus revalidation replaces optimistic placeholders with server data.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "actions"
@@ -5194,7 +5195,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Unset descriptors inherit from ancestors in the matched branch.",
-    "docUrl": "https://reactrouter.com/start/framework/meta",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
     "topics": [
       "meta-and-headers",
       "nested-routes"
@@ -5212,7 +5213,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Loader responses can set cookies that the browser sends subsequently.",
-    "docUrl": "https://reactrouter.com/how-to/sessions-and-cookies",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "sessions",
       "loaders"
@@ -5248,7 +5249,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Generated types surface nullable fields so components must guard them.",
-    "docUrl": "https://reactrouter.com/start/framework/type-safety",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
     "topics": [
       "typescript",
       "loaders"
@@ -5302,7 +5303,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Authoritative revalidation removes the record from rendered data.",
-    "docUrl": "https://reactrouter.com/how-to/optimistic-ui",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
     "topics": [
       "optimistic-ui",
       "fetchers"
@@ -5320,7 +5321,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Server actions parse the current request URL searchParams for return targets.",
-    "docUrl": "https://reactrouter.com/how-to/authentication",
+    "docUrl": "https://reactrouter.com/how-to/security",
     "topics": [
       "authentication",
       "actions"
@@ -5338,7 +5339,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Adapters target each runtime while core handling stays web-standard.",
-    "docUrl": "https://reactrouter.com/start/framework/deployment",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
     "topics": [
       "deployment"
     ]
@@ -5355,10 +5356,3610 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Production boundaries hide internals while logging server-side.",
-    "docUrl": "https://reactrouter.com/start/framework/error-handling",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
     "topics": [
       "error-boundaries",
       "deployment"
+    ]
+  },
+  {
+    "id": 301,
+    "type": "theoretical",
+    "question": "In React Router v7, what is framework mode compared with the older standalone Remix framework?",
+    "options": [
+      "The successor framework integrated into React Router, combining routing, SSR, loaders, actions and route modules in one tool",
+      "A separate router library with no server rendering",
+      "A build-time static site generator with no runtime routes",
+      "A CSS framework for server components only"
+    ],
+    "correctIndex": 0,
+    "explanation": "Framework mode reunites the Remix-style data and rendering model with React Router, so route modules can run loaders and actions on the server.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 302,
+    "type": "theoretical",
+    "question": "What document shell must the root route module provide in framework mode?",
+    "options": [
+      "Only an Outlet inside a fragment, with the browser inventing the rest",
+      "The full <html>, <head> and <body> structure containing Meta, Links, Outlet and Scripts",
+      "Only the failing page component and a redirect",
+      "A JSON object describing the route tree"
+    ],
+    "correctIndex": 1,
+    "explanation": "The root replaces the document, so it must render the HTML shell and the framework components that emit head tags, nested content and scripts.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 303,
+    "type": "theoretical",
+    "question": "What is clientLoader.hydrate used for in a route module?",
+    "options": [
+      "It forces the server loader to run twice on every request",
+      "It dehydrates cookies into localStorage",
+      "It marks a loader as a server action",
+      "It runs on the client after hydration to optionally (re)load clientLoader data before the component renders, instead of using SSR loader data"
+    ],
+    "correctIndex": 3,
+    "explanation": "clientLoader.hydrate lets a client-only loader finish or replace its data during hydration while HydrationFallback covers the initial client render.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 304,
+    "type": "theoretical",
+    "question": "What is clientAction for in framework mode?",
+    "options": [
+      "Running a database transaction on the server",
+      "Handling a POST entirely in the browser for a route, such as a client-only or SPA-mode mutation",
+      "Uploading files directly to server disk",
+      "Creating a redirect response from a loader"
+    ],
+    "correctIndex": 1,
+    "explanation": "clientAction is the client counterpart of action for routes that mutate without a server action call.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 305,
+    "type": "theoretical",
+    "question": "What problem does single fetch address for framework-mode data requests?",
+    "options": [
+      "It replaces HTTP caching with in-memory component state",
+      "It removes the need for any loader to validate params",
+      "It forces every page to be prerendered at build time",
+      "It reduces extra .data round trips by combining matched loader/action data needed for a navigation into fewer requests"
+    ],
+    "correctIndex": 3,
+    "explanation": "Single fetch batches the data requests for a navigation, so nested matched routes do not each need a separate round trip.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "loaders"
+    ]
+  },
+  {
+    "id": 306,
+    "type": "theoretical",
+    "question": "What does useBlocker let a component do in React Router framework mode?",
+    "options": [
+      "Block all loaders until a promise resolves",
+      "Block a navigation while the blocker condition is true, for example when a form has unsaved changes",
+      "Filter blocked routes out of the route tree",
+      "Prevent a Form from being rendered without JavaScript"
+    ],
+    "correctIndex": 1,
+    "explanation": "useBlocker intercepts navigation attempts and exposes a proceed/reset choice when its condition holds.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "forms"
+    ]
+  },
+  {
+    "id": 307,
+    "type": "theoretical",
+    "question": "Why does a framework Form still submit successfully when JavaScript is disabled?",
+    "options": [
+      "Because loaders run entirely in the HTML parser",
+      "Because it is a real HTML form whose submission reaches the action, after which the framework progressively enhances the interaction when JS loads",
+      "Because the browser synthesizes action data without a request",
+      "Because Forms fall back to localStorage storage"
+    ],
+    "correctIndex": 1,
+    "explanation": "Progressive enhancement means the native form POST works without JS; with JS the router intercepts it for client-side transitions.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 308,
+    "type": "theoretical",
+    "question": "What do the fetcher states submitting, loading and idle mean for a POST fetcher?",
+    "options": [
+      "Submitting sends the mutation, loading revalidates/in-flight data loading after it returns, and idle means the fetcher is finished",
+      "Idle means an error boundary must render",
+      "All three mean the fetcher is still rendering the route component",
+      "Submitting only loads GET data and loading only sends POSTs"
+    ],
+    "correctIndex": 0,
+    "explanation": "The middle loading phase after a fetcher POST signals revalidation of affected loaders before returning to idle.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 309,
+    "type": "theoretical",
+    "question": "How does the framework treat an error thrown while a component renders, compared with a loader?",
+    "options": [
+      "Neither kind can be caught by route ErrorBoundary exports",
+      "Loader errors are logged, but rendering errors become redirects",
+      "Both bubble to the nearest ErrorBoundary in the matched branch, with rendering errors caught by that boundary too",
+      "Rendering errors always crash the document and bypass boundaries"
+    ],
+    "correctIndex": 2,
+    "explanation": "ErrorBoundary exports form the error handling for loaders, actions and rendering within their route subtree.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 310,
+    "type": "theoretical",
+    "question": "When several matched routes export headers(), how is the document response header set formed?",
+    "options": [
+      "Headers are combined only from routes that have no loaders",
+      "Their results are merged down the branch, with deeper routes able to set or override headers for the document response",
+      "Every headers() result is sent as a separate HTTP response",
+      "Only the root headers() result is ever sent"
+    ],
+    "correctIndex": 1,
+    "explanation": "The headers export receives ancestor loader/action headers and contributes to one merged document header set.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 311,
+    "type": "theoretical",
+    "question": "What is the main difference between cookie session storage and a server-side session store?",
+    "options": [
+      "Cookie storage encrypts data so it can hold unlimited megabyte payloads",
+      "Cookie storage keeps signed session data in the cookie itself, while a server store keeps only an id in the cookie and the data on the server",
+      "Server storage never uses a cookie at all",
+      "Cookie storage sends the session password to every API"
+    ],
+    "correctIndex": 1,
+    "explanation": "createCookieSessionStorage signs the serialized data into the cookie, so it is client-readable and size-limited, unlike a server-backed store.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 312,
+    "type": "theoretical",
+    "question": "Why should the same secret not be reused casually across unrelated cookie signing purposes?",
+    "options": [
+      "Browsers reject cookies whose secret is unique",
+      "Secrets are ignored once a cookie is marked httpOnly",
+      "A leaked or forged value for one purpose could be replayed for another, so secrets should be scoped and rotatable per purpose",
+      "Sharing a secret makes cookies smaller"
+    ],
+    "correctIndex": 2,
+    "explanation": "Signing secrets provide integrity for that cookie; scoping and rotating them limits blast radius if one is compromised.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 313,
+    "type": "theoretical",
+    "question": "What is the distinction between authentication and authorization in a framework app?",
+    "options": [
+      "They are interchangeable names for checking a password",
+      "Authorization is a client-side hiding of buttons only",
+      "Authentication proves who the user is, while authorization decides whether that user may perform the requested action on the resource",
+      "Authentication decides cache headers"
+    ],
+    "correctIndex": 2,
+    "explanation": "Loaders and actions first establish identity, then enforce ownership or role checks on the specific resource.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "actions"
+    ]
+  },
+  {
+    "id": 314,
+    "type": "theoretical",
+    "question": "What does parseMultipartFormData do for a file upload in an action?",
+    "options": [
+      "It renders file previews in the browser",
+      "It parses the multipart request body and invokes an upload handler for each file part, collecting entries for the action",
+      "It compresses files before they reach the Form",
+      "It converts a JSON body into a session cookie"
+    ],
+    "correctIndex": 1,
+    "explanation": "The framework upload helper consumes multipart form data and hands File parts to a handler such as a memory or disk handler.",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "actions"
+    ]
+  },
+  {
+    "id": 315,
+    "type": "theoretical",
+    "question": "Why must authenticated loader responses normally avoid shared-cache directives such as public even when the HTML shell looks generic?",
+    "options": [
+      "CDNs reject any response containing a cookie header",
+      "A shared cache could store and replay personalized data to a different user if headers or keys are wrong",
+      "Authenticated pages cannot use HTTP at all",
+      "Public caching disables loaders entirely"
+    ],
+    "correctIndex": 1,
+    "explanation": "Personalized HTML and data should use private or no-store styling so shared caches do not leak one user's response to another.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "authentication"
+    ]
+  },
+  {
+    "id": 316,
+    "type": "theoretical",
+    "question": "What user-visible benefit does streaming SSR have over waiting for every loader promise?",
+    "options": [
+      "Fast content can be flushed first while slower sections show fallbacks, improving time to first meaningful paint",
+      "It forces browsers to cache the whole document",
+      "It guarantees all data arrives bundled in one chunk",
+      "It removes the need for ErrorBoundary fallbacks"
+    ],
+    "correctIndex": 0,
+    "explanation": "Deferred promises let the server flush the shell and fast data early, then stream slow sections into Suspense boundaries.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "loaders"
+    ]
+  },
+  {
+    "id": 317,
+    "type": "theoretical",
+    "question": "What do the react-router build and typegen commands contribute in framework mode?",
+    "options": [
+      "typegen replaces runtime validation of params",
+      "build writes end-user passwords into the bundle",
+      "build compiles CSS only and never server code",
+      "build produces the client and server bundles for deployment, while typegen generates route types used by TypeScript"
+    ],
+    "correctIndex": 3,
+    "explanation": "The CLI build emits deployable assets and the typegen step keeps generated +types in sync with the route config.",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "typescript"
+    ]
+  },
+  {
+    "id": 318,
+    "type": "theoretical",
+    "question": "How does href() help in framework mode instead of hand-writing a path string?",
+    "options": [
+      "It bypasses route matching for unknown paths",
+      "It builds a path from a registered route config entry and its params with type checking against the configured routes",
+      "It encrypts the URL before navigation",
+      "It fetches the route HTML and returns it as a string"
+    ],
+    "correctIndex": 1,
+    "explanation": "The typed href helper constructs links from route definitions so paths and params stay aligned with the config.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "routing"
+    ]
+  },
+  {
+    "id": 319,
+    "type": "theoretical",
+    "question": "What happens to server-only imports used inside a loader or action when the route component renders on the client?",
+    "options": [
+      "They are copied into a visible client script tag",
+      "They execute again in the browser with window access",
+      "They are sent as meta tags for debugging",
+      "The framework strips server-only loader/action code from the client bundle, so secrets there are not shipped to the browser"
+    ],
+    "correctIndex": 3,
+    "explanation": "Loaders and actions run on the server; the client bundle contains their data contract, not their server implementation.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "loaders"
+    ]
+  },
+  {
+    "id": 320,
+    "type": "theoretical",
+    "question": "In SPA mode (ssr disabled), where do loaders normally run?",
+    "options": [
+      "In the service worker cache only",
+      "On the client through clientLoader or fetched data, because there is no server rendering request to run server loaders for the shell",
+      "In a build-time static generator only",
+      "Inside every Link component on hover"
+    ],
+    "correctIndex": 1,
+    "explanation": "Without SSR there is no server document request, so data loading shifts to the client side of the framework.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 321,
+    "type": "theoretical",
+    "question": "What is the server entry responsible for in a framework deployment?",
+    "options": [
+      "Declaring every Link target in JSX",
+      "Rendering HydrationFallback components",
+      "Storing session data in cookies",
+      "Creating the request handler from the built framework app and supplying platform context such as environment values to loaders and actions"
+    ],
+    "correctIndex": 3,
+    "explanation": "entry.server wires the built app to the platform server and passes context into the framework request handling.",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 322,
+    "type": "theoretical",
+    "question": "How should a loader use the request AbortSignal with an external fetch?",
+    "options": [
+      "Ignore it, because fetches can never be cancelled",
+      "Pass request.signal to fetch so navigating away or cancelling can abort the downstream request instead of wasting server work",
+      "Use it as the response status code",
+      "Pass document.cookie as the signal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Forwarding the signal propagates cancellation from the browser navigation to upstream fetches started by the loader.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 323,
+    "type": "theoretical",
+    "question": "What is a reason to redirect after a successful POST action instead of returning the created data inline?",
+    "options": [
+      "Browser back buttons cannot handle inline action data",
+      "Redirects are the only way to return data() from an action",
+      "The POST-redirect-GET pattern makes a refresh safe and shows the new canonical URL rather than resubmitting the mutation",
+      "Returning data would leak the new resource id"
+    ],
+    "correctIndex": 2,
+    "explanation": "Redirecting after creation avoids duplicate POSTs on refresh and lands the user on the resource page.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "navigation"
+    ]
+  },
+  {
+    "id": 324,
+    "type": "theoretical",
+    "question": "How can shouldRevalidate distinguish a POST from a plain navigation?",
+    "options": [
+      "It receives information including formMethod and formAction for action-driven revalidations, alongside currentUrl and nextUrl",
+      "It only receives the new route id",
+      "It must inspect window.location directly",
+      "It receives the component props of the page"
+    ],
+    "correctIndex": 0,
+    "explanation": "shouldRevalidate arguments describe what triggered the possible rerun, so a loader can revalidate only after relevant mutations.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "actions"
+    ]
+  },
+  {
+    "id": 325,
+    "type": "theoretical",
+    "question": "How does an action reliably tell a text field apart from an uploaded file in FormData?",
+    "options": [
+      "By URL-decoding the multipart boundary",
+      "By reading document.querySelector values",
+      "By checking the field name suffix only",
+      "By checking the value type: text inputs yield strings, while file inputs yield File (or Blob) entries"
+    ],
+    "correctIndex": 3,
+    "explanation": "FormData.get returns a string for ordinary fields and a File for file inputs, which actions validate explicitly.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "file-uploads"
+    ]
+  },
+  {
+    "id": 326,
+    "type": "theoretical",
+    "question": "When do two useFetcher instances share state and when is each independent?",
+    "options": [
+      "Fetchers share state only after a Form submits",
+      "A fetcher key merges two different actions into one",
+      "Separate calls are independent by default, while fetcher instances created with the same key share one fetcher state",
+      "All fetchers on a page always share one state"
+    ],
+    "correctIndex": 2,
+    "explanation": "useFetcher({ key }) coordinates multiple components around the same fetcher, whereas distinct keys keep submissions independent.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "optimistic-ui"
+    ]
+  },
+  {
+    "id": 327,
+    "type": "theoretical",
+    "question": "What must optimistic UI do when the server action ultimately rejects the pending change?",
+    "options": [
+      "Redirect to a login page automatically",
+      "Roll back to server-confirmed data after revalidation or error handling, replacing the temporary optimistic value",
+      "Keep showing the rejected value because the user saw it first",
+      "Store the optimistic value in a cookie"
+    ],
+    "correctIndex": 1,
+    "explanation": "Optimistic rendering is provisional; the action result and revalidated loader data are the source of truth when they settle.",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "actions"
+    ]
+  },
+  {
+    "id": 328,
+    "type": "theoretical",
+    "question": "What is the difference between HydrationFallback and ErrorBoundary in a route module?",
+    "options": [
+      "ErrorBoundary is only shown before hydration completes",
+      "HydrationFallback catches loader errors from the server",
+      "HydrationFallback renders while client-only loading hydrates, whereas ErrorBoundary renders when the route throws",
+      "They are two names for the same component"
+    ],
+    "correctIndex": 2,
+    "explanation": "One covers pending client initialization and the other covers failures, so they appear under different conditions.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 329,
+    "type": "theoretical",
+    "question": "What kinds of descriptors can a route meta export contribute besides title?",
+    "options": [
+      "Only cookie values",
+      "Only JavaScript bundle filenames",
+      "Meta tags, Open Graph properties, links and scripts collected for the document head",
+      "Only HTTP response status codes"
+    ],
+    "correctIndex": 2,
+    "explanation": "meta() returns descriptors that the root Meta component renders as head elements such as title and og tags.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 330,
+    "type": "theoretical",
+    "question": "Why do session cookies commonly carry an expiry (maxAge or expires)?",
+    "options": [
+      "Expiry encrypts the session data",
+      "Expiry is required for the cookie to be signed",
+      "Expiry makes the cookie visible to JavaScript",
+      "So the browser stops sending the session after the intended lifetime and stale sessions do not live indefinitely"
+    ],
+    "correctIndex": 3,
+    "explanation": "Session lifetime attributes bound how long a credential cookie is presented, complementing server-side invalidation at logout.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 331,
+    "type": "theoretical",
+    "question": "Why rotate or regenerate a session after login or privilege change?",
+    "options": [
+      "To prevent a pre-login (possibly fixated) session id from remaining valid for the now-authenticated user",
+      "To make the cookie store larger",
+      "To change the user's password hash",
+      "To force every loader to revalidate"
+    ],
+    "correctIndex": 0,
+    "explanation": "Issuing a fresh session id at authentication removes fixation risk tied to the anonymous session.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "sessions"
+    ]
+  },
+  {
+    "id": 332,
+    "type": "theoretical",
+    "question": "Why is validating an upload's extension alone insufficient on the server?",
+    "options": [
+      "Browsers always rewrite untrusted extensions",
+      "The framework rewrites every upload to PNG automatically",
+      "Filenames and declared content types are client-supplied; the server should also enforce size and inspect/accept content safely before storage or serving",
+      "Extensions determine the HTTP cache headers"
+    ],
+    "correctIndex": 2,
+    "explanation": "Accept attributes and extensions are hints only, so server validation must not trust them for safety decisions.",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "authentication"
+    ]
+  },
+  {
+    "id": 333,
+    "type": "theoretical",
+    "question": "What does a Vary: Cookie header signal on a cacheable response?",
+    "options": [
+      "That the response must never be cached",
+      "That the response sets a new cookie value",
+      "That loaders should ignore cookies",
+      "That the stored response may differ by Cookie request header, so caches must key variants instead of replaying one variant blindly"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vary tells shared caches that Cookie is part of the cache key dimension for such responses.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "cookies"
+    ]
+  },
+  {
+    "id": 334,
+    "type": "theoretical",
+    "question": "What is the tradeoff of streaming a document response in framework mode?",
+    "options": [
+      "Users see the shell and fast sections sooner, but slow sections may show fallbacks longer and late errors surface in boundaries",
+      "Streaming makes the response impossible to cache publicly",
+      "Streaming disables SSR for the whole page",
+      "Streaming forces all loaders to run on the client"
+    ],
+    "correctIndex": 0,
+    "explanation": "Progressive flushing improves perceived speed while deferring slow data, at the cost of placeholder UI.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "deployment"
+    ]
+  },
+  {
+    "id": 335,
+    "type": "theoretical",
+    "question": "How do platform adapters differ between a Node server and an edge/fetch platform adapter?",
+    "options": [
+      "Fetch adapters never receive environment context",
+      "Node adapters adapt Node requests to the framework handler, while fetch-based adapters expose a web-standard fetch handler for the platform runtime",
+      "Node adapters render React components instead of the framework",
+      "Both store sessions in the same cookie"
+    ],
+    "correctIndex": 1,
+    "explanation": "The built framework handler is hosted through an adapter appropriate to the target runtime's request model.",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "routing"
+    ]
+  },
+  {
+    "id": 336,
+    "type": "theoretical",
+    "question": "Why does typegen output need regeneration when routes change?",
+    "options": [
+      "Regeneration encrypts loader data",
+      "Generated types describe the current route tree, params and loader/action contracts; stale types no longer match the config",
+      "Typegen creates the session store",
+      "Generated types are sent to browsers as runtime validators"
+    ],
+    "correctIndex": 1,
+    "explanation": "Running the dev/build typegen step keeps +types aligned with routes.ts after route changes.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 337,
+    "type": "theoretical",
+    "question": "How does ScrollRestoration's getKey customize scroll positions?",
+    "options": [
+      "It chooses the storage key for a location, commonly by pathname so different pages restore independently of history entries",
+      "It disables scrolling entirely",
+      "It generates a random scroll offset",
+      "It sets the Cache-Control header"
+    ],
+    "correctIndex": 0,
+    "explanation": "A custom getKey function maps locations to restoration keys when pathname-based keys are insufficient.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "routing"
+    ]
+  },
+  {
+    "id": 338,
+    "type": "theoretical",
+    "question": "What makes a splat route rank below static and dynamic segments in matching?",
+    "options": [
+      "A splat matches the broadest remainder of a path, so more specific segments are preferred when several routes could match",
+      "Splats never match remaining segments",
+      "Static routes are excluded when a splat exists",
+      "Splats are matched only after a fixed timeout"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ranking prefers the most specific match; the catch-all splat is the least specific fallback.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 339,
+    "type": "theoretical",
+    "question": "When is Outlet context preferable to useRouteLoaderData for passing parent data to a deeply nested child?",
+    "options": [
+      "Outlet context replaces the child's own loader",
+      "Outlet context is for values a layout already renders, while useRouteLoaderData reads a specific ancestor loader by route id from anywhere",
+      "Outlet context transfers server secrets to the client",
+      "useRouteLoaderData only works in the root component"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both pass data down, but one is render-time context from a layout and the other is typed loader data addressed by route id.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "nested-routes",
+      "loaders"
+    ]
+  },
+  {
+    "id": 340,
+    "type": "theoretical",
+    "question": "What does the Scripts component emit in the root route?",
+    "options": [
+      "Set-Cookie headers for sessions",
+      "Meta title tags for the current page",
+      "Navigation link elements for every route",
+      "The script tags needed to hydrate the framework app and load its client bundles"
+    ],
+    "correctIndex": 3,
+    "explanation": "Scripts renders the framework's client entry scripts so the server-rendered document hydrates.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "meta-and-headers"
+    ]
+  },
+  {
+    "id": 341,
+    "type": "theoretical",
+    "question": "What server value does framework context usually carry into loaders in an adapter-hosted app?",
+    "options": [
+      "The browser's localStorage contents",
+      "The component props of the root route",
+      "A generated TypeScript type object",
+      "Platform-specific values from entry.server, such as environment bindings or request context supplied by the host"
+    ],
+    "correctIndex": 3,
+    "explanation": "Context is the server-defined channel for host values like Cloudflare env or Node server options.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "deployment"
+    ]
+  },
+  {
+    "id": 342,
+    "type": "theoretical",
+    "question": "What does returning data(payload, { status: 400 }) from an action communicate differently from throwing a 400 Response?",
+    "options": [
+      "Both always fill useActionData identically",
+      "Throwing sends the payload to the action's component",
+      "Returning data always triggers an ErrorBoundary",
+      "The returned payload reaches useActionData/fetchers as action data, whereas a thrown response goes to error handling instead"
+    ],
+    "correctIndex": 3,
+    "explanation": "Validation failures are typically returned as data so the form can render field errors without crossing into the boundary.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "error-boundaries"
+    ]
+  },
+  {
+    "id": 343,
+    "type": "theoretical",
+    "question": "How do matched nested loaders avoid a sequential waterfall on navigation?",
+    "options": [
+      "The framework starts matched loaders in parallel and combines their results for the transition",
+      "Loaders run only after the previous route unmounts",
+      "The parent loader is skipped when a child exists",
+      "Each child loader waits for its parent component to mount"
+    ],
+    "correctIndex": 0,
+    "explanation": "Parallel loader execution prevents nesting depth from serializing every data request.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 344,
+    "type": "theoretical",
+    "question": "Why must a mutation never use a GET framework Form?",
+    "options": [
+      "Browsers block every GET submission",
+      "GET actions cannot read search params",
+      "GET requests are meant to be safe and cacheable reads; mutations belong in POST actions so they are not triggered by links, prefetches or crawlers",
+      "GET forms cannot contain input fields"
+    ],
+    "correctIndex": 2,
+    "explanation": "Using POST for mutations keeps semantics safe and prevents accidental state changes from retrieval requests.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 345,
+    "type": "theoretical",
+    "question": "How does fetcher.submit serialize a plain object submission?",
+    "options": [
+      "It encodes the object into the URL query string only",
+      "It builds FormData-style entries from the object (handling values such as strings and files) and sends them to the target action like a form post",
+      "It stores the object in the session cookie",
+      "It sends the object as a JSON body the action must parse as JSON"
+    ],
+    "correctIndex": 1,
+    "explanation": "fetcher.submit with an object mimics form fields, so actions consistently read entries via formData.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "forms"
+    ]
+  },
+  {
+    "id": 346,
+    "type": "theoretical",
+    "question": "How can React's useOptimistic complement framework optimistic UI patterns?",
+    "options": [
+      "It makes fetcher.formData unnecessary in every case",
+      "It can hold the provisional value while a transition/action is pending and revert automatically when the confirmed value settles",
+      "It replaces loaders with local state permanently",
+      "It encrypts optimistic values before sending them"
+    ],
+    "correctIndex": 1,
+    "explanation": "Framework pending sources such as fetcher.formData or navigation.formData can be reconciled with a provisional client value.",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "loaders"
+    ]
+  },
+  {
+    "id": 347,
+    "type": "theoretical",
+    "question": "Which failures can a route ErrorBoundary catch from clientLoader or clientAction?",
+    "options": [
+      "Errors thrown during client loading or client actions bubble to the nearest boundary like other route errors",
+      "Only server loader errors, never client errors",
+      "Client failures become redirects automatically",
+      "Client errors bypass all boundaries to the browser console"
+    ],
+    "correctIndex": 0,
+    "explanation": "Whether data comes from server or client exports, thrown errors propagate to the closest boundary in the branch.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 348,
+    "type": "theoretical",
+    "question": "What do headers() arguments actionHeaders and loaderHeaders represent?",
+    "options": [
+      "Request headers sent by the browser only",
+      "Generated TypeScript declarations",
+      "Headers returned by matched actions and loaders that the route can forward or override in the document response",
+      "Component props passed to the root"
+    ],
+    "correctIndex": 2,
+    "explanation": "The headers export merges what loaders and actions set, so document responses can preserve cache or cookie headers.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "actions"
+    ]
+  },
+  {
+    "id": 349,
+    "type": "theoretical",
+    "question": "Why is a cookie session unsuitable for large or sensitive payloads?",
+    "options": [
+      "Cookies are size-limited and, when merely signed, readable by the client, so large or secret data belongs in server storage keyed by an id",
+      "Cookies cannot store any string values",
+      "Signed cookies are encrypted with the server key",
+      "Browsers send cookies only to same-origin fetches"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cookie storage trades server state for a signed cookie carrying data, with capacity and confidentiality limits.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 350,
+    "type": "theoretical",
+    "question": "What does generated Route.ActionArgs typing give an action beyond request?",
+    "options": [
+      "A client-side session store",
+      "Automatic HTML escaping of form fields",
+      "Runtime validation of submitted passwords",
+      "Typed params for the action's route so accessing action params is checked against the route definition"
+    ],
+    "correctIndex": 3,
+    "explanation": "ActionArgs ties params and request typing to the configured route, complementing the inferred return type.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "actions"
+    ]
+  },
+  {
+    "id": 351,
+    "type": "practical",
+    "question": "Given route(\"teams/:teamId\", \"team.tsx\", [index(\"team-home.tsx\")]) and a visit to /teams/9, what renders and what is params.teamId in the index loader?",
+    "options": [
+      "params.teamId is the number 9 without conversion",
+      "The URL 404s because an index route has no segment",
+      "Only the parent renders, because index routes have no loader",
+      "The index child renders inside the team layout, and params.teamId is \"9\""
+    ],
+    "correctIndex": 3,
+    "explanation": "An index child matches the parent path exactly, and dynamic params are exposed as strings from the URL.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 352,
+    "type": "practical",
+    "question": "Given a loader: export function loader({ params }) { return { slug: params.slug }; } for /blog/hello-world, what does the component receive?",
+    "options": [
+      "loaderData.slug is undefined because loaders cannot read slugs",
+      "loaderData.slug is \"hello-world\"",
+      "loaderData.slug is /blog/hello-world",
+      "loaderData.slug is a number parsed from the slug"
+    ],
+    "correctIndex": 1,
+    "explanation": "The dynamic segment value is passed through params unchanged as a string.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "routing"
+    ]
+  },
+  {
+    "id": 353,
+    "type": "practical",
+    "question": "Given: const { isActive, isPending } = ... on a NavLink implemented as className={({isActive,isPending})=>isPending?\"pending\":isActive?\"active\":\"\"} to /settings while navigating to /settings, what class shows during the transition?",
+    "options": [
+      "No class, because NavLink disables pending styling",
+      "The active class only, because pending is never reported",
+      "A server-generated class from the loader",
+      "The pending class while the navigation is in flight"
+    ],
+    "correctIndex": 3,
+    "explanation": "NavLink's render-prop state distinguishes an in-flight target (pending) from the current location (active).",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "routing"
+    ]
+  },
+  {
+    "id": 354,
+    "type": "practical",
+    "question": "Given <Form method=\"get\" action=\"/search\"><input name=\"q\" value=\"rain boots\"/></Form> submitted, what URL is produced?",
+    "options": [
+      "/search?q=rain+boots (URL-encoded query string)",
+      "/search#rain+boots as a fragment only",
+      " /search/rain boots as a path segment",
+      "A POST to /search with a JSON body"
+    ],
+    "correctIndex": 0,
+    "explanation": "GET form submission serializes named fields into the query string of the action URL.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "navigation"
+    ]
+  },
+  {
+    "id": 355,
+    "type": "practical",
+    "question": "Given: export function shouldRevalidate({ formAction }) { return formAction === \"/posts\"; } after an action posts to /comments, what happens to this loader?",
+    "options": [
+      "It re-runs only on the server",
+      "It is replaced by the action result in the component",
+      "It does not revalidate for that /comments action",
+      "It always revalidates because an action ran"
+    ],
+    "correctIndex": 2,
+    "explanation": "formAction lets shouldRevalidate scope revalidation to mutations from a particular route.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "actions"
+    ]
+  },
+  {
+    "id": 356,
+    "type": "practical",
+    "question": "Given ErrorBoundary code: if (isRouteErrorResponse(error)) return <p>{error.status}: {error.data?.title}</p>; and a thrown data({title:\"No entry\"},{status:404}), what renders?",
+    "options": [
+      "A generic stack trace page",
+      "The loader component with partial data",
+      "404: undefined because error.data is never available",
+      "404: No entry"
+    ],
+    "correctIndex": 3,
+    "explanation": "data() thrown responses carry their payload on error.data for the boundary to display.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "loaders"
+    ]
+  },
+  {
+    "id": 357,
+    "type": "practical",
+    "question": "Given a session cookie signed with createCookieSessionStorage and session.get(\"theme\") where no cookie was sent, what does get return?",
+    "options": [
+      "null cookie header error thrown by getSession",
+      "undefined, because the new empty session has no theme value",
+      "The serialized cookie string itself",
+      "\"dark\" as a framework default"
+    ],
+    "correctIndex": 1,
+    "explanation": "A missing cookie yields a fresh session; absent keys read as undefined.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 358,
+    "type": "practical",
+    "question": "Given a loader returning data(post, { status: 200, headers: { \"Cache-Control\": \"private, no-store\" } }) for an owner's draft, a shared CDN should do what?",
+    "options": [
+      "Not store or replay the response for other users, because private/no-store forbids shared caching",
+      "Forward it to every visitor with a browser cookie",
+      "Strip the status to 304",
+      "Cache it publicly keyed only by URL"
+    ],
+    "correctIndex": 0,
+    "explanation": "Private/no-store cache headers protect personalized loader responses from shared caches.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "authentication"
+    ]
+  },
+  {
+    "id": 359,
+    "type": "practical",
+    "question": "Given: <Suspense fallback={<p>Loading…</p>}><Await resolve={loaderData.post}>{(post)=><h1>{post.title}</h1>}</Await></Suspense> before the promise resolves, what shows?",
+    "options": [
+      "The fallback paragraph, then the title when the streamed value arrives",
+      "The h1 with an undefined title",
+      "A blank page until the whole document finishes",
+      "An ErrorBoundary because promises are errors"
+    ],
+    "correctIndex": 0,
+    "explanation": "Await reveals children only after its promise resolves; Suspense shows the fallback meanwhile.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "loaders"
+    ]
+  },
+  {
+    "id": 360,
+    "type": "practical",
+    "question": "Given a fetcher: const f = useFetcher(); f.submit({title:\"Hi\"},{method:\"post\",action:\"/posts\"}); while f.state===\"submitting\" and after it becomes idle with returned data {id:7}, what does the component see?",
+    "options": [
+      "f.formData stays {id:7} after idle",
+      "f.data is {id:7} during submitting and formData clears only on unmount",
+      "The route useActionData receives {id:7} automatically",
+      "During submitting f.formData has title Hi; after idle f.data is {id:7}"
+    ],
+    "correctIndex": 3,
+    "explanation": "fetcher.formData is the in-flight submission, while fetcher.data holds the settled action result.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "actions"
+    ]
+  },
+  {
+    "id": 361,
+    "type": "practical",
+    "question": "Given <input type=\"hidden\" name=\"role\" value=\"admin\"/> on a signup form where a normal user submits, a secure action must do what?",
+    "options": [
+      "Reject every form containing hidden inputs",
+      "Store role in the session cookie as proof",
+      "Ignore the hidden role for authorization and assign the default user role server-side",
+      "Trust role=admin because hidden fields are server-set"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hidden fields are still client-controlled on submission, so privilege decisions must be made server-side.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "authentication"
+    ]
+  },
+  {
+    "id": 362,
+    "type": "practical",
+    "question": "Given elements: items.map(item => { const pending = fetcher.formData?.get(\"id\") === item.id && fetcher.state!==\"idle\"; return <li className={pending?\"deleting\":\"\"}>}), during a delete POST for item 3, which row is marked?",
+    "options": [
+      "Every row, because fetcher state is page-global styling",
+      "Only the row whose id matches the submitted formData id",
+      "No row, because formData is unavailable during submitting",
+      "The first row always, regardless of id"
+    ],
+    "correctIndex": 1,
+    "explanation": "Matching fetcher.formData against the item id scopes optimistic styling to the affected row.",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "fetchers"
+    ]
+  },
+  {
+    "id": 363,
+    "type": "practical",
+    "question": "Given a layout: <Outlet context={{ section: \"Billing\" }} /> and a child reading useOutletContext(), what does the child receive?",
+    "options": [
+      "undefined because context cannot cross routes",
+      "The parent loader data automatically",
+      "{ section: \"Billing\" } from the nearest ancestor Outlet context",
+      "The child's own loader data instead"
+    ],
+    "correctIndex": 2,
+    "explanation": "Outlet context passes render-time values from a layout to nested children.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "nested-routes",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 364,
+    "type": "practical",
+    "question": "Given a route with only clientLoader (no server loader) and a HydrationFallback, on the first client render before deferred client data is ready, what shows?",
+    "options": [
+      "The default component with undefined loaderData",
+      "An ErrorBoundary because no loader exists",
+      "The HydrationFallback UI",
+      "A server-rendered component from the clientLoader file"
+    ],
+    "correctIndex": 2,
+    "explanation": "HydrationFallback covers the gap before clientLoader data is available during hydration.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "loaders"
+    ]
+  },
+  {
+    "id": 365,
+    "type": "practical",
+    "question": "Given: if (isRouteErrorResponse(error) && error.status===400) return <p>{error.data.field} is invalid</p>; for a thrown data({field:\"email\"},{status:400}), output is what?",
+    "options": [
+      "\"email is invalid\"",
+      "The route component with the error payload as loaderData",
+      "A 500 stack trace, because 400 is not an error response",
+      "A redirect to the form action"
+    ],
+    "correctIndex": 0,
+    "explanation": "Boundaries can branch on both the narrowed status and the thrown data payload.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "typescript"
+    ]
+  },
+  {
+    "id": 366,
+    "type": "practical",
+    "question": "Given headers({ loaderHeaders }) { const h = new Headers(loaderHeaders); h.set(\"X-Request-Id\", \"abc\"); return h; } on a matched route, document responses gain what?",
+    "options": [
+      "Loader headers plus X-Request-Id: abc",
+      "Only X-Request-Id, because Headers construction discards loader headers",
+      "A Set-Cookie header automatically",
+      "The request method as a header"
+    ],
+    "correctIndex": 0,
+    "explanation": "Copying loaderHeaders into a new Headers object preserves them while adding new entries.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "caching"
+    ]
+  },
+  {
+    "id": 367,
+    "type": "practical",
+    "question": "Given: return redirect(\"/dashboard\", { headers: { \"Set-Cookie\": await commitSession(session, { maxAge: 60*60*24 }) } }) after login, what does the browser send next?",
+    "options": [
+      "The password used at login",
+      "The full session object as a query param",
+      "The session cookie until it expires after one day (if still valid)",
+      "No cookie, because redirect responses cannot set cookies"
+    ],
+    "correctIndex": 2,
+    "explanation": "commitSession serializes the session into Set-Cookie with the chosen lifetime on the redirect response.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "authentication"
+    ]
+  },
+  {
+    "id": 368,
+    "type": "practical",
+    "question": "Given createCookie(\"prefs\") and await prefs.parse(request.headers.get(\"Cookie\")) where the cookie header contains prefs=dark, what is returned?",
+    "options": [
+      "\"dark\", the parsed cookie value",
+      "A new cookie to set",
+      "The entire Cookie header string",
+      "undefined, because parse only works on responses"
+    ],
+    "correctIndex": 0,
+    "explanation": "createCookie pairs serialize (response) with parse (request) for the same named cookie.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 369,
+    "type": "practical",
+    "question": "Given a protected loader: const user = await getUser(request); if (!user) throw redirect(\"/login?next=/admin\"); for an anonymous /admin request, the result is what?",
+    "options": [
+      "A redirect to /login?next=/admin",
+      "The admin component with user undefined",
+      "An ErrorBoundary page with status 401 always",
+      "Cached admin HTML for the next visitor"
+    ],
+    "correctIndex": 0,
+    "explanation": "Guarding in the loader before returning data sends anonymous users to login.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "loaders"
+    ]
+  },
+  {
+    "id": 370,
+    "type": "practical",
+    "question": "Given an upload action: const file = fd.get(\"avatar\"); if (!(file instanceof File)) return data({error:\"Avatar required\"},{status:400}); with no file chosen, useActionData receives what?",
+    "options": [
+      "undefined, because validation needs a throw",
+      "A File entry named avatar",
+      "An ErrorBoundary 400 page, because returning data() throws",
+      "{ error: \"Avatar required\" } as action data with a 400 response"
+    ],
+    "correctIndex": 3,
+    "explanation": "Returning data() (not throwing) delivers validation errors to the form's action data.",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "actions"
+    ]
+  },
+  {
+    "id": 371,
+    "type": "practical",
+    "question": "Given a loader: const fast = await getFast(); return { fast, slow: getSlow() }; with <Await resolve={slow}> in Suspense, initial streamed HTML contains what?",
+    "options": [
+      "Only the slow content, because fast data is deferred",
+      "A client redirect to reload the page",
+      "Nothing until getSlow resolves, because returning a promise field blocks",
+      "The shell/fast content with the slow section fallback showing"
+    ],
+    "correctIndex": 3,
+    "explanation": "Awaiting only fast data lets the response flush early while the returned slow promise streams later.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 372,
+    "type": "practical",
+    "question": "Given: const data = useLoaderData<typeof loader>(); with loader returning { user: { id: 1, name: \"Ada\" } }, data.user.name is typed as what?",
+    "options": [
+      "string, inferred from the loader's return type",
+      "number, because names are coerced",
+      "any with no checking under any circumstances",
+      "unknown, because useLoaderData erases types"
+    ],
+    "correctIndex": 0,
+    "explanation": "The typeof loader generic carries the loader return shape into the component.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "loaders"
+    ]
+  },
+  {
+    "id": 373,
+    "type": "practical",
+    "question": "Given an action: return data({ errors: { title: \"Required\" } }, { status: 422 }); posted by a fetcher, what does fetcher.data hold?",
+    "options": [
+      "{ errors: { title: \"Required\" } }, with the response status 422",
+      "An ErrorBoundary render, because 4xx returned data throws",
+      "The loader data of the current page unchanged as fetcher.data",
+      "undefined, because only 200 data reaches fetchers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Returned (not thrown) action payloads land in fetcher.data regardless of the chosen status.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "fetchers"
+    ]
+  },
+  {
+    "id": 374,
+    "type": "practical",
+    "question": "Given const revalidator = useRevalidator(); revalidator.revalidate(); at idle, what transitions occur?",
+    "options": [
+      "state becomes loading while matched loaders rerun, then idle with fresh data",
+      "The current route unmounts and a new document loads",
+      "Only the root loader reruns, never the current route",
+      "state becomes submitting because a POST is sent"
+    ],
+    "correctIndex": 0,
+    "explanation": "Manual revalidation reruns applicable loaders without a navigation or mutation.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "fetchers"
+    ]
+  },
+  {
+    "id": 375,
+    "type": "practical",
+    "question": "Given two components each calling useFetcher({ key: \"cart\" }) and one submits, what state do both see?",
+    "options": [
+      "Only the submitting component updates; the other throws",
+      "The key is ignored unless a Form uses it",
+      "The same shared fetcher state, including fetcher.data after it settles",
+      "Two independent states because each hook call is isolated"
+    ],
+    "correctIndex": 2,
+    "explanation": "Equal fetcher keys intentionally share one fetcher across components.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 376,
+    "type": "practical",
+    "question": "Given route(\"docs/*\", \"docs.tsx\") and URL /docs, the splat param \"*\" in the loader is what?",
+    "options": [
+      "undefined is thrown as a routing error",
+      "An empty string for the unmatched remainder",
+      "\"docs\" because the prefix is captured",
+      "null, and the route 404s"
+    ],
+    "correctIndex": 1,
+    "explanation": "A splat can match zero segments, yielding an empty remainder capture.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "loaders"
+    ]
+  },
+  {
+    "id": 377,
+    "type": "practical",
+    "question": "Given export function loader() { return redirect(\"/login\"); } (returned, not thrown) invoked by a client-side Link navigation, what happens?",
+    "options": [
+      "The router follows it as a navigation redirect to /login",
+      "The redirect is ignored because returns only work on documents",
+      "The component renders the Response object as loaderData",
+      "An ErrorBoundary renders the redirect"
+    ],
+    "correctIndex": 0,
+    "explanation": "Returned redirects from loaders are honored by the router for both document and client navigations.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "navigation"
+    ]
+  },
+  {
+    "id": 378,
+    "type": "practical",
+    "question": "Given a NavLink to=\"/\" without the end prop at location /invoices, is the link active?",
+    "options": [
+      "Yes, because \"/\" prefix-matches every path unless end restricts it",
+      "Only after a loader redirect",
+      "No, because root links are never active elsewhere",
+      "Only if prefetch is enabled"
+    ],
+    "correctIndex": 0,
+    "explanation": "Without end, NavLink active matching is prefix-based, so the root link matches nested paths.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "routing"
+    ]
+  },
+  {
+    "id": 379,
+    "type": "practical",
+    "question": "Given nested routes parent :teamId and child :memberId with conflicting param name :id on both, useParams() in the child returns what for id?",
+    "options": [
+      "The parent id, because parents always win",
+      "Both ids joined with a slash",
+      "undefined, because conflicts remove the param",
+      "The child's (deeper) id value wins for the merged params"
+    ],
+    "correctIndex": 3,
+    "explanation": "Params merge down the branch and deeper matches override shallower ones on conflicts.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "nested-routes",
+      "routing"
+    ]
+  },
+  {
+    "id": 380,
+    "type": "practical",
+    "question": "Given const navigate = useNavigate(); navigate(-1); in a browser with history, what happens?",
+    "options": [
+      "It reloads the document from the server",
+      "It submits the nearest form",
+      "It navigates back one history entry",
+      "It navigates to route index -1, which 404s"
+    ],
+    "correctIndex": 2,
+    "explanation": "Negative deltas move through history like the browser back button.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "forms"
+    ]
+  },
+  {
+    "id": 381,
+    "type": "practical",
+    "question": "Given useRouteLoaderData(\"root\") in a deep child where the root loader returned { shop: \"Books\" }, what is returned?",
+    "options": [
+      "undefined, because only ancestors can be addressed",
+      "{ shop: \"Books\" }, addressed by the root route id",
+      "The action data of the root",
+      "The child's own loader data"
+    ],
+    "correctIndex": 1,
+    "explanation": "Route loader data can be read by route id from any descendant (or the route itself).",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 382,
+    "type": "practical",
+    "question": "Given an action: const fd = await request.formData(); return { kind: typeof fd.get(\"note\") }; with a text input note=hi, kind is what?",
+    "options": [
+      "\"object\" for all FormData entries",
+      "\"string\"",
+      "\"File\", because every field becomes a File",
+      "undefined, because typeof strings is hidden"
+    ],
+    "correctIndex": 1,
+    "explanation": "Text fields are strings in FormData; only file inputs produce File entries.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 383,
+    "type": "practical",
+    "question": "Given Route.ComponentProps in a component destructuring actionData where the action returns data({error:\"Bad\"},{status:400}), actionData.error is typed from what?",
+    "options": [
+      "The loader return type only",
+      "window.location search params",
+      "The inferred return shape of the route's action",
+      "A manually declared global interface"
+    ],
+    "correctIndex": 2,
+    "explanation": "ComponentProps ties actionData to the action's inferred return type.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "actions"
+    ]
+  },
+  {
+    "id": 384,
+    "type": "practical",
+    "question": "Given <Form method=\"post\" encType=\"multipart/form-data\"> with <input type=\"file\" name=\"photo\"> and JS disabled, the action receives the photo as what?",
+    "options": [
+      "A JSON field in the query string",
+      "A base64 string automatically inserted by the browser",
+      "A File entry readable after parsing the multipart body in the action",
+      "Nothing, because uploads require JavaScript"
+    ],
+    "correctIndex": 2,
+    "explanation": "Native multipart submission carries file parts that the server action parses without JS.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "file-uploads"
+    ]
+  },
+  {
+    "id": 385,
+    "type": "practical",
+    "question": "Given: const f = useFetcher(); f.load(\"/api/stats\"); twice in quick succession on the same fetcher, what happens to the first load?",
+    "options": [
+      "The routes merge both responses into one object",
+      "The second call throws synchronously",
+      "Both loads race and the slower always overwrites",
+      "The later load supersedes/cancels the earlier pending load state for that fetcher"
+    ],
+    "correctIndex": 3,
+    "explanation": "A single fetcher tracks one in-flight load/submission, so a new load replaces the pending one.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "loaders"
+    ]
+  },
+  {
+    "id": 386,
+    "type": "practical",
+    "question": "Given a blocker: const blocker = useBlocker(dirty); if (blocker.state===\"blocked\") render a confirm that calls blocker.proceed(), what does proceed do?",
+    "options": [
+      "Allows the blocked navigation to continue",
+      "Submits the form automatically",
+      "Resets the route to its loader data",
+      "Throws a redirect Response"
+    ],
+    "correctIndex": 0,
+    "explanation": "proceed() releases the intercepted navigation; reset() would cancel it.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "forms"
+    ]
+  },
+  {
+    "id": 387,
+    "type": "practical",
+    "question": "Given form fields submitted in DOM order name, email, name again, request.formData().entries() yields what order?",
+    "options": [
+      "Alphabetical order by field name",
+      "Reverse order of the inputs",
+      "Only unique names, deduplicated",
+      "Entries in submission/DOM order: name, email, then name again"
+    ],
+    "correctIndex": 3,
+    "explanation": "FormData preserves the order fields were appended/submitted.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 388,
+    "type": "practical",
+    "question": "Given a root route that renders <Outlet/> but omits <Scripts/>, what breaks after SSR?",
+    "options": [
+      "Sessions cannot be read by loaders",
+      "Meta tags are duplicated",
+      "The page renders server HTML but does not hydrate/run the client framework bundles",
+      "Loaders stop running on the server"
+    ],
+    "correctIndex": 2,
+    "explanation": "Scripts loads the client entry; without it, interactivity and client routing never start.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "deployment"
+    ]
+  },
+  {
+    "id": 389,
+    "type": "practical",
+    "question": "Given meta() on parent returning [{title:\"Docs\"}] and child returning [{title:\"Intro\"}], the document title is what?",
+    "options": [
+      "\"Intro\" from the deeper matched route",
+      "No title, because duplicate titles cancel out",
+      "Both titles concatenated with a pipe by default",
+      "\"Docs\", because parents always win meta merging"
+    ],
+    "correctIndex": 0,
+    "explanation": "Deeper meta entries override ancestor entries for the same descriptor such as title.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 390,
+    "type": "practical",
+    "question": "Given a headers export returning { \"Cache-Control\": \"no-store\" } on an authenticated dashboard route, a browser/proxy response is treated how?",
+    "options": [
+      "Stripped of Set-Cookie headers",
+      "Converted to a 304 automatically",
+      "Publicly cached for everyone at the URL",
+      "Not stored by caches that honor no-store, so personalized data is refetched/revalidated per rules"
+    ],
+    "correctIndex": 3,
+    "explanation": "no-store forbids storing the response, protecting personalized content.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "authentication"
+    ]
+  },
+  {
+    "id": 391,
+    "type": "practical",
+    "question": "Given two deferred fields awaited by separate <Await> boundaries inside separate <Suspense> fallbacks, a slow second field delays what?",
+    "options": [
+      "The entire document until the client loads JS",
+      "Only its own boundary's fallback; the first section can reveal earlier",
+      "Both sections, because one loader promise blocks all",
+      "The headers export result"
+    ],
+    "correctIndex": 1,
+    "explanation": "Separate Suspense/Await boundaries stream independently.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "loaders"
+    ]
+  },
+  {
+    "id": 392,
+    "type": "practical",
+    "question": "Given a cookie created with serialize(\"dark\", { httpOnly: true }) for a UI-only preference that client JS must read, what is the problem?",
+    "options": [
+      "httpOnly cookies cannot be sent by the browser",
+      "The cookie expires immediately",
+      "httpOnly cookies are invisible to document.cookie, so client JS cannot read the preference value",
+      "The value is encrypted and unreadable by parse()"
+    ],
+    "correctIndex": 2,
+    "explanation": "httpOnly is a security attribute for secrets; readable preferences should not set it.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 393,
+    "type": "practical",
+    "question": "Given a login action that verifies a password then sets userId and returns redirect(\"/dashboard\"), the dashboard loader identifies the user from what?",
+    "options": [
+      "The session cookie sent with the dashboard request, read via getSession",
+      "The password field cached by the browser",
+      "A query param added by the redirect helper",
+      "localStorage written by the action"
+    ],
+    "correctIndex": 0,
+    "explanation": "The committed session cookie carries identity to subsequent loader requests.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "sessions"
+    ]
+  },
+  {
+    "id": 394,
+    "type": "practical",
+    "question": "Given <input type=\"file\" accept=\"image/png\"> and a curl upload of a shell script renamed photo.png to the action, a secure action relies on what?",
+    "options": [
+      "The browser blocking curl uploads",
+      "The accept attribute enforced by the server",
+      "The filename extension as proof of content",
+      "Server-side size/type/content validation, because accept is only a picker hint"
+    ],
+    "correctIndex": 3,
+    "explanation": "Client hints can be bypassed; uploads must be validated and handled safely server-side.",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "authentication"
+    ]
+  },
+  {
+    "id": 395,
+    "type": "practical",
+    "question": "Given a loader for a public sitemap returning new Response(xml, { headers: { \"Content-Type\": \"application/xml\", \"Cache-Control\": \"public, max-age=3600\" } }), how may a CDN treat repeat requests?",
+    "options": [
+      "It converts XML to JSON for visitors",
+      "It may serve the cached sitemap for up to an hour without hitting the origin",
+      "It must hit the origin every request because XML cannot cache",
+      "It sets a session cookie on the response"
+    ],
+    "correctIndex": 1,
+    "explanation": "Public cache headers on a resource response allow shared caching for the stated lifetime.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 396,
+    "type": "practical",
+    "question": "Given <Await resolve={data.item} errorElement={<p>Failed</p>}> style handling where the promise rejects and a surrounding ErrorBoundary exists, what renders?",
+    "options": [
+      "A redirect to the loader URL",
+      "The item with undefined fields",
+      "The fallback forever, because rejection is treated as pending",
+      "The boundary/error UI for that section rather than the item content"
+    ],
+    "correctIndex": 3,
+    "explanation": "A rejected deferred promise surfaces as an error in its boundary instead of resolved content.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "error-boundaries"
+    ]
+  },
+  {
+    "id": 397,
+    "type": "practical",
+    "question": "Given entry code for a fetch platform: export default { fetch(request, env) { return handler(request, { env }); } } adapted from the framework build, loaders access env how?",
+    "options": [
+      "Via window.env in the browser",
+      "Via the context supplied to the request handler by the server entry",
+      "Via the session cookie value",
+      "Via a meta tag rendered by the root"
+    ],
+    "correctIndex": 1,
+    "explanation": "Platform bindings are passed as server context, not shipped in client HTML.",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "loaders"
+    ]
+  },
+  {
+    "id": 398,
+    "type": "practical",
+    "question": "Given loaderData typed as { user: { name: string } | null } and code loaderData.user.name without a guard for a guest (user null), runtime result is what?",
+    "options": [
+      "TypeScript inserts a runtime null check automatically",
+      "The loader is rerun until user is non-null",
+      "The name renders as empty text safely",
+      "A TypeError at render, caught by the nearest ErrorBoundary"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nullable inferred types require narrowing/guards; types alone do not change runtime values.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "error-boundaries"
+    ]
+  },
+  {
+    "id": 399,
+    "type": "practical",
+    "question": "Given action code: const fd = await request.formData(); const tags = fd.getAll(\"tag\"); with tag=a&tag=b submitted, tags is what?",
+    "options": [
+      "\"a,b\" as a single string",
+      "[\"a\", \"b\"] in submission order",
+      "\"b\" only, because later values overwrite in getAll",
+      "A File list for text inputs"
+    ],
+    "correctIndex": 1,
+    "explanation": "getAll collects every entry for a repeated field name.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 400,
+    "type": "practical",
+    "question": "Given shouldRevalidate({ actionResult }) { return actionResult !== undefined; } after a fetcher POST returns data to another route, current page loaders do what?",
+    "options": [
+      "They never revalidate after fetcher posts",
+      "They redirect to the fetcher action URL",
+      "They revalidate because an action result is present for the revalidation decision",
+      "Only the fetcher's target route component rerenders"
+    ],
+    "correctIndex": 2,
+    "explanation": "Action results trigger the shouldRevalidate check for affected loaders.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "fetchers"
+    ]
+  },
+  {
+    "id": 401,
+    "type": "theoretical",
+    "question": "In React Router v7, what distinguishes declarative, data and framework modes?",
+    "options": [
+      "Framework mode is only for CSS, data mode only for databases",
+      "Declarative mode requires a server entry per route",
+      "Declarative mode is a router alone, data mode adds loaders/actions with a router instance, and framework mode adds routes config, SSR and file/entry conventions",
+      "They are three names for the same SPA setup"
+    ],
+    "correctIndex": 2,
+    "explanation": "The modes layer capabilities: routing primitives, then data APIs, then the full framework conventions and SSR pipeline.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 402,
+    "type": "theoretical",
+    "question": "What happens to sibling pages when a child route throws and no child ErrorBoundary exists?",
+    "options": [
+      "The whole app redirects to the root route",
+      "Siblings are prerendered without the child",
+      "Only the child text becomes blank and siblings keep rendering errors",
+      "The error bubbles to the nearest ancestor ErrorBoundary, replacing that subtree's rendering"
+    ],
+    "correctIndex": 3,
+    "explanation": "Boundary propagation replaces the nearest boundary's subtree, which may be in a parent layout.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 403,
+    "type": "theoretical",
+    "question": "What is the client entry responsible for in framework mode?",
+    "options": [
+      "Storing passwords in cookies",
+      "Defining every route's loader",
+      "Serving static assets from disk",
+      "Bootstrapping hydration of the server-rendered app or starting the SPA, using the framework's client runtime"
+    ],
+    "correctIndex": 3,
+    "explanation": "entry.client creates the client router/hydration over the rendered document.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "deployment"
+    ]
+  },
+  {
+    "id": 404,
+    "type": "theoretical",
+    "question": "How do preventScrollReset on a Link and ScrollRestoration interact?",
+    "options": [
+      "Both always force scroll to the top",
+      "ScrollRestoration only applies to external URLs",
+      "preventScrollReset asks that specific navigation not reset scroll, while ScrollRestoration otherwise manages restoring/resetting positions",
+      "preventScrollReset disables Link navigation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Per-navigation options can opt out of the default scroll behavior managed at the root.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 405,
+    "type": "theoretical",
+    "question": "Why can client navigation reuse loader data for a route instead of refetching every time?",
+    "options": [
+      "Browser cache stores loader JSON automatically",
+      "Client navigations skip loaders for all routes",
+      "The router's loader cache and shouldRevalidate decide freshness, so unchanged matched loaders need not rerun on every transition",
+      "Loaders are memoized forever after first load"
+    ],
+    "correctIndex": 2,
+    "explanation": "Revalidation rules balance freshness against refetch cost during client transitions.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 406,
+    "type": "theoretical",
+    "question": "What same-origin protection does the framework rely on for enhanced Form POSTs?",
+    "options": [
+      "It verifies submission origin/host characteristics for router-handled mutations, complementing SameSite cookies against cross-site POSTs",
+      "It requires a CAPTCHA on every form",
+      "It trusts hidden CSRF-looking fields alone",
+      "It disables POSTs from fetchers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Same-origin checks on mutation requests reduce cross-site forgery risk alongside cookie attributes.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 407,
+    "type": "theoretical",
+    "question": "What request pattern does single fetch use for client-side loader data?",
+    "options": [
+      "Data requests for matched routes are combined (typically via .data endpoints) instead of one request per route",
+      "WebSocket messages for every loader",
+      "One document request per route segment",
+      "Static JSON files generated per URL"
+    ],
+    "correctIndex": 0,
+    "explanation": "Batching matched loader data cuts round trips during client navigations.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "loaders"
+    ]
+  },
+  {
+    "id": 408,
+    "type": "theoretical",
+    "question": "What happens to an enhanced framework Form submission if JavaScript is enabled but the router action is missing?",
+    "options": [
+      "The loader creates the resource instead",
+      "The form is converted to a GET search",
+      "The submission reaches routing with no matching action and surfaces as an error/405-style failure rather than silently creating data",
+      "The browser invents a default action"
+    ],
+    "correctIndex": 2,
+    "explanation": "Actions must exist for POST targets; loaders handle reads, not mutations.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 409,
+    "type": "theoretical",
+    "question": "How is fetcher.load different from clicking a prefetched Link to the same GET route?",
+    "options": [
+      "They are identical including navigation",
+      "Link prefetch never calls loaders",
+      "fetcher.load always runs the target action",
+      "fetcher.load fetches that route's loader data into fetcher.data without navigating, while a Link transition replaces the page and runs matched loaders"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fetchers decouple data loading from navigation state and page replacement.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "loaders"
+    ]
+  },
+  {
+    "id": 410,
+    "type": "theoretical",
+    "question": "What happens to optimistic UI when an action returns validation errors as data instead of throwing?",
+    "options": [
+      "The submission settles with action data, optimistic pending values clear, and confirmed loader data drives the UI again",
+      "The page enters the ErrorBoundary for 400 data returns",
+      "Optimistic values persist until the user manually clears them",
+      "Loaders are skipped because validation failed"
+    ],
+    "correctIndex": 0,
+    "explanation": "Returning errors is a normal action result, so pending optimistic state resolves against server data.",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "actions"
+    ]
+  },
+  {
+    "id": 411,
+    "type": "theoretical",
+    "question": "Why should a root ErrorBoundary render Meta/Links/Scripts when it replaces the root layout?",
+    "options": [
+      "To hide the error status from users",
+      "To rerun the failing loader",
+      "To set session cookies on error pages",
+      "So error documents remain valid HTML pages with styles, head tags and hydration scripts where appropriate"
+    ],
+    "correctIndex": 3,
+    "explanation": "A root boundary is the document shell for its subtree errors and must emit a complete page.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 412,
+    "type": "theoretical",
+    "question": "What descriptor entries can meta() return for structured data beyond simple tags?",
+    "options": [
+      "HTTP status codes",
+      "Entries describing link and script elements as well as meta tags for the document head",
+      "Database column definitions",
+      "Only og:title strings"
+    ],
+    "correctIndex": 1,
+    "explanation": "Meta descriptors map to head elements the framework renders via the Meta component.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 413,
+    "type": "theoretical",
+    "question": "Why is signed-but-unencrypted cookie session data a privacy concern?",
+    "options": [
+      "Anyone holding the cookie can read its contents, even though they cannot forge valid signed data without the secret",
+      "Anyone can forge it without the secret",
+      "Signing encrypts it with a public key",
+      "Cookies are sent to every website by default"
+    ],
+    "correctIndex": 0,
+    "explanation": "Integrity signing is not confidentiality; secrets and personal data belong server-side.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 414,
+    "type": "theoretical",
+    "question": "What cookie attributes most directly harden a session cookie?",
+    "options": [
+      "Omitting the cookie name",
+      "Setting Domain to a public suffix",
+      "A large cookie value",
+      "HttpOnly, Secure (on HTTPS), SameSite and an appropriately scoped Path, plus expiry"
+    ],
+    "correctIndex": 3,
+    "explanation": "These attributes limit script access, transport exposure, cross-site sending and scope.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 415,
+    "type": "theoretical",
+    "question": "Why does password verification use a slow salted hash comparison rather than storing/comparing plaintext?",
+    "options": [
+      "Salted adaptive hashes resist offline guessing if the database leaks and avoid exposing reusable passwords",
+      "Plaintext comparison is faster so it is preferred",
+      "Hashing removes the need for login rate limiting entirely",
+      "Salts are stored as the session cookie"
+    ],
+    "correctIndex": 0,
+    "explanation": "Authentication stores verifiers, not passwords, and compares them with the hashing library.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "sessions"
+    ]
+  },
+  {
+    "id": 416,
+    "type": "theoretical",
+    "question": "What is the advantage of streaming a multipart upload handler to object storage instead of buffering in memory?",
+    "options": [
+      "Memory uploads are always rejected by browsers",
+      "Object storage removes the need for authorization checks",
+      "Streaming encrypts the file automatically",
+      "Large files need not be held entirely in server memory and can be stored as they arrive with size limits enforced during streaming"
+    ],
+    "correctIndex": 3,
+    "explanation": "Upload handlers can pipe parts to storage while enforcing limits, suiting larger files.",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "deployment"
+    ]
+  },
+  {
+    "id": 417,
+    "type": "theoretical",
+    "question": "How is HTTP caching of loader data different from the router's in-memory loader freshness?",
+    "options": [
+      "They are the same cache with two names",
+      "HTTP Cache-Control governs browsers/shared caches storing responses, while router freshness governs whether client navigations rerun loaders",
+      "Router freshness sets CDN headers automatically",
+      "HTTP caching reruns loaders on every hit"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both layers affect staleness but operate on different stores and triggers.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 418,
+    "type": "theoretical",
+    "question": "What flush order does streaming SSR produce for a deferred section?",
+    "options": [
+      "Streaming sends separate documents per section",
+      "The shell and resolved sections flush first, then later chunks replace Suspense fallbacks as promises resolve",
+      "All sections flush together only at the end",
+      "Deferred sections flush before the document head"
+    ],
+    "correctIndex": 1,
+    "explanation": "React streaming SSR emits fallbacks first and patches them as deferred data arrives.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "loaders"
+    ]
+  },
+  {
+    "id": 419,
+    "type": "theoretical",
+    "question": "How does a fetch-platform adapter typically receive environment bindings in framework mode?",
+    "options": [
+      "entry.server passes platform env/context into createRequestHandler, which exposes it to loaders/actions as context",
+      "Bindings are read from localStorage by loaders",
+      "Env values are rendered into Meta tags",
+      ".env files are bundled into client JS"
+    ],
+    "correctIndex": 0,
+    "explanation": "Host-provided values travel through server context, keeping secrets off the client.",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "loaders"
+    ]
+  },
+  {
+    "id": 420,
+    "type": "theoretical",
+    "question": "What does data() overload inference give TypeScript in a loader?",
+    "options": [
+      "Runtime validation that status matches payload",
+      "The returned payload type is inferred for loaderData while status/headers options remain separate from the payload",
+      "Erasure of the payload type to unknown",
+      "Automatic conversion of payload to a Response body type"
+    ],
+    "correctIndex": 1,
+    "explanation": "data() preserves payload inference for consumers while carrying response options.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "loaders"
+    ]
+  },
+  {
+    "id": 421,
+    "type": "theoretical",
+    "question": "What does useNavigation().state distinguish during transitions?",
+    "options": [
+      "idle when settled, loading while loaders for a navigation run, and submitting while a form/action submission is in flight",
+      "Only whether the document has finished downloading",
+      "Whether scroll restoration is enabled",
+      "Whether any fetcher exists on the page"
+    ],
+    "correctIndex": 0,
+    "explanation": "Navigation and form submission phases drive pending UI differently.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 422,
+    "type": "theoretical",
+    "question": "Why does a layout route need a stable id for useRouteLoaderData from children?",
+    "options": [
+      "Ids replace URL params entirely",
+      "Route ids address loader data in the router store, so children must reference the layout's actual id",
+      "Ids are generated from component display names at runtime",
+      "Stable ids let loaders skip revalidation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Addressing by id avoids ambiguity when several ancestors have loaders.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "nested-routes",
+      "loaders"
+    ]
+  },
+  {
+    "id": 423,
+    "type": "theoretical",
+    "question": "Which loader data wins on the client when both a server loader and clientLoader exist for a route?",
+    "options": [
+      "The browser chooses whichever finishes last",
+      "clientLoader always replaces server data before SSR",
+      "Framework rules use server loader data for SSR/hydration unless clientLoader.hydrate opts to load/replace it on the client",
+      "Both are merged field-by-field automatically"
+    ],
+    "correctIndex": 2,
+    "explanation": "clientLoader.hydrate is the explicit opt-in to client-side loading during hydration.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "loaders"
+    ]
+  },
+  {
+    "id": 424,
+    "type": "theoretical",
+    "question": "Can a clientLoader throw a redirect that the router follows?",
+    "options": [
+      "Yes, client-side loader errors and redirects participate in the same routing/error handling as other navigations",
+      "They must be caught in window.onerror",
+      "No, redirects only work from server loaders",
+      "Redirects from clientLoader are rendered as components"
+    ],
+    "correctIndex": 0,
+    "explanation": "Client loaders run inside the router, so thrown redirects are navigation signals.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "navigation"
+    ]
+  },
+  {
+    "id": 425,
+    "type": "theoretical",
+    "question": "What does an action returning a full Response (not data() or redirect()) deliver to a fetcher?",
+    "options": [
+      "The fetcher receives the response's parsed/body data according to framework handling, while document posts follow the response semantics",
+      "Only an ErrorBoundary can receive full Responses",
+      "Fetchers ignore all non-data() returns",
+      "Full Responses become session cookies"
+    ],
+    "correctIndex": 0,
+    "explanation": "Actions can return Responses directly; fetchers surface their data to fetcher.data.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "fetchers"
+    ]
+  },
+  {
+    "id": 426,
+    "type": "theoretical",
+    "question": "What arguments help shouldRevalidate avoid refetching a loader for an unrelated search change?",
+    "options": [
+      "The component's props object",
+      "The session cookie contents",
+      "currentUrl/nextUrl and form information let it return false when the change does not affect that loader's inputs",
+      "The browser's performance entries"
+    ],
+    "correctIndex": 2,
+    "explanation": "Context about URLs and submissions supports selective revalidation.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "loaders"
+    ]
+  },
+  {
+    "id": 427,
+    "type": "theoretical",
+    "question": "How should uncontrolled inputs be preferred in framework forms without a state library?",
+    "options": [
+      "Sync every keystroke into a cookie",
+      "Never give inputs name attributes",
+      "Require controlled inputs for all fields",
+      "Let the DOM hold values and read them from FormData in the action, re-rendering defaults from loader/action data when needed"
+    ],
+    "correctIndex": 3,
+    "explanation": "Native form state plus server action parsing is the progressive-enhancement baseline.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 428,
+    "type": "theoretical",
+    "question": "What is fetcher.data before any load or submit has completed?",
+    "options": [
+      "An empty object {} guaranteed by the framework",
+      "The current page loader data by default",
+      "undefined, until the fetcher successfully receives data",
+      "The submitted FormData object"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fetches populate fetcher.data only after a response settles.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 429,
+    "type": "theoretical",
+    "question": "How can an optimistic list show a pending item's real server id after success?",
+    "options": [
+      "Revalidated loader data replaces the temporary item, so rendering keys/ids should come from confirmed data once settled",
+      "Optimistic items keep temp ids forever",
+      "The temp id is rewritten in the cookie",
+      "The server adopts the temporary id as its primary key"
+    ],
+    "correctIndex": 0,
+    "explanation": "Confirmation swaps provisional identifiers for persisted ones from loader data.",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 430,
+    "type": "theoretical",
+    "question": "What renders for a deferred section while its promise is pending during SSR streaming?",
+    "options": [
+      "An ErrorBoundary because pending is an error",
+      "A blank document until hydration",
+      "The parent loader's whole page again",
+      "Its Suspense fallback in streamed HTML, replaced when the promise chunk arrives"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fallbacks are placeholders for pending streamed content.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "streaming"
+    ]
+  },
+  {
+    "id": 431,
+    "type": "theoretical",
+    "question": "When a leaf route returns no title meta and its parent returns one, which title wins?",
+    "options": [
+      "The root title always overrides all others",
+      "Titles are concatenated automatically",
+      "The parent title remains effective because meta merges down the branch and the leaf adds no override",
+      "No title element is emitted"
+    ],
+    "correctIndex": 2,
+    "explanation": "Merging fills missing leaf descriptors from ancestors.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 432,
+    "type": "theoretical",
+    "question": "Why must destroySession's result be sent to the browser, not just called on the server?",
+    "options": [
+      "The expired/cleared Set-Cookie header must reach the browser to remove/replace the stored session cookie",
+      "The server can revoke a cookie it never sends again",
+      "Calling it deletes the cookie from browser storage remotely",
+      "destroySession redirects automatically"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cookie deletion happens when the browser receives the expired Set-Cookie response header.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 433,
+    "type": "theoretical",
+    "question": "How do cookie parse and serialize pair in createCookie?",
+    "options": [
+      "serialize produces the Set-Cookie value for responses and parse reads the value back from request Cookie headers",
+      "Both only work in client components",
+      "parse sets expires automatically",
+      "serialize reads requests and parse writes responses"
+    ],
+    "correctIndex": 0,
+    "explanation": "The pair supports round-tripping a named cookie between server requests and responses.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 434,
+    "type": "theoretical",
+    "question": "After login, why issue a new session id instead of reusing the anonymous one?",
+    "options": [
+      "New ids make passwords shorter",
+      "Old ids cannot carry userId values",
+      "Browsers require a new cookie after redirect",
+      "A fresh authenticated id prevents fixation and limits the value of any pre-login cookie an attacker planted"
+    ],
+    "correctIndex": 3,
+    "explanation": "Rotating the session identifier at privilege change is standard session hygiene.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "cookies"
+    ]
+  },
+  {
+    "id": 435,
+    "type": "theoretical",
+    "question": "Why check magic bytes or sniffed content in addition to a declared upload content type?",
+    "options": [
+      "Declared types and extensions are attacker-controlled, so content inspection helps reject mismatched or dangerous files",
+      "Extensions change file contents",
+      "Browsers always lie about content types",
+      "Magic bytes set Cache-Control automatically"
+    ],
+    "correctIndex": 0,
+    "explanation": "Server validation should not trust client-supplied metadata alone.",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "authentication"
+    ]
+  },
+  {
+    "id": 436,
+    "type": "theoretical",
+    "question": "What do ETag/conditional requests add to a cacheable loader response?",
+    "options": [
+      "They replace Cache-Control entirely",
+      "They encrypt the loader payload",
+      "They force loaders to rerun on every request",
+      "Clients or caches can revalidate with If-None-Match and receive 304 when the representation is unchanged"
+    ],
+    "correctIndex": 3,
+    "explanation": "Validators let caches freshen entries cheaply without full payloads.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "loaders"
+    ]
+  },
+  {
+    "id": 437,
+    "type": "theoretical",
+    "question": "How does a rejected deferred promise inside <Await> surface compared with a loader throw?",
+    "options": [
+      "Deferred rejections are swallowed silently",
+      "Only loader throws can reach boundaries",
+      "Both are rendered by the nearest ErrorBoundary for that subtree after the rejection settles",
+      "Rejections become redirects to the same route"
+    ],
+    "correctIndex": 2,
+    "explanation": "Streaming errors still participate in boundary handling.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "error-boundaries"
+    ]
+  },
+  {
+    "id": 438,
+    "type": "theoretical",
+    "question": "What does prerendering buy a framework deployment for suitable routes?",
+    "options": [
+      "Every loader then runs at build time only",
+      "Prerendered pages cannot hydrate",
+      "Prerendering removes the need for adapters",
+      "Built HTML for known paths can be served statically/fast, with data routes still handled dynamically as configured"
+    ],
+    "correctIndex": 3,
+    "explanation": "Prerendered shells/pages trade runtime rendering for prebuilt output where appropriate.",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "routing"
+    ]
+  },
+  {
+    "id": 439,
+    "type": "theoretical",
+    "question": "Why prefer href() over template-string URLs for internal links?",
+    "options": [
+      "Template strings always break anchors",
+      "href() sets session cookies",
+      "Typed route helpers check route names/params against the config and encode params consistently",
+      "href() fetches data before navigation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Route-aware helpers reduce typos and mismatched params in links.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "navigation"
+    ]
+  },
+  {
+    "id": 440,
+    "type": "theoretical",
+    "question": "What code must stay out of a route component that is imported by client bundles?",
+    "options": [
+      "Plain utility functions with no server dependencies",
+      "Type-only imports",
+      "Server-only modules such as database clients and secrets, which belong in loaders/actions/entry server code",
+      "JSX elements"
+    ],
+    "correctIndex": 2,
+    "explanation": "Anything reachable from the client component graph may be bundled for the browser.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "route-modules",
+      "loaders"
+    ]
+  },
+  {
+    "id": 441,
+    "type": "theoretical",
+    "question": "How do server-only environment variables stay secret in framework mode?",
+    "options": [
+      "Meta tags carry them to hydration",
+      "Loaders run in the browser with env stripped",
+      "They are read in server entry/loaders/actions, while client bundles only receive explicitly serialized public values",
+      "They are hidden by renaming them in Vite config client exposure"
+    ],
+    "correctIndex": 2,
+    "explanation": "Server execution context is the boundary; client code must not import secret-bearing modules.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "deployment"
+    ]
+  },
+  {
+    "id": 442,
+    "type": "theoretical",
+    "question": "How can duplicate mutation retries be reduced beyond disabling a submit button?",
+    "options": [
+      "Server actions should be idempotent or uniqueness-guarded, because disabled buttons do not stop retries, double clicks across tabs, or malicious reposts",
+      "Loaders deduplicate POST fetches automatically",
+      "Disabling the button guarantees one POST ever",
+      "Cookies prevent duplicate submissions"
+    ],
+    "correctIndex": 0,
+    "explanation": "Client disabling is UX polish; correctness needs server-side idempotency/uniqueness checks.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 443,
+    "type": "theoretical",
+    "question": "Does a fetcher GET load normally trigger loader revalidation of the current page?",
+    "options": [
+      "Only fetcher.load to the current route navigates",
+      "Every fetcher.load revalidates all matched loaders",
+      "No, loading data into fetcher.data does not by itself revalidate current page loaders; mutations (action results) drive revalidation",
+      "Loads always clear actionData"
+    ],
+    "correctIndex": 2,
+    "explanation": "fetcher.load is a read into isolated fetcher state, unlike a POST action completion.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 444,
+    "type": "theoretical",
+    "question": "What key strategy suits optimistic items before the server assigns ids?",
+    "options": [
+      "Use the array index forever as the id",
+      "Use the submitted title text as the only key",
+      "Ask the server action to adopt the URL hash",
+      "Use a stable temporary client id (e.g. a random UUID) for the pending row, then swap to the server id after revalidation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Temporary ids identify provisional rows until confirmed data replaces them.",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "forms"
+    ]
+  },
+  {
+    "id": 445,
+    "type": "theoretical",
+    "question": "How does isRouteErrorResponse differ from checking error instanceof Error in a boundary?",
+    "options": [
+      "Both checks are identical in every case",
+      "Route errors are thrown Responses with status/data, while unexpected Errors are ordinary Error objects; the helper narrows the former",
+      "Route errors never reach boundaries",
+      "instanceof Error also matches thrown Responses"
+    ],
+    "correctIndex": 1,
+    "explanation": "Boundaries branch differently for HTTP responses versus unexpected exceptions.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "typescript"
+    ]
+  },
+  {
+    "id": 446,
+    "type": "theoretical",
+    "question": "Do resource routes use the document headers() export to set their response headers?",
+    "options": [
+      "Resource routes return their own Response, so their headers come from that response rather than document merging",
+      "headers() can override a resource loader's Content-Type",
+      "Resource routes render the root layout",
+      "Resource routes inherit all document meta tags"
+    ],
+    "correctIndex": 0,
+    "explanation": "Non-UI routes bypass document rendering and control their responses directly.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 447,
+    "type": "theoretical",
+    "question": "What size limit applies to cookie-based session data?",
+    "options": [
+      "Cookie sessions can hold megabytes reliably",
+      "Browsers limit cookies to roughly 4 KB each, so specialists keep cookie sessions small and offload larger state to server storage",
+      "Servers can set cookies larger than browsers accept",
+      "Signed cookies compress to unlimited size"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cookie capacity makes server-side session stores preferable for bulky state.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "cookies"
+    ]
+  },
+  {
+    "id": 448,
+    "type": "theoretical",
+    "question": "What validation is still required after checking an upload's size and declared type?",
+    "options": [
+      "None, the framework sanitizes all files",
+      "Authorization to upload, safe storage/serving (content disposition/type), and handling of malformed multipart bodies",
+      "Only setting a cookie flag",
+      "Only renaming the file on disk"
+    ],
+    "correctIndex": 1,
+    "explanation": "Upload safety is an action-level concern beyond accepting the body.",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "authentication"
+    ]
+  },
+  {
+    "id": 449,
+    "type": "theoretical",
+    "question": "How does stale-while-revalidate differ from a plain max-age expiry?",
+    "options": [
+      "SWR only applies to cookies",
+      "SWR disables background revalidation",
+      "SWR extends max-age by serving fresh data forever",
+      "After max-age, caches may serve stale content within the SWR window while asynchronously revalidating instead of blocking on origin"
+    ],
+    "correctIndex": 3,
+    "explanation": "SWR trades a bounded staleness window for latency.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 450,
+    "type": "theoretical",
+    "question": "What does generating +types contribute at build time beyond editor hints?",
+    "options": [
+      "Type checking during build can fail on stale/mismatched route contracts, catching integration errors early",
+      "Types upload files faster",
+      "Types set HTTP headers",
+      "Generated types run as runtime validators in production"
+    ],
+    "correctIndex": 0,
+    "explanation": "Typegen keeps compile-time contracts aligned through CI/build checks.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "deployment"
+    ]
+  },
+  {
+    "id": 451,
+    "type": "practical",
+    "question": "Given route(\"*\", \"not-found.tsx\") and a visit to /nowhere/deep, the catch-all loader's params[\"*\"] is what?",
+    "options": [
+      "undefined, because catch-alls have no params",
+      "\"nowhere/deep\"",
+      "\"*\" literally, because splat captures the pattern",
+      "\"/nowhere/deep\" with the leading slash"
+    ],
+    "correctIndex": 1,
+    "explanation": "A root splat captures the entire unmatched remainder after the leading slash.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "loaders"
+    ]
+  },
+  {
+    "id": 452,
+    "type": "practical",
+    "question": "Given <NavLink to=\"/\" end className={({isActive})=>isActive?\"home-on\":\"\"}> at /invoices, what class applies?",
+    "options": [
+      "A pending class from the loader",
+      "The empty string, because end restricts the root link to exact matches",
+      "home-on, because / prefix-matches everything",
+      "home-on only after prefetch completes"
+    ],
+    "correctIndex": 1,
+    "explanation": "end makes active matching exact, so the root link is inactive away from /.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "routing"
+    ]
+  },
+  {
+    "id": 453,
+    "type": "practical",
+    "question": "Given an action: const fd = await request.formData(); const first = fd.get(\"owner\"); return { first }; with owner=Ada submitted, the fetcher/page action data shows what?",
+    "options": [
+      "A File named Ada",
+      "{ first: undefined } because actions cannot return bare objects to fetchers",
+      "{ first: [\"Ada\"] } as an array from get",
+      "{ first: \"Ada\" }"
+    ],
+    "correctIndex": 3,
+    "explanation": "get returns the first string value for a text field.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 454,
+    "type": "practical",
+    "question": "Given shouldRevalidate({ currentUrl, nextUrl }) { return currentUrl.pathname !== nextUrl.pathname; } and clicking a Link to the same pathname with a new hash, loaders do what?",
+    "options": [
+      "They run only in the server entry",
+      "They do not revalidate, because pathname did not change",
+      "They always revalidate on any URL change",
+      "They navigate away and back to force a rerun"
+    ],
+    "correctIndex": 1,
+    "explanation": "Comparing pathnames lets loaders skip same-page hash/search-only changes they do not depend on.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "navigation"
+    ]
+  },
+  {
+    "id": 455,
+    "type": "practical",
+    "question": "Given <Form method=\"get\" action=\"/find\"><input name=\"tag\" value=\"a b\"/><input name=\"tag\" value=\"c#d\"/></Form>, the submitted query contains what?",
+    "options": [
+      "One tag value only, because names deduplicate",
+      "tag=a+b&tag=c%23d, repeated keys URL-encoded",
+      "JSON in the URL fragment",
+      "A path /find/a b/c#d"
+    ],
+    "correctIndex": 1,
+    "explanation": "GET forms encode repeated fields as repeated query keys with proper encoding.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "navigation"
+    ]
+  },
+  {
+    "id": 456,
+    "type": "practical",
+    "question": "Given fetcher code: {fetcher.state===\"submitting\" ? <p>Sending {String(fetcher.formData?.get(\"email\"))}</p> : <p>Send</p>} during submit with email=a@b.c, what shows?",
+    "options": [
+      "\"Sending a@b.c\", from in-flight fetcher.formData",
+      "\"Sending undefined\", because formData only exists after idle",
+      "The previous fetcher.data email",
+      "The loader email of the page"
+    ],
+    "correctIndex": 0,
+    "explanation": "fetcher.formData exposes the pending submission values while submitting.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "forms"
+    ]
+  },
+  {
+    "id": 457,
+    "type": "practical",
+    "question": "Given a delete mutation: if (fetcher.state===\"submitting\" && fetcher.formData?.get(\"id\")===\"3\") hide row 3, and the action returns 400 validation data instead, after idle the row does what?",
+    "options": [
+      "Is removed by fetcher.formData contents",
+      "Redirects to an error page",
+      "Reappears, because failed validation settles to confirmed loader data",
+      "Stays hidden because optimistic deletes are permanent locally"
+    ],
+    "correctIndex": 2,
+    "explanation": "When fetcher.formData clears on settle, only server-confirmed deletions remain hidden.",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "actions"
+    ]
+  },
+  {
+    "id": 458,
+    "type": "practical",
+    "question": "Given ErrorBoundary: if (isRouteErrorResponse(error)) return <p>{error.status} {error.data?.message ?? error.statusText}</p>; and thrown data({message:\"Quota\"},{status:429}), output is what?",
+    "options": [
+      "\"400 Quota\" from the default status",
+      "\"429 Too Many Requests\" only, because data is hidden",
+      "A blank page, because data payloads throw in boundaries",
+      "\"429 Quota\""
+    ],
+    "correctIndex": 3,
+    "explanation": "The boundary reads both status and the thrown data payload.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "typescript"
+    ]
+  },
+  {
+    "id": 459,
+    "type": "practical",
+    "question": "Given root.tsx ErrorBoundary rendering <html><head><Meta/><Links/></head><body><Outlet/><Scripts/></body></html> (replacing a failing root), a root loader throw produces what?",
+    "options": [
+      "Only the boundary paragraph with no document structure",
+      "A browser-native error page always",
+      "The normal root layout with failed loader data",
+      "A complete error document shell with head assets and scripts plus the boundary content"
+    ],
+    "correctIndex": 3,
+    "explanation": "A complete root boundary shell keeps error documents valid.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 460,
+    "type": "practical",
+    "question": "Given loader code returning new Response(JSON.stringify({ok:true}), { headers: { \"Content-Type\": \"application/json\" } }) from a UI route loader, useLoaderData receives what?",
+    "options": [
+      "A Response object the component must call .json() on",
+      "undefined, because UI loaders cannot return Responses",
+      "The parsed JSON value { ok: true } as loader data, not the raw Response object",
+      "The header string only"
+    ],
+    "correctIndex": 2,
+    "explanation": "The framework parses data responses for UI route loaders into loaderData.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 461,
+    "type": "practical",
+    "question": "Given an action returning redirect(\"https://example.com/done\") for an external destination via a normal Form POST, what happens?",
+    "options": [
+      "Fetchers receive it as action data unchanged always",
+      "The browser is sent to the external URL as a document redirect/navigation result",
+      "It is treated as an internal route and 404s in the route tree",
+      "The URL is stored in the session cookie"
+    ],
+    "correctIndex": 1,
+    "explanation": "External redirects leave the app routing context similarly to redirectDocument-style flows.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "navigation"
+    ]
+  },
+  {
+    "id": 462,
+    "type": "practical",
+    "question": "Given checkout inputs toppings=a, toppings=b via checkboxes, fd.getAll(\"toppings\") in the action is what?",
+    "options": [
+      "\"ab\" concatenated",
+      "\"a\" only, because checkboxes overwrite",
+      "[\"a\", \"b\"]",
+      "A File entry per checkbox"
+    ],
+    "correctIndex": 2,
+    "explanation": "Checked checkboxes with the same name collect via getAll.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 463,
+    "type": "practical",
+    "question": "Given params code: const id = params[\"*\"]; for link /files/report.pdf under files/*, id is what?",
+    "options": [
+      "1, parsed from the filename",
+      "\"report.pdf\"",
+      "\"files/report.pdf\"",
+      "undefined on splat routes"
+    ],
+    "correctIndex": 1,
+    "explanation": "The splat remainder excludes the static prefix.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "loaders"
+    ]
+  },
+  {
+    "id": 464,
+    "type": "practical",
+    "question": "Given <Link to=\".\" relative=\"path\"> at /teams/7/members, where does it resolve?",
+    "options": [
+      "The root route \"/\" always",
+      "An external URL from the splat param",
+      "The current route hierarchy parent regardless of URL segments",
+      "/teams/7, the parent directory of the current URL path"
+    ],
+    "correctIndex": 3,
+    "explanation": "Path-relative dot segments resolve against URL path segments, so \".\" drops the last segment.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 465,
+    "type": "practical",
+    "question": "Given useSearchParams at /search?q=hats&page=2 with setSearchParams({ q: \"boots\" }), what happens to page?",
+    "options": [
+      "page stays 2 because params merge automatically",
+      "Navigation is blocked by useBlocker",
+      "page is removed because the new params object replaces the query string",
+      "The loader automatically reruns twice"
+    ],
+    "correctIndex": 2,
+    "explanation": "setSearchParams replaces the full search string with the provided values.",
+    "docUrl": "https://reactrouter.com/api/components/Link",
+    "topics": [
+      "navigation",
+      "routing"
+    ]
+  },
+  {
+    "id": 466,
+    "type": "practical",
+    "question": "Given a loader fetching an internal API route with fetch(`${origin}/api/me`, { headers: { cookie: request.headers.get(\"cookie\") ?? \"\" } }), why forward the cookie?",
+    "options": [
+      "To set the response Cache-Control",
+      "So the internal request is authenticated as the same user instead of an anonymous call",
+      "To make the API route a resource route",
+      "To bypass loader revalidation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Internal calls needing identity must propagate credentials explicitly.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "authentication"
+    ]
+  },
+  {
+    "id": 467,
+    "type": "practical",
+    "question": "Given action code validating: const email = String(fd.get(\"email\")); if (!email.includes(\"@\")) return data({email:\"Invalid\"},{status:400}); with email=x, the component's actionData.email is what?",
+    "options": [
+      "\"Invalid\"",
+      "undefined, because 400 answers go to ErrorBoundary",
+      "\"x\" echoed from the input",
+      "The thrown Response statusText"
+    ],
+    "correctIndex": 0,
+    "explanation": "Returned validation payloads are visible as action data.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 468,
+    "type": "practical",
+    "question": "Given const revalidator = useRevalidator(); revalidator.revalidate() after an external webhook changed data, what is the correct source of truth afterwards?",
+    "options": [
+      "Stale loader data retained from first load",
+      "FormData from the last submission",
+      "Fresh matched loader data fetched during revalidation",
+      "The webhook payload pushed into fetcher.data"
+    ],
+    "correctIndex": 2,
+    "explanation": "Manual revalidation refetches loaders so UI reflects external changes.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "loaders"
+    ]
+  },
+  {
+    "id": 469,
+    "type": "practical",
+    "question": "Given a fetcher submitting while its state is loading (revalidating a prior POST), starting another submit on the same fetcher does what?",
+    "options": [
+      "It navigates the whole page to the action route",
+      "It begins a new submission on that fetcher, transitioning its state accordingly and superseding prior pending work",
+      "It throws because fetchers lock during loading",
+      "It merges both submissions into one FormData"
+    ],
+    "correctIndex": 1,
+    "explanation": "A single fetcher handles one active operation at a time and a new submit takes over that fetcher.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "actions"
+    ]
+  },
+  {
+    "id": 470,
+    "type": "practical",
+    "question": "Given <Form method=\"post\" onSubmit={(e)=>{e.preventDefault();}}><button>Save</button></Form> with no other handler code, clicking Save does what?",
+    "options": [
+      "A GET navigation to the same URL occurs",
+      "Nothing is sent: default submission is prevented and no action runs",
+      "The browser shows a native validation popup only",
+      "The route action still runs because Forms ignore preventDefault"
+    ],
+    "correctIndex": 1,
+    "explanation": "preventDefault stops the framework/native submit unless code performs its own submission.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "actions"
+    ]
+  },
+  {
+    "id": 471,
+    "type": "practical",
+    "question": "Given a child route loader whose parent already matched :teamId=7, child params include what for teamId?",
+    "options": [
+      "undefined until the parent component mounts",
+      "Only child-local params; ancestors are hidden",
+      "teamId as a number 7",
+      "teamId \"7\" merged from the parent segment, plus the child's own params"
+    ],
+    "correctIndex": 3,
+    "explanation": "Loader params merge the full matched path for the leaf route.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "nested-routes",
+      "loaders"
+    ]
+  },
+  {
+    "id": 472,
+    "type": "practical",
+    "question": "Given meta merging where child returns [{ name: \"description\", content: \"Shoes\" }] and parent returns a description too, the rendered description is what?",
+    "options": [
+      "No description because duplicates are invalid",
+      "Both description tags render always",
+      "The child's \"Shoes\" description wins",
+      "The parent description always wins"
+    ],
+    "correctIndex": 2,
+    "explanation": "Deeper meta descriptors override ancestors for the same name/property.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 473,
+    "type": "practical",
+    "question": "Given headers export: return { \"Cache-Control\": \"public, max-age=60\", \"X-Frame-Options\": \"DENY\" } on a resource route returning its own Response headers, which headers govern the resource response?",
+    "options": [
+      "Both sets merge into one guaranteed union",
+      "The resource loader's own Response headers, not the document headers() merging",
+      "The headers() result replaces the Response Content-Type",
+      "DENY is added to the resource body"
+    ],
+    "correctIndex": 1,
+    "explanation": "Resource responses bypass document rendering and own their headers.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 474,
+    "type": "practical",
+    "question": "Given streaming code with <Await resolve={data.a}> and <Await resolve={data.b}> in separate Suspense boundaries where b is slow, the a section does what?",
+    "options": [
+      "Reveals as soon as a resolves, while b still shows its fallback",
+      "Shows b's fallback in both boundaries",
+      "Throws to the nearest ErrorBoundary",
+      "Waits for b because one loader blocks all Awaits"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each boundary streams independently.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "loaders"
+    ]
+  },
+  {
+    "id": 475,
+    "type": "practical",
+    "question": "Given: const res = await fetch(url, {headers:{Accept:\"application/json\"}}); return res.json(); in a loader, the component receives what type of value?",
+    "options": [
+      "A fetch Response object to read later",
+      "A string of raw JSON text always",
+      "undefined because loaders cannot await fetch",
+      "The parsed JSON value as loader data"
+    ],
+    "correctIndex": 3,
+    "explanation": "Loaders normally return serializable parsed data for components.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "loaders",
+      "data-loading"
+    ]
+  },
+  {
+    "id": 476,
+    "type": "practical",
+    "question": "Given server entry: const handler = createRequestHandler(build, process.env.NODE_ENV); export default handler; for a Node adapter, env/mode influence what?",
+    "options": [
+      "The session secret value",
+      "Which routes exist in the route tree",
+      "Framework runtime behavior such as development error detail versus production handling",
+      "The browser's color scheme"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mode selects development/production behavior in the hosted framework handler.",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 477,
+    "type": "practical",
+    "question": "Given TypeScript: function Page({ loaderData }: Route.ComponentProps) { return <p>{loaderData?.user?.name ?? \"Guest\"}</p>; } with loader returning { user: null }, output is what?",
+    "options": [
+      "An empty user object rendered as [object Object]",
+      "A runtime crash for accessing .name on null",
+      "\"Guest\", because optional chaining handles the nullable user",
+      "A type error only, with correct runtime output \"Guest\""
+    ],
+    "correctIndex": 2,
+    "explanation": "Optional chaining plus a fallback renders safely for nullable inferred shapes.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "loaders"
+    ]
+  },
+  {
+    "id": 478,
+    "type": "practical",
+    "question": "Given an action: const fd = await request.formData(); for (const [k,v] of fd.entries()) log(k, typeof v); with text a=1 and file f, logs are what?",
+    "options": [
+      "a/string then f/File (object), in entry order",
+      "f/File then a/string sorted by key",
+      "Only f, because text fields are skipped",
+      "Both as strings because FormData stringifies files on read"
+    ],
+    "correctIndex": 0,
+    "explanation": "Entries preserve submission order and value types.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 479,
+    "type": "practical",
+    "question": "Given a fetcher POST to /other returning data({saved:true}), the current page's useActionData (same route component) receives what from that fetcher?",
+    "options": [
+      "An ErrorBoundary render",
+      "The other route's loader data automatically",
+      "undefined action data from the other route's action; saved is in fetcher.data, not the page useActionData",
+      "{saved:true}, because all action data is page-global"
+    ],
+    "correctIndex": 2,
+    "explanation": "useActionData is route-scoped; fetcher results stay on the fetcher.",
+    "docUrl": "https://reactrouter.com/api/hooks/useFetcher",
+    "topics": [
+      "fetchers",
+      "actions"
+    ]
+  },
+  {
+    "id": 480,
+    "type": "practical",
+    "question": "Given navigation.formData?.get(\"title\") used to render a preview while a Form POST to create a post is submitting, after the server confirms and revalidates, the list shows what?",
+    "options": [
+      "Nothing, because formData clearing deletes loader items",
+      "The title stored in a session cookie",
+      "The preview forever, keyed by the submitted title",
+      "The persisted post from loader data, replacing the provisional preview"
+    ],
+    "correctIndex": 3,
+    "explanation": "Confirmed loader data supersedes provisional navigation formData.",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "forms"
+    ]
+  },
+  {
+    "id": 481,
+    "type": "practical",
+    "question": "Given a thrown Response 503 in a loader with ErrorBoundary rendering error.statusText when no data payload exists, output is what?",
+    "options": [
+      "A stack trace from the framework",
+      "The route component with empty loaderData",
+      "503 with its status text (e.g. Service Unavailable) and no payload message",
+      "A redirect to /503 automatically"
+    ],
+    "correctIndex": 2,
+    "explanation": "Boundaries fall back to statusText when thrown data has no payload.",
+    "docUrl": "https://reactrouter.com/how-to/error-boundary",
+    "topics": [
+      "error-boundaries",
+      "loaders"
+    ]
+  },
+  {
+    "id": 482,
+    "type": "practical",
+    "question": "Given meta() returning [{ title: \"Blog\" }, { property: \"og:title\", content: \"Blog\" }] and <Meta/> in root, head includes what?",
+    "options": [
+      "A title element and an og:title meta property for the document",
+      "A JSON-LD script only",
+      "Only a title, because og entries are ignored",
+      "HTTP headers instead of head tags"
+    ],
+    "correctIndex": 0,
+    "explanation": "Meta descriptors render corresponding head elements including Open Graph properties.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "route-modules"
+    ]
+  },
+  {
+    "id": 483,
+    "type": "practical",
+    "question": "Given a loader returning data(rows, { headers: { \"Cache-Control\": \"public, max-age=0, must-revalidate\" } }) forwarded by headers(), a cache must do what on reuse?",
+    "options": [
+      "Never store it because max-age=0 forbids storage entirely in all caches",
+      "Add a session cookie to the cached entry",
+      "Serve it stale indefinitely within the hour",
+      "Revalidate with the origin before serving a stored response"
+    ],
+    "correctIndex": 3,
+    "explanation": "must-revalidate with max-age 0 forces revalidation before reuse once stored/expired.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "caching",
+      "loaders"
+    ]
+  },
+  {
+    "id": 484,
+    "type": "practical",
+    "question": "Given two <Await> components both inside one Suspense boundary (one fast field, one slow field in the same boundary), the slow field delays what?",
+    "options": [
+      "Nothing, because Suspense is per-field automatically",
+      "The document head meta tags",
+      "Only the slow field, preserving the fast sibling in place",
+      "The whole boundary's content until both resolve"
+    ],
+    "correctIndex": 3,
+    "explanation": "A shared Suspense boundary reveals together, unlike separate boundaries.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "streaming",
+      "loaders"
+    ]
+  },
+  {
+    "id": 485,
+    "type": "practical",
+    "question": "Given: return redirect(\"/files/9\", { headers: { \"Set-Cookie\": await commitSession(s) } }); after upload, the /files/9 loader reads identity from what?",
+    "options": [
+      "The formData file entry",
+      "The uploaded file bytes",
+      "A localStorage flag set by the action",
+      "The session cookie just set, sent on the redirect-follow request"
+    ],
+    "correctIndex": 3,
+    "explanation": "Committed session cookies travel with the redirect navigation.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "sessions",
+      "file-uploads"
+    ]
+  },
+  {
+    "id": 486,
+    "type": "practical",
+    "question": "Given createCookie(\"theme\", { path: \"/\" }) parsed from a request without that cookie, parse returns what?",
+    "options": [
+      "undefined (the default when absent) for the named cookie",
+      "\"\" empty string guaranteed",
+      "The default browser theme",
+      "An error thrown to ErrorBoundary"
+    ],
+    "correctIndex": 0,
+    "explanation": "Absent cookies parse to undefined unless a default is configured.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 487,
+    "type": "practical",
+    "question": "Given a dashboard loader: const user = await getUser(request); if (!user) throw redirect(\"/login\"); with a valid session cookie, what renders?",
+    "options": [
+      "A cached dashboard from another user",
+      "Always the login page, because guards ignore sessions",
+      "An ErrorBoundary 401 page",
+      "The dashboard component with its loader data for that user"
+    ],
+    "correctIndex": 3,
+    "explanation": "A valid session passes the guard and loader data renders normally.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "loaders"
+    ]
+  },
+  {
+    "id": 488,
+    "type": "practical",
+    "question": "Given upload handling: const files = fd.getAll(\"docs\").filter(v=>v instanceof File); with one file and one empty file input, files contains what?",
+    "options": [
+      "A string entry for the empty input included by filter",
+      "No entries, because getAll excludes files",
+      "Only the real File entry (length 1)",
+      "Both entries, because empty inputs are Files with size 0 named empty"
+    ],
+    "correctIndex": 2,
+    "explanation": "Empty file inputs yield string/empty entries that instanceof File filtering removes.",
+    "docUrl": "https://reactrouter.com/how-to/file-uploads",
+    "topics": [
+      "file-uploads",
+      "actions"
+    ]
+  },
+  {
+    "id": 489,
+    "type": "practical",
+    "question": "Given a Cloudflare-style fetch export returning handler(request, { env, ctx }) from the framework build, loaders access env bindings through what?",
+    "options": [
+      "Client-side import.meta.env secrets",
+      "The server context passed by entry.server/adaptor code",
+      "document meta tags",
+      "The session cookie payload"
+    ],
+    "correctIndex": 1,
+    "explanation": "Platform env is server context, not client-exposed data.",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "typescript"
+    ]
+  },
+  {
+    "id": 490,
+    "type": "practical",
+    "question": "Given loader return inferred as { count: number } and component code loaderData.count.toFixed(1) where loader returns count 3, rendering shows what?",
+    "options": [
+      "\"3.0\" from Number.prototype.toFixed",
+      "A type error at runtime and no output",
+      "\"3\" because numbers stringify without decimals",
+      "NaN because loader numbers become strings"
+    ],
+    "correctIndex": 0,
+    "explanation": "Typed numeric loader data retains number behavior at runtime.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "loaders"
+    ]
+  },
+  {
+    "id": 491,
+    "type": "practical",
+    "question": "Given useParams() in a component under route teams/:teamId/members/:memberId at /teams/7/members/3, it returns what?",
+    "options": [
+      "Only { memberId: \"3\" } for the leaf route",
+      "{ teamId: \"7\", memberId: \"3\" }",
+      "Numeric params {teamId:7,memberId:3} automatically",
+      "The splat \"*\" for nested routes"
+    ],
+    "correctIndex": 1,
+    "explanation": "useParams merges all matched dynamic segments in the branch.",
+    "docUrl": "https://reactrouter.com/start/framework/routing",
+    "topics": [
+      "routing",
+      "nested-routes"
+    ]
+  },
+  {
+    "id": 492,
+    "type": "practical",
+    "question": "Given an action using throw redirect(\"/done\") after a fetcher POST, the fetcher submission ends with what?",
+    "options": [
+      "The current component renders an ErrorBoundary",
+      "The router follows the redirect for the fetcher/navigation flow rather than populating fetcher.data with a page payload",
+      "The POST is retried as a GET to /done automatically in all cases without router handling",
+      "fetcher.data becomes the string \"/done\""
+    ],
+    "correctIndex": 1,
+    "explanation": "Thrown redirects are control flow handled by the router, including for submissions.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "actions",
+      "navigation"
+    ]
+  },
+  {
+    "id": 493,
+    "type": "practical",
+    "question": "Given shouldRevalidate({ formMethod }) { return formMethod === \"post\"; } after a plain Link navigation (no form), loaders do what?",
+    "options": [
+      "They are blocked by useBlocker",
+      "They revalidate because every navigation is a post",
+      "They do not revalidate solely from that rule for the link navigation",
+      "They run only on the server"
+    ],
+    "correctIndex": 2,
+    "explanation": "formMethod distinguishes mutation-driven from navigation-driven revalidation checks.",
+    "docUrl": "https://reactrouter.com/start/framework/data-loading",
+    "topics": [
+      "data-loading",
+      "forms"
+    ]
+  },
+  {
+    "id": 494,
+    "type": "practical",
+    "question": "Given <Form encType=\"application/x-www-form-urlencoded\"><input type=\"file\" name=\"doc\"></Form>, the action's fd.get(\"doc\") for a chosen file is what?",
+    "options": [
+      "A filename string (not file bytes), because urlencoded forms do not carry file contents",
+      "A File with full bytes, because browsers upgrade encoding",
+      "undefined, because file inputs are stripped",
+      "A Blob URL string usable server-side"
+    ],
+    "correctIndex": 0,
+    "explanation": "File contents require multipart encoding; urlencoded sends only the filename.",
+    "docUrl": "https://reactrouter.com/start/framework/actions",
+    "topics": [
+      "forms",
+      "file-uploads"
+    ]
+  },
+  {
+    "id": 495,
+    "type": "practical",
+    "question": "Given optimistic delete via fetcher where the action succeeds but revalidation is still loading (fetcher.state===\"loading\"), the row state is what?",
+    "options": [
+      "Shown with the fetcher.formData id as its key",
+      "Permanently removed from loader data by the fetcher",
+      "Immediately restored because loading means failure",
+      "Still optimistically hidden/pending until idle with confirmed loader data"
+    ],
+    "correctIndex": 3,
+    "explanation": "Optimistic removal persists through the revalidation phase until confirmed data settles.",
+    "docUrl": "https://reactrouter.com/start/framework/pending-ui",
+    "topics": [
+      "optimistic-ui",
+      "fetchers"
+    ]
+  },
+  {
+    "id": 496,
+    "type": "practical",
+    "question": "Given headers({ loaderHeaders, actionHeaders }) returning actionHeaders when present, after a POST action sets X-Action: save, document header includes what?",
+    "options": [
+      "Only loader headers, because actions cannot set document headers",
+      "The action's X-Action header forwarded through the headers export",
+      "The form field title as a header",
+      "A Set-Cookie automatically"
+    ],
+    "correctIndex": 1,
+    "explanation": "Action headers are available to the headers export for merging.",
+    "docUrl": "https://reactrouter.com/start/framework/route-module",
+    "topics": [
+      "meta-and-headers",
+      "actions"
+    ]
+  },
+  {
+    "id": 497,
+    "type": "practical",
+    "question": "Given a session cookie with SameSite=Strict sent on a cross-site top-level GET navigation link from another site, the cookie is what?",
+    "options": [
+      "Sent because Strict allows top-level GETs like Lax",
+      "Duplicated by the browser for each site",
+      "Not sent on that cross-site navigation, so the app sees an anonymous session",
+      "Sent only if the navigation is a POST"
+    ],
+    "correctIndex": 2,
+    "explanation": "Strict withholds cookies on cross-site requests entirely, unlike Lax's top-level GET exception.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "cookies",
+      "sessions"
+    ]
+  },
+  {
+    "id": 498,
+    "type": "practical",
+    "question": "Given login code: const from = new URL(request.url).searchParams.get(\"from\") ?? \"/dashboard\"; return redirect(from); after posting from /login?from=/settings, where does the user land?",
+    "options": [
+      "The session cookie's stored path",
+      "The referer header value automatically",
+      "/settings, taken from the login action request URL query",
+      "Always /dashboard, because from is ignored by redirect()"
+    ],
+    "correctIndex": 2,
+    "explanation": "Preserving the intended destination in the login URL lets the action redirect back after authentication.",
+    "docUrl": "https://reactrouter.com/how-to/security",
+    "topics": [
+      "authentication",
+      "actions"
+    ]
+  },
+  {
+    "id": 499,
+    "type": "practical",
+    "question": "Given a public asset referenced via a route-relative href helper for a subpath deployment, the generated URL is rooted where?",
+    "options": [
+      "On the CDN root with no path prefix ever",
+      "According to the configured route/base rules for the deployment, keeping the link under the app path",
+      "In a data: URL",
+      "Always at the domain root regardless of base"
+    ],
+    "correctIndex": 1,
+    "explanation": "Built links respect the app's configured base/routing prefix.",
+    "docUrl": "https://reactrouter.com/start/framework/deploying",
+    "topics": [
+      "deployment",
+      "routing"
+    ]
+  },
+  {
+    "id": 500,
+    "type": "practical",
+    "question": "Given Route.ActionArgs typing: export async function action({ request, params }: Route.ActionArgs) { const id = params.id; ... } for posts/:id, params.id is typed as what?",
+    "options": [
+      "number, parsed by the framework",
+      "unknown requiring a cast in all cases",
+      "string, from the generated route params type",
+      "undefined because ActionArgs omits params"
+    ],
+    "correctIndex": 2,
+    "explanation": "Generated ActionArgs types params from the route pattern as strings.",
+    "docUrl": "https://reactrouter.com/how-to/route-module-type-safety",
+    "topics": [
+      "typescript",
+      "actions"
     ]
   }
 ];
